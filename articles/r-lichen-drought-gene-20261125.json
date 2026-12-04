@@ -1,0 +1,78 @@
+{
+  "id": "r-lichen-drought-gene-20261125",
+  "title": "从荒漠地衣里挖出「抗旱密码」：真菌基因 EpTFIIAγ 让小麦旱地产量提升近三成",
+  "field": "生物",
+  "subfield": "植物科学 / 作物遗传改良",
+  "researchers": [
+    "杜琳颖",
+    "李芳芳",
+    "钱旭",
+    "毛虎德",
+    "康振生",
+    "魏江春"
+  ],
+  "institution": "西北农林科技大学 / 中国科学院微生物研究所",
+  "source": {
+    "journal": "Nature",
+    "doi": "10.1038/s41586-026-11151-w",
+    "url": "https://www.nature.com/articles/s41586-026-11151-w",
+    "publicationDate": "2026-11-25"
+  },
+  "summary": "西北农林科技大学康振生院士、毛虎德研究员团队联合中科院微生物所魏江春院士团队，从荒漠地衣石果衣真菌基因组中挖掘出抗逆基因 EpTFIIAγ，跨物种导入小麦、水稻、玉米后打破「抗旱与高产难以兼顾」的育种死结：干旱条件下单株产量提升 19.7%–42.4%，正常供水下部分作物仍可增产。",
+  "abstract": "Drought is a major environmental constraint limiting global crop production. On average, crop productivity typically declines by 30-40% in moderate-drought years, whereas extreme droughts trigger far greater reductions. As droughts become longer and more intense due to climate change, adverse effects on crop productivity are expected to escalate. Breaking the trade-offs between stress resistance and yield is key to advancing crop genetic improvement as climate change sets in and the world population grows, but this is challenging for drought stress. Here we show that heterologous expression of EpTFIIA gamma, a gene encoding a transcription factor induced by osmotic stress in an extremophile lichen mycobiont, partially decouples trade-offs between stress resistance and grain production, enhancing plot yields of five wheat cultivars under water deficit by 19.4-32.8%, and per-plant yields of rice and maize by 19.7-42.4% in the greenhouse and multiple field environments. EpTFIIA gamma physically interacts with endogenous transcriptional activators to synergistically enhance both stress-responsive and developmental transcriptional programs, simultaneously boosting photosynthetic capacity and water-use efficiency, while delaying senescence via multiple physiological and developmental enhancements, ultimately increasing grain yields. EpTFIIA gamma uncouples antagonistic stress-response and biomass production pathways in multiple crops and delivers a straightforward and broad-spectrum strategy for sustainably improving staple-crop yields regardless of water availability.",
+  "breakthrough": "2026 年 11 月 25 日，《自然》在线发表西北农林科技大学康振生院士/毛虎德研究员团队联合中国科学院微生物研究所魏江春院士团队的成果——这项研究始于 2017 年一场学术会议间隙的闲聊：「地衣真菌身上的抗旱基因，能不能挪到小麦身上？」\n\n作物育种长期存在一个死结：抗旱能力提升往往伴随产量下降，高产品种又普遍耐旱性偏弱。团队把目光投向能在极端干旱生境中长期生存的地衣——石果衣真菌基因组共 9285 个基因，团队从 1004 个胁迫条件下更活跃的基因中层层筛选出约 20 个候选，再逐一导入小麦验证，最终锁定渗透胁迫诱导转录因子基因 EpTFIIAγ。\n\n跨物种遗传转化与多年份、多地点、多遗传背景田间试验（覆盖陕西、山西、河北、甘肃、新疆）证明：该基因使 5 个小麦品种在水分亏缺下小区产量提升 19.4%–32.8%，水稻和玉米单株产量在温室与多田环境下提升 19.7%–42.4%；正常供水时部分作物同样增产。机制上，EpTFIIAγ 蛋白 N 端特殊的内在无序区是功能核心——它通过与内源转录激活因子的多价互作「嵌入」植物原有调控网络，协同增强逆境响应与发育程序，同时提高光合能力与水分利用效率、延缓衰老，从而化解抗旱与产量的此消彼长。",
+  "significance": "这项研究跳出了「只从作物里筛基因」的传统思路，证明荒漠极端生物是一座待挖掘的基因宝库，为转录调控「涌现特异性」理论提供了重要实验佐证。它打破了转录因子依赖单一结构域精准识别靶基因的传统认知：一个外源基因不是「插队」，而是以多层级互作模式整体融入宿主调控网络。\n\n从应用看，EpTFIIAγ 通用性强、适配场景广：跨物种、跨遗传背景、多年多点的系统验证在业内罕见，直接回应了气候变化下干旱对全球粮食生产的威胁，对旱区粮食安全与种业创新具有现实意义——面对全球频发的极端干旱，答案可能就藏在荒漠的岩石上。",
+  "innovationRating": 5,
+  "divergentExtensions": [
+    {
+      "direction": "跨领域联系",
+      "content": "EpTFIIAγ 靠 N 端内在无序区通过「多价互作」嵌入宿主网络，与相分离凝聚体的多价作用机制相通——无序区介导的「涌现特异性」可能成为合成生物学设计外源基因的通用原则。",
+      "relatedFields": [
+        "生物",
+        "医学"
+      ]
+    },
+    {
+      "direction": "应用推演",
+      "content": "短期：在旱区小麦主产区开展多环境品种测试与安全评估；中期：拓展至大豆、棉花等作物及耐盐碱场景；长期：建立「极端环境生物基因库」，系统挖掘抗逆基因资源。",
+      "relatedFields": [
+        "生物",
+        "环境"
+      ]
+    }
+  ],
+  "expertCommentary": "抗旱与高产的权衡是作物科学几十年未解的经典难题，绝大多数「抗旱基因」一导入就减产。EpTFIIAγ 的价值不在「又一个抗旱基因」，而在它证明了权衡可以被部分解耦：同一基因在干旱下延缓衰老、在供水充足下提升光合，环境依需切换角色。近十年的田间验证规模在《自然》植物论文中极为罕见，这是从概念到田间的完整闭环。",
+  "relatedMilestones": [
+    {
+      "year": 2017,
+      "description": "康振生与魏江春在学术会议间隙提出「把地衣抗旱基因挪到小麦」的设想"
+    },
+    {
+      "year": 2014,
+      "description": "石果衣（Endocarpon pusillum）基因组测序完成，揭示地衣真菌干旱适应机制"
+    },
+    {
+      "year": 2026,
+      "description": "🔥 EpTFIIAγ 跨物种导入主粮作物，打破抗旱—产量权衡（Nature）"
+    }
+  ],
+  "tags": [
+    "抗旱",
+    "作物育种",
+    "地衣",
+    "转录因子",
+    "粮食安全"
+  ],
+  "dateAdded": "2026-12-04",
+  "readTime": 11,
+  "status": "unread",
+  "starred": false,
+  "citations": {
+    "bibtex": "@article{du2026extremophile, title={An extremophile transgene improves drought resistance and yield in cereals}, journal={Nature}, year={2026}, doi={10.1038/s41586-026-11151-w}}",
+    "formatted": "Du L., Li F., Qian X., et al. An extremophile transgene improves drought resistance and yield in cereals. Nature (2026). DOI: 10.1038/s41586-026-11151-w."
+  },
+  "preprint": false,
+  "venue": "Nature",
+  "arxivId": null,
+  "codeUrl": null
+}

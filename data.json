@@ -1,6 +1,635 @@
 {
   "research": [
     {
+      "id": "r-dark-matter-mass-galaxies-20261126",
+      "title": "给 136 个星系「集体称重」：大质量星系中心暗物质密度低于主流模拟预期",
+      "field": "天文",
+      "subfield": "星系动力学 / 暗物质",
+      "researchers": [
+        "雷雨",
+        "朱玲",
+        "Shude Mao",
+        "Kaisa Xian",
+        "刘超",
+        "李然"
+      ],
+      "institution": "中国科学院上海天文台 / 中国科学院国家天文台 / 北京师范大学 / 清华大学 / 北京大学",
+      "source": {
+        "journal": "Nature Astronomy",
+        "doi": "10.1038/s41550-026-03017-y",
+        "url": "https://www.nature.com/articles/s41550-026-03017-y",
+        "publicationDate": "2026-11-26"
+      },
+      "summary": "上海天文台朱玲研究员团队联合多家单位，综合利用国际 IFS 巡天恒星运动数据与中国天眼 FAST 的星系外围气体数据，对 136 个近邻星系完成迄今规模最大的统一「集体称重」：大质量星系中心暗物质密度明显低于主流宇宙学模拟预期，且「暗物质偏少区」随星系质量增加而扩大，最重星系中延伸超过 50 千秒差距。",
+      "abstract": "Baryonic feedback in hydrodynamical simulations is typically invoked to alleviate the core-cusp problem in dwarf galaxies. Yet baryonic processes also induce adiabatic contraction of dark matter (DM), producing overly steep density profiles and excessively high DM fractions in the inner regions of massive galaxies. The DM distribution of galaxies across a wide stellar mass range is therefore a critical test for such simulations, but a comprehensive benchmark has remained absent. Here we consistently measure the DM distribution from galaxy centres out to radii of 20-50 kpc for 136 nearby galaxies that together span the local mass-size relation over the stellar mass interval 10^9-10^11.5 solar masses. We identify central regions with lower DM densities relative to LCDM simulation expectations, whose extent grows from about 10 to >50 kpc as stellar mass increases from 10^10 to 10^11 solar masses. Although their physical origin remains unclear, these low-dark-matter regions are clearly indicated by the data. Our results provide an important observational benchmark for future hydrodynamical simulations that explore alternative DM models and feedback processes.",
+      "breakthrough": "2026 年 11 月 26 日，《自然·天文学》上线发表中国科学院上海天文台领衔、联合国家天文台、北京师范大学、清华大学、北京大学等中外机构的成果，并被期刊编辑部重点推荐。\n\n矮星系中「核心—尖峰问题」长期被视为对冷暗物质模型的挑战；但对大质量星系，主流流体动力学模拟反而预言重子过程会引发暗物质绝热收缩，使中心暗物质过于陡峭、过于密集。此前因缺乏「既看清星系内部、又覆盖遥远外围」的统一观测样本，这一预言始终无法系统检验。\n\n团队综合利用斯隆数字巡天 MaNGA、卡拉阿托天文台 CALIFA 提供的恒星运动数据，以及「中国天眼」FAST 等射电观测获得的星系外围气体信号，用同一套星系动力学分析模型同时处理两类数据，在星系中心和外围之间一致地「称出」恒星与暗物质各自的质量，把暗物质分布测量从中心延伸至 20–50 千秒差距。\n\n样本覆盖恒星质量 10^9–10^11.5 倍太阳质量的 136 个近邻星系。结果清晰：小质量星系的暗物质分布与模拟基本一致；大质量星系中心暗物质密度明显低于主流宇宙学模拟（含最主流的 ΛCDM 与自相互作用暗物质模型）预期，且「暗物质偏少区」随质量增加从约 10 千秒差距扩大到最重星系中的 50 千秒差距以上。",
+      "significance": "这一结果并不意味着暗物质不存在，也没有推翻冷暗物质理论框架，而是给下一代星系形成模拟定下了明确检验标准：现有模型在描述普通物质与暗物质相互作用时遗漏了关键物理——超大质量黑洞反馈、暗物质自相互作用等猜想都有可能，但数据尚未裁决。\n\n从方法论看，这是首个横跨三个数量级星系质量、从中心到外围统一处理的暗物质分布观测基准；中国天眼 FAST 的外围气体数据与国际光学巡天的结合，正是「国家级设备 + 国际巡天」协作范式的示范。它把「核心—尖峰问题」从矮星系拓展到了整个星系质量序列。",
+      "innovationRating": 4,
+      "divergentExtensions": [
+        {
+          "direction": "跨领域联系",
+          "content": "「暗物质偏少区」的物理起源悬而未决，与「幽灵星系」（缺失暗物质的星系）争议相互呼应——大样本一致测量的价值在于把个案争论升级为可统计检验的系统性问题。",
+          "relatedFields": [
+            "天文",
+            "物理"
+          ]
+        },
+        {
+          "direction": "应用推演",
+          "content": "短期：作为下一代流体动力学模拟（如 IllustrisTNG 后继者）的强制校准基准；中期：结合 Euclid 与 CSST 弱引力透镜数据做独立交叉验证；长期：约束暗物质粒子模型的参数空间。",
+          "relatedFields": [
+            "天文",
+            "物理"
+          ]
+        }
+      ],
+      "expertCommentary": "模拟给出大质量星系中心暗物质「应多」，观测说「偏少」，这正是理论物理学家最兴奋的不一致。此前同类证据多来自单个星系或矮星系，样本小、模型不统一；136 个星系、同一套动力学模型、跨越三个数量级质量，把这个领域从「轶事」推进到「基准」。无论最终解释是黑洞反馈还是别的机制，这篇论文都已经是下一代模拟绕不开的坐标原点。",
+      "relatedMilestones": [
+        {
+          "year": 1997,
+          "description": "Mo、Mao & White 建立星系暗物质晕绝热收缩的标准理论框架"
+        },
+        {
+          "year": 2010,
+          "description": "流体动力学模拟引入重子反馈，缓解矮星系「核心—尖峰问题」"
+        },
+        {
+          "year": 2026,
+          "description": "🔥 136 个近邻星系统一「集体称重」：大质量星系中心暗物质系统性偏低（Nature Astronomy）"
+        }
+      ],
+      "tags": [
+        "暗物质",
+        "星系动力学",
+        "中国天眼",
+        "宇宙学",
+        "数值模拟"
+      ],
+      "dateAdded": "2026-12-04",
+      "readTime": 10,
+      "status": "unread",
+      "starred": false,
+      "citations": {
+        "bibtex": "@article{lei2026darkmatter, title={Lower central dark matter densities in nearby galaxies than predicted by simulations}, journal={Nature Astronomy}, year={2026}, doi={10.1038/s41550-026-03017-y}}",
+        "formatted": "Lei Y., Zhu L., Mao S., et al. Lower central dark matter densities in nearby galaxies than predicted by simulations. Nature Astronomy (2026). DOI: 10.1038/s41550-026-03017-y."
+      },
+      "preprint": false,
+      "venue": "Nature Astronomy",
+      "arxivId": null,
+      "codeUrl": null
+    },
+    {
+      "id": "r-quantum-confocal-500photon-20261125",
+      "title": "给量子世界「对焦」：500 光子福克空间聚焦态把测量精度推高约 9 倍",
+      "field": "物理",
+      "subfield": "量子精密测量 / 量子计量",
+      "researchers": [
+        "华子越",
+        "马传龙",
+        "周亦龙",
+        "徐逸方",
+        "陈子杰",
+        "蔡伟舟",
+        "李明",
+        "邹长铃",
+        "王浩华",
+        "孙麓岩"
+      ],
+      "institution": "清华大学交叉信息研究院 / 中国科学技术大学 / 浙江大学 / 合肥国家实验室",
+      "source": {
+        "journal": "Nature",
+        "doi": "10.1038/s41586-026-11353-2",
+        "url": "https://www.nature.com/articles/s41586-026-11353-2",
+        "publicationDate": "2026-11-25"
+      },
+      "summary": "清华孙麓岩团队联合中科大、浙江大学团队，在超导电路量子电动力学平台上提出「福克空间量子共焦显微」方案，确定性制备出平均光子数高达 500 的非高斯聚焦态，并在位移测量中获得超越标准量子极限 19.20±0.20 dB 的计量增益（约 9 倍），同时刷新非高斯态光子数与量子计量增益两项纪录。",
+      "abstract": "Quantum metrology promises measurement precision beyond classical limits by exploiting large-scale quantum states, yet realizing this advantage faces two fundamental challenges: the deterministic preparation of non-trivial quantum probes and the efficient extraction of metrological information in high-dimensional Hilbert spaces. Here, we introduce quantum confocal microscopy in Fock space that addresses these challenges for a Fock-like probe state with a tightly concentrated photon-number distribution. Drawing a direct analogy between classical wave optics and quantum state evolution in a bosonic mode, we construct a confocal lens system with a quantum circuit of O(1) operational depth, realizing a bidirectional transformation between a readily obtainable coherent state and this Fock-like probe state. Using a superconducting circuit quantum electrodynamics platform, we deterministically prepare focused probe states with mean photon numbers up to N = 500, achieving a 21.5 ± 1.1 dB reduction of the photon-number variance relative to a coherent state. Using the focused states for displacement sensing, we achieve a record metrological gain of 19.20 ± 0.20 dB beyond the standard quantum limit. This work establishes quantum confocal microscopy as a compact protocol that makes high-photon-number non-Gaussian Fock-like probes experimentally accessible and measurable, providing a viable route towards quantum-enhanced precision measurement, and is readily extendable to other bosonic platforms and high-dimensional quantum many-body systems.",
+      "breakthrough": "2026 年 11 月 25 日，《自然》发表清华大学交叉信息研究院孙麓岩团队联合中国科学技术大学邹长铃、李明团队与浙江大学王浩华团队的合作成果：把经典光学里「共焦显微镜」的聚焦—成像思想整体搬进抽象的福克空间，用一套操作深度只有 O(1) 的量子线路，实现了相干态与高光子数福克型探针态之间的双向变换。\n\n量子精密测量要真正拿到超越经典极限的优势，必须同时闯过两关：一是大规模非经典量子探针的确定性制备——传统方案只在少光子区间验证原理，光子数一抬升，操控难度陡增、成功率骤降；二是高维量子态中微弱信号的高效提取——直接读取高维态容易丢失关键信息。这两关正是玻色模式量子计量长期卡住的堵点。\n\n团队设计了两片「福克空间透镜」：第一片把容易制备、分布宽泛的相干光收拢成光子高度集中的非经典聚焦态；第二片再把聚焦态重新映射回近似相干态，无需复杂的反向调控就实现了近似时间反演。在超导量子电动力学装置上，团队确定性制备出平均光子数最高达 500 的聚焦态，光子数方差只有同等平均光子数相干态的 0.71%（降低 21.5±1.1 dB），光子数恰好落在目标值的比例超过 20%；配套的量子扫描读取方案信息提取成功率超过九成。将完整流程用于微小位移探测，在使用 400 光子探针时测得超越标准量子极限 19.20±0.20 dB 的计量增益，即测量不确定度最低只有标准量子极限的约九分之一。",
+      "significance": "这项工作的关键突破是「操作复杂度不随光子数增长」：过去制备非高斯态的步骤随光子数膨胀，如今被压缩为常数深度，等于为大规模量子态提供了可扩展的制备与读出框架。《自然》审稿人评价其主要贡献在于同时给出大规模量子态的确定性制备途径与高效读出途径。\n\n它把量子精密测量从「原理演示」推进到「规模化可用」的门槛附近：高光子数非高斯探针首次变得既造得出、又读得出。方案不依赖特定硬件平台，可移植到其他玻色系统与高维多体系统；在暗物质轴子搜索、弱力探测等微弱信号场景以及灾害预警、计量标准研究中都有直接的应用前景。",
+      "innovationRating": 5,
+      "divergentExtensions": [
+        {
+          "direction": "跨领域联系",
+          "content": "把经典光学的「共焦聚焦」移植到福克空间，本质是在经典波动光学与量子态演化之间建立同构映射。这种「借类比做量子设计」的思路可能推广到其他量子光学原语（如量子成像、量子厄米—高斯模式），成为玻色系统态工程的通用设计语言。",
+          "relatedFields": [
+            "物理",
+            "计算机"
+          ]
+        },
+        {
+          "direction": "应用推演",
+          "content": "短期：把聚焦态用于超导量子比特的读取与校准，提升读出保真度；中期：接入轴子暗物质搜寻实验，用高增益探针放大极弱信号；长期：与量子纠错结合，用确定性制备的高维非高斯态作为玻色编码的逻辑资源。",
+          "relatedFields": [
+            "物理",
+            "天文"
+          ]
+        }
+      ],
+      "expertCommentary": "量子计量的「光子数—可控性」矛盾困扰了领域十余年：光子数越多增益越大，但操控难度指数上升。福克空间共焦方案用 O(1) 深度的透镜对同时解决制备与读出，且增益 19.2 dB 是超出标准量子极限的最大实验值之一。它把「量子优势」从少光子玩具系统推到数百光子的实用区间，是该方向真正的里程碑。",
+      "relatedMilestones": [
+        {
+          "year": 1980,
+          "description": "Caves 提出用压缩光突破标准量子极限，开创量子精密测量方向"
+        },
+        {
+          "year": 2021,
+          "description": " trapped-ion 二维晶体实现位移与电场的量子增强传感（Science）"
+        },
+        {
+          "year": 2026,
+          "description": "🔥 福克空间量子共焦：500 光子聚焦态 + 19.2 dB 计量增益（Nature）"
+        }
+      ],
+      "tags": [
+        "量子精密测量",
+        "超导量子电路",
+        "福克态",
+        "量子计量",
+        "非高斯态"
+      ],
+      "dateAdded": "2026-12-04",
+      "readTime": 11,
+      "status": "unread",
+      "starred": false,
+      "citations": {
+        "bibtex": "@article{hua2026confocal, title={Quantum-enhanced sensing with 500 photons via Fock-space confocal focusing}, journal={Nature}, year={2026}, doi={10.1038/s41586-026-11353-2}}",
+        "formatted": "Hua Z., Ma C., Zhou Y., et al. Quantum-enhanced sensing with 500 photons via Fock-space confocal focusing. Nature (2026). DOI: 10.1038/s41586-026-11353-2."
+      },
+      "preprint": false,
+      "venue": "Nature",
+      "arxivId": null,
+      "codeUrl": null
+    },
+    {
+      "id": "r-perovskite-tandem-308-20261125",
+      "title": "一个分子推过 30% 这道坎：全钙钛矿叠层电池认证效率 30.8% 刷新世界纪录",
+      "field": "化学",
+      "subfield": "光伏材料 / 钙钛矿太阳能电池",
+      "researchers": [
+        "杨少敏",
+        "兰春祥",
+        "曾苗苗",
+        "郭瑞",
+        "陈俊",
+        "荣耀光",
+        "李雄"
+      ],
+      "institution": "海南大学空天智能学院 / 华中科技大学武汉光电国家研究中心 / 武汉理工大学",
+      "source": {
+        "journal": "Nature",
+        "doi": "10.1038/s41586-026-11465-9",
+        "url": "https://www.nature.com/articles/s41586-026-11465-9",
+        "publicationDate": "2026-11-25"
+      },
+      "summary": "海南大学李雄团队提出「原位氧化还原转化」新策略：让对氨基苯甲酰肼（ABH）分子在电池制备与运行全生命周期内自我转化，同步解决全钙钛矿叠层电池的效率与稳定性瓶颈，窄带隙子电池认证稳态效率 25.2%、叠层电池认证稳态效率 30.8%（实验室瞬时最高 31.1%），双双刷新全球公开纪录。",
+      "abstract": "All-perovskite tandem solar cells (TSCs) are gaining prominence due to their ability to surpass the efficiency limit of single-junction perovskite solar cells (PSCs). However, the efficiency and stability of all-perovskite TSCs are limited by chemical instability at the hole transport layer/perovskite interface in the tin-lead (Sn-Pb) narrow-bandgap subcell, which introduces deep trap states from tin cations and promotes non-radiative recombination. Here we incorporate a redox-converted molecule of p-aminobenzohydrazide (ABH) into poly(3,4-ethylenedioxythiophene):polystyrene sulfonate (PEDOT:PSS) that neutralizes PSS acidity, heals Sn4+ defects, and generates a dipole passivation effect upon oxidation. During the preparation of Sn-Pb perovskites, ABH suppresses interfacial oxidation by reducing Sn4+ defects and converts to p-aminobenzaldehyde (ABD), which suppresses photogenerated hole-induced Sn2+ oxidation, aligning energy levels for efficient hole extraction. The in situ redox-converted molecule stabilizes the buried interface during both device fabrication and operation, reduces non-radiative recombination and enhances stability. The resulting narrow-bandgap Sn-Pb PSC achieves a power conversion efficiency (PCE) of 25.4% (certified 25.2%) with an open-circuit voltage of 0.92 V and a fill factor of 83.4%. Integrated into monolithic all-perovskite TSCs, the device delivers a PCE of 31.1% (certified 30.8%) together with enhanced thermal (ISOS-D-2I, 85 °C) and operational stability (ISOS-L-1I) under inert conditions.",
+      "breakthrough": "2026 年 11 月 25 日，《自然》发表海南大学李雄教授团队联合华中科技大学、武汉理工大学团队的成果：用一个会「自我转化」的小分子，同时治好了全钙钛矿叠层电池「提效必降稳」的老毛病。\n\n全钙钛矿叠层电池用上下两层子电池分别吸收不同波段阳光，是突破单结效率天花板的关键路线，但窄带隙锡铅子电池的底部空穴传输层 PEDOT:PSS 酸性强、易吸湿，在制备退火与光照运行中会让二价锡氧化成四价锡，产生深能级缺陷，导致性能快速衰减。\n\n团队把对氨基苯甲酰肼（ABH）掺入 PEDOT:PSS：制备阶段，它中和 PSS 的酸性环境、把失效的四价锡还原回二价锡，修复氧化损伤；工作阶段，ABH 原位转化为对氨基苯甲醛（ABD），抑制光生空穴引发的锡氧化，并形成稳定防护偶极场，同步优化能级排列、加速空穴提取。一个分子覆盖了从制造到运行的全生命周期防护。\n\n权威认证数据显示：窄带隙锡铅子电池认证稳态效率 25.2%（同类单结世界纪录），叠层电池认证稳态效率 30.8%、瞬时最高 31.1%，刷新全球公开纪录；器件连续光照 1000 小时后仍保留 85% 以上初始性能，并在 85°C 高温（ISOS-D-2I）测试中表现出显著的热稳定性。",
+      "significance": "30% 是全钙钛矿叠层路线对比晶硅确立「代际优势」的心理关口，此前的公开纪录长期徘徊在 29% 附近。这项工作把界面稳定性问题从定性描述推进到有明确化学机制可循的工程化阶段——失效分子被还原、防护分子原位生成，每一步都有化学方程式可依。\n\n全钙钛矿叠层具备轻质超薄、高功率密度、可柔性制备的特性，是光伏建筑一体化、便携电源、可穿戴能源乃至空天能源应用的关键底层技术。1 平方厘米、1000 小时、30.8% 三组数字标记的不是终点，而是从分子设计通往产业化的新起点——下一步是与产业端联合开展大面积制备与户外工况的工程化验证。",
+      "innovationRating": 5,
+      "divergentExtensions": [
+        {
+          "direction": "跨领域联系",
+          "content": "「氧化还原自我转化」分子让界面钝化从静态涂层变成动态自修复系统，这一思路与生物体的氧化还原平衡机制异曲同工，可推广到 LED、探测器等所有含锡铅钙钛矿的器件。",
+          "relatedFields": [
+            "化学",
+            "材料"
+          ]
+        },
+        {
+          "direction": "应用推演",
+          "content": "短期：与产业联合推进大面积组件与封装协同验证；中期：适配空天高功率重量比电源需求；长期：以「分子全生命周期防护」范式重塑叠层光伏的界面工程学。",
+          "relatedFields": [
+            "化学",
+            "工程"
+          ]
+        }
+      ],
+      "expertCommentary": "钙钛矿叠层电池的「效率—稳定性跷跷板」是产业化的核心死结，以往策略往往顾此失彼。ABH 的妙处在于它不是一个钝化剂，而是一套会随工况自动切换角色的「分子防护系统」：制备期当还原剂、运行期当防护偶极场。认证 30.8% + 千小时 85% 保持率，第一次让这条路线同时拿到效率和耐久两张牌。",
+      "relatedMilestones": [
+        {
+          "year": 2018,
+          "description": "全钙钛矿叠层电池效率突破 20%，窄带隙锡铅子电池成为效率瓶颈"
+        },
+        {
+          "year": 2023,
+          "description": "全钙钛矿叠层认证效率逼近 28%，界面稳定性被确认为核心短板"
+        },
+        {
+          "year": 2026,
+          "description": "🔥 原位氧化还原转化策略：认证 30.8% + 千小时稳定，双纪录刷新（Nature）"
+        }
+      ],
+      "tags": [
+        "钙钛矿",
+        "叠层太阳能电池",
+        "光伏",
+        "界面钝化",
+        "世界纪录"
+      ],
+      "dateAdded": "2026-12-04",
+      "readTime": 10,
+      "status": "unread",
+      "starred": false,
+      "citations": {
+        "bibtex": "@article{yang2026abh, title={An in situ redox-converted molecule for all-perovskite tandem solar cells}, journal={Nature}, year={2026}, doi={10.1038/s41586-026-11465-9}}",
+        "formatted": "Yang S., Lan C., Zeng M., et al. An in situ redox-converted molecule for all-perovskite tandem solar cells. Nature (2026). DOI: 10.1038/s41586-026-11465-9."
+      },
+      "preprint": false,
+      "venue": "Nature",
+      "arxivId": null,
+      "codeUrl": null
+    },
+    {
+      "id": "r-lichen-drought-gene-20261125",
+      "title": "从荒漠地衣里挖出「抗旱密码」：真菌基因 EpTFIIAγ 让小麦旱地产量提升近三成",
+      "field": "生物",
+      "subfield": "植物科学 / 作物遗传改良",
+      "researchers": [
+        "杜琳颖",
+        "李芳芳",
+        "钱旭",
+        "毛虎德",
+        "康振生",
+        "魏江春"
+      ],
+      "institution": "西北农林科技大学 / 中国科学院微生物研究所",
+      "source": {
+        "journal": "Nature",
+        "doi": "10.1038/s41586-026-11151-w",
+        "url": "https://www.nature.com/articles/s41586-026-11151-w",
+        "publicationDate": "2026-11-25"
+      },
+      "summary": "西北农林科技大学康振生院士、毛虎德研究员团队联合中科院微生物所魏江春院士团队，从荒漠地衣石果衣真菌基因组中挖掘出抗逆基因 EpTFIIAγ，跨物种导入小麦、水稻、玉米后打破「抗旱与高产难以兼顾」的育种死结：干旱条件下单株产量提升 19.7%–42.4%，正常供水下部分作物仍可增产。",
+      "abstract": "Drought is a major environmental constraint limiting global crop production. On average, crop productivity typically declines by 30-40% in moderate-drought years, whereas extreme droughts trigger far greater reductions. As droughts become longer and more intense due to climate change, adverse effects on crop productivity are expected to escalate. Breaking the trade-offs between stress resistance and yield is key to advancing crop genetic improvement as climate change sets in and the world population grows, but this is challenging for drought stress. Here we show that heterologous expression of EpTFIIA gamma, a gene encoding a transcription factor induced by osmotic stress in an extremophile lichen mycobiont, partially decouples trade-offs between stress resistance and grain production, enhancing plot yields of five wheat cultivars under water deficit by 19.4-32.8%, and per-plant yields of rice and maize by 19.7-42.4% in the greenhouse and multiple field environments. EpTFIIA gamma physically interacts with endogenous transcriptional activators to synergistically enhance both stress-responsive and developmental transcriptional programs, simultaneously boosting photosynthetic capacity and water-use efficiency, while delaying senescence via multiple physiological and developmental enhancements, ultimately increasing grain yields. EpTFIIA gamma uncouples antagonistic stress-response and biomass production pathways in multiple crops and delivers a straightforward and broad-spectrum strategy for sustainably improving staple-crop yields regardless of water availability.",
+      "breakthrough": "2026 年 11 月 25 日，《自然》在线发表西北农林科技大学康振生院士/毛虎德研究员团队联合中国科学院微生物研究所魏江春院士团队的成果——这项研究始于 2017 年一场学术会议间隙的闲聊：「地衣真菌身上的抗旱基因，能不能挪到小麦身上？」\n\n作物育种长期存在一个死结：抗旱能力提升往往伴随产量下降，高产品种又普遍耐旱性偏弱。团队把目光投向能在极端干旱生境中长期生存的地衣——石果衣真菌基因组共 9285 个基因，团队从 1004 个胁迫条件下更活跃的基因中层层筛选出约 20 个候选，再逐一导入小麦验证，最终锁定渗透胁迫诱导转录因子基因 EpTFIIAγ。\n\n跨物种遗传转化与多年份、多地点、多遗传背景田间试验（覆盖陕西、山西、河北、甘肃、新疆）证明：该基因使 5 个小麦品种在水分亏缺下小区产量提升 19.4%–32.8%，水稻和玉米单株产量在温室与多田环境下提升 19.7%–42.4%；正常供水时部分作物同样增产。机制上，EpTFIIAγ 蛋白 N 端特殊的内在无序区是功能核心——它通过与内源转录激活因子的多价互作「嵌入」植物原有调控网络，协同增强逆境响应与发育程序，同时提高光合能力与水分利用效率、延缓衰老，从而化解抗旱与产量的此消彼长。",
+      "significance": "这项研究跳出了「只从作物里筛基因」的传统思路，证明荒漠极端生物是一座待挖掘的基因宝库，为转录调控「涌现特异性」理论提供了重要实验佐证。它打破了转录因子依赖单一结构域精准识别靶基因的传统认知：一个外源基因不是「插队」，而是以多层级互作模式整体融入宿主调控网络。\n\n从应用看，EpTFIIAγ 通用性强、适配场景广：跨物种、跨遗传背景、多年多点的系统验证在业内罕见，直接回应了气候变化下干旱对全球粮食生产的威胁，对旱区粮食安全与种业创新具有现实意义——面对全球频发的极端干旱，答案可能就藏在荒漠的岩石上。",
+      "innovationRating": 5,
+      "divergentExtensions": [
+        {
+          "direction": "跨领域联系",
+          "content": "EpTFIIAγ 靠 N 端内在无序区通过「多价互作」嵌入宿主网络，与相分离凝聚体的多价作用机制相通——无序区介导的「涌现特异性」可能成为合成生物学设计外源基因的通用原则。",
+          "relatedFields": [
+            "生物",
+            "医学"
+          ]
+        },
+        {
+          "direction": "应用推演",
+          "content": "短期：在旱区小麦主产区开展多环境品种测试与安全评估；中期：拓展至大豆、棉花等作物及耐盐碱场景；长期：建立「极端环境生物基因库」，系统挖掘抗逆基因资源。",
+          "relatedFields": [
+            "生物",
+            "环境"
+          ]
+        }
+      ],
+      "expertCommentary": "抗旱与高产的权衡是作物科学几十年未解的经典难题，绝大多数「抗旱基因」一导入就减产。EpTFIIAγ 的价值不在「又一个抗旱基因」，而在它证明了权衡可以被部分解耦：同一基因在干旱下延缓衰老、在供水充足下提升光合，环境依需切换角色。近十年的田间验证规模在《自然》植物论文中极为罕见，这是从概念到田间的完整闭环。",
+      "relatedMilestones": [
+        {
+          "year": 2017,
+          "description": "康振生与魏江春在学术会议间隙提出「把地衣抗旱基因挪到小麦」的设想"
+        },
+        {
+          "year": 2014,
+          "description": "石果衣（Endocarpon pusillum）基因组测序完成，揭示地衣真菌干旱适应机制"
+        },
+        {
+          "year": 2026,
+          "description": "🔥 EpTFIIAγ 跨物种导入主粮作物，打破抗旱—产量权衡（Nature）"
+        }
+      ],
+      "tags": [
+        "抗旱",
+        "作物育种",
+        "地衣",
+        "转录因子",
+        "粮食安全"
+      ],
+      "dateAdded": "2026-12-04",
+      "readTime": 11,
+      "status": "unread",
+      "starred": false,
+      "citations": {
+        "bibtex": "@article{du2026extremophile, title={An extremophile transgene improves drought resistance and yield in cereals}, journal={Nature}, year={2026}, doi={10.1038/s41586-026-11151-w}}",
+        "formatted": "Du L., Li F., Qian X., et al. An extremophile transgene improves drought resistance and yield in cereals. Nature (2026). DOI: 10.1038/s41586-026-11151-w."
+      },
+      "preprint": false,
+      "venue": "Nature",
+      "arxivId": null,
+      "codeUrl": null
+    },
+    {
+      "id": "r-mosquito-clock-heat-20261120",
+      "title": "生物钟基因「掉了一段」反而耐热：疟蚊高温适应与传疟效能的遗传机制被揭示",
+      "field": "医学",
+      "subfield": "媒介生物学 / 疟疾防控",
+      "researchers": [
+        "王官栋",
+        "孙佩璐",
+        "杨丙辰",
+        "王义冠",
+        "刘竞男",
+        "詹帅",
+        "王四宝"
+      ],
+      "institution": "中国科学院分子植物科学卓越创新中心 / 上海师范大学",
+      "source": {
+        "journal": "Cell",
+        "doi": "10.1016/j.cell.2026.10.049",
+        "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01342-5",
+        "publicationDate": "2026-11-20"
+      },
+      "summary": "中科院分子植物科学卓越创新中心王四宝团队联合詹帅团队与上海师范大学刘竞男团队，在城市疟疾主要传播媒介斯氏按蚊中发现核心生物钟基因 timeless 的天然 5kb 缺失突变：它让雄蚊在高温下获得交配竞争优势、让雌蚊对疟原虫易感性显著升高，首次揭示生物钟自然变异同时驱动蚊虫高温适应与疟疾传播效能。",
+      "abstract": "Anopheles stephensi, a malaria-transmitting mosquito, has invaded Africa and rapidly adapts to the high temperatures in urban settings. However, the molecular basis of its thermal adaptation remains unclear. Here, we identified a variant of a 5-kb deletion in the circadian clock gene timeless (tim-5kb) that rose to high frequency after 3 years of rearing at high laboratory temperatures. The tim+/-5kb heterozygous males maintain stable expression of the period gene at high temperatures, conferring a competitive mating advantage through the increased expression of the adipokinetic hormone gene AKH1 to promote energy mobilization and flight activity, together with the upregulation of fatty acyl-CoA reductase genes FAR3 and FAR5 to enhance the production of heptacosane pheromone. Moreover, heterozygous females exhibit increased susceptibility to Plasmodium infection, increasing malaria transmission potential. These findings reveal a circadian-based genetic mechanism that may underlie thermal adaptation in An. stephensi and hold important implications for malaria control in Africa.",
+      "breakthrough": "2026 年 11 月 20 日，《细胞》发表中国科学院分子植物科学卓越创新中心王四宝团队、詹帅团队联合上海师范大学刘竞男团队的研究。斯氏按蚊是城市疟疾的主要传播媒介，近年从亚洲入侵非洲多国，被认为与非洲城市疟疾复燃直接相关，其「为什么这么耐热」一直是防控关键之谜。\n\n团队历时 3 年，把斯氏按蚊置于白天 32°C、夜晚 30°C 的高温环境连续培养约 80 代，与 27°C 常温组做群体基因组比较，发现核心生物钟基因 timeless（tim）序列中存在约 5kb 的大片段缺失突变（tim-5kb）：常温种群中频率仅 2.08%，高温饲养三年后飙升至 28.65%。野外基因组数据中也发现了功能等价的提前终止突变，且具相似表型，证明该变异在自然种群中真实存在并受高温选择。\n\n机制层面呈现罕见的「一因两效、性别分治」：杂合雄蚊在高温下维持 period 基因稳定表达，通过上调激脂激素基因 AKH1 促进能量动员与飞行活性，同时上调脂肪酸酰基-CoA 还原酶基因 FAR3/FAR5 增强庚二十烷信息素合成，获得高温交配竞争优势；而杂合雌蚊抗疟免疫防御被削弱，感染恶性疟原虫的比例从 74% 升至 97.5%，卵囊与子孢子数量大幅提升。半野外交配竞争实验进一步证明，该等位基因频率连续三代升高且超出中性漂变预期。",
+      "significance": "这是首次把「生物钟基因自然变异」与「媒介昆虫高温适应 + 病原传播效能」完整串联的分子遗传机制研究：同一个突变在雄蚊中是高温「福利」，在雌蚊中却是传播疟疾的「帮凶」，将生物钟调控、能量代谢、求偶化学通讯与抗疟免疫四条通路连成一张网。\n\n对全球疟疾防控而言， tim-5kb 可作为斯氏按蚊种群遗传监测与疟疾传播风险评估的天然分子标记——随着气候变暖，这一突变可能随高温选择在入侵种群中持续富集，提前监测其频率变化有助于锁定高风险地区、制定针对性防控策略。2024 年全球疟疾病例约 2.82 亿、死亡约 61 万，这项工作为「气候变化×传染病」这一时代命题提供了机制层面的答案。",
+      "innovationRating": 4,
+      "divergentExtensions": [
+        {
+          "direction": "跨领域联系",
+          "content": "「同一突变、性别特异表型」的机制与果蝇、线虫中的性别二态性调控网络遥相呼应；生物钟基因作为环境适应「枢纽」的角色，为研究气候变化下其他媒介昆虫（如白纹伊蚊）的适应性演化提供了可复制框架。",
+          "relatedFields": [
+            "医学",
+            "生物"
+          ]
+        },
+        {
+          "direction": "应用推演",
+          "content": "短期：将 tim-5kb 纳入非洲城市疟疾监测体系的分子标记组合；中期：评估基于 tim 基因座的种群压制或基因驱动策略；长期：构建「气温—突变频率—传播风险」的预测模型。",
+          "relatedFields": [
+            "医学",
+            "环境"
+          ]
+        }
+      ],
+      "expertCommentary": "耐热基因通常被想象成「热休克蛋白」类成员，这篇研究出人意料地指向生物钟核心基因——而且是一个天然缺失突变，不是实验室造出来的。80 代高温进化实验 + 半野外竞争实验 + 野外等位验证的三重证据链非常扎实。「一因两效」的性别分治设计既是演化生物学的漂亮案例，也是公共卫生领域的预警信号：蚊子越耐热，城市疟疾风险越高。",
+      "relatedMilestones": [
+        {
+          "year": 2012,
+          "description": "斯氏按蚊入侵非洲之角，成为城市疟疾复燃的主要媒介"
+        },
+        {
+          "year": 2020,
+          "description": "生物钟基因变异影响昆虫季节性适应的研究开始积累"
+        },
+        {
+          "year": 2026,
+          "description": "🔥 timeless 天然缺失突变同时驱动高温适应与疟疾传播效能（Cell）"
+        }
+      ],
+      "tags": [
+        "疟疾",
+        "生物钟",
+        "高温适应",
+        "媒介昆虫",
+        "气候变化"
+      ],
+      "dateAdded": "2026-12-04",
+      "readTime": 10,
+      "status": "unread",
+      "starred": false,
+      "citations": {
+        "bibtex": "@article{wang2026timeless, title={A natural mutation of timeless enhances mosquito thermal adaptation and malaria parasite transmission}, journal={Cell}, year={2026}, doi={10.1016/j.cell.2026.10.049}}",
+        "formatted": "Wang G., Sun P., Yang B., et al. A natural mutation of timeless enhances mosquito thermal adaptation and malaria parasite transmission. Cell (2026). DOI: 10.1016/j.cell.2026.10.049."
+      },
+      "preprint": false,
+      "venue": "Cell",
+      "arxivId": null,
+      "codeUrl": null
+    },
+    {
+      "id": "r-plant-insect-sensing-20261111",
+      "title": "植物也能「感觉」虫咬：水稻用核酸结合蛋白 NIB1 侦破害虫留下的分子指纹",
+      "field": "生物",
+      "subfield": "植物免疫 / 植物抗虫",
+      "researchers": [
+        "郭晓祥",
+        "黄佳发",
+        "赵静彤",
+        "万里",
+        "陈晓亚"
+      ],
+      "institution": "中国科学院分子植物科学卓越创新中心 / 中国科学院大学",
+      "source": {
+        "journal": "Nature",
+        "doi": "10.1038/s41586-026-11259-z",
+        "url": "https://www.nature.com/articles/s41586-026-11259-z",
+        "publicationDate": "2026-11-11"
+      },
+      "summary": "中科院分子植物科学卓越创新中心陈晓亚院士、万里团队揭示植物「感知」昆虫取食的新机制：害虫口器分泌的 T2 核酸酶降解植物 RNA 时产生 2′,3′-环核苷酸「预警信号」，被水稻核酸结合蛋白 NIB1 捕获后形成核内凝聚体、招募免疫枢纽 EDS1 启动防御——这是一条广谱的抗虫免疫通路。",
+      "abstract": "RNA-derived 2',3'-cyclophosphate-terminated nucleotides act as immune signalling molecules in prokaryotes and eukaryotes, but how plants perceive them remains unknown. Sucking insects inject digestive enzymes including RNases into the host plant to acquire nutrients. Here we demonstrate that NIB1, a glycine-rich RNA-binding protein in rice, senses 2',3'-cyclic nucleotide monophosphates (2',3'-cNMPs; 2',3'-cAMP and 2',3'-cGMP) and adenylyl-(3'>5')-guanosine 2',3'-cyclic phosphate (ApG>p) produced by a salivary T2 ribonuclease of green stink bug during feeding. Binding of the RNase products promotes formation of nuclear condensates containing NIB1, which recruit the core immune regulator Enhanced Disease Susceptibility 1 (EDS1) and activate defence, potentially contributing to the immune signalling of Toll/interleukin-1 receptor (TIR) proteins that also produce the nuclease products. Exogenous application of 2',3'-cAMP, 2',3'-cGMP or ApG>p elicits NIB1 and EDS1-mediated immune responses. Our findings unveil a conserved pathway in plants, in which glycine-rich RNA-binding proteins perceive the nuclease-generated second messengers to launch defence and point to a potential link between plant TIR nuclease activity and EDS1 signalling.",
+      "breakthrough": "2026 年 11 月 11 日，《自然》发表中国科学院分子植物科学卓越创新中心陈晓亚院士与万里研究员团队的研究，回答了一个植物保护领域的基本问题：没有神经系统的植物，能否「感觉」到昆虫正在取食？\n\n稻绿蝽取食时会向植物组织分泌 T2 核酸酶 NVR1，降解植物 RNA 以获取营养。团队发现，这个「破坏行为」的副产品恰好成了破案线索：RNA 降解产生的一类小分子——2′,3′-环核苷酸（2′,3′-cAMP、2′,3′-cGMP 及 ApG>p）——就像昆虫留下的「分子指纹」。水稻中富含甘氨酸的核酸结合蛋白 NIB1 捕获这些信号后，在细胞核内集结形成凝聚体，招募免疫中心枢纽蛋白 EDS1，拉响下游抗虫防御警报，构成「感知信号—拉响警报—启动防御」的完整链条。\n\n更关键的是「广谱」二字：与 NVR1 同源的分泌型 T2 核酸酶广泛存在于稻纵卷叶螟、绿盲蝽、棉铃虫等害虫中，而 NIB1 类核酸结合蛋白在陆生植物中普遍存在——类似的「分子预警」过程可能发生在众多植物与害虫之间。外源施加 2′,3′-环核苷酸即可直接激发 NIB1–EDS1 介导的免疫响应，显示出作为「植物疫苗」的应用潜力。研究还提示植物 TIR 蛋白（自身也能产生此类核酸酶产物）的免疫信号可能与 EDS1 通路存在深层关联。",
+      "significance": "这项工作把植物抗虫免疫从「被动识别」推进到「主动侦测」：植物监测的不是昆虫本身，而是昆虫消化行为的化学后果——一种相当聪明的间接感知策略，因为无论害虫如何演化出口器成分，只要靠核酸酶取食，就会留下同样的「指纹」。\n\n从应用角度，2′,3′-环核苷酸作为植物免疫诱导剂可直接喷施使用，为抗虫基因挖掘、抗虫新品种培育和新型「植物疫苗」开发提供了全新切入点；从基础角度，它把原核与真核共用的 2′,3′-环核苷酸免疫信号通路延伸到植物，并暗示 TIR 核酸酶活性与 EDS1 信号之间的潜在桥梁，可能改写植物先天免疫教科书的章节。",
+      "innovationRating": 5,
+      "divergentExtensions": [
+        {
+          "direction": "跨领域联系",
+          "content": "NIB1 结合信号分子后在核内形成凝聚体招募 EDS1，是植物免疫中「相分离凝聚体」介导信号转导的新案例，与动物免疫中 SEPHIN/Sarm1 的 2′,3′-cAMP 感知机制遥相呼应——环核苷酸第二信使可能是跨界的古老免疫语言。",
+          "relatedFields": [
+            "生物",
+            "医学"
+          ]
+        },
+        {
+          "direction": "应用推演",
+          "content": "短期：开发基于 2′,3′-cAMP/cGMP 的广谱植物免疫诱导剂；中期：编辑 NIB1/EDS1 通路培育抗虫品种；长期：构建「昆虫取食指纹」监测网络用于田间虫情预警。",
+          "relatedFields": [
+            "生物",
+            "农业"
+          ]
+        }
+      ],
+      "expertCommentary": "植物免疫研究的传统范式是「受体—效应蛋白」军备竞赛：害虫变一个招，植物就得进化一个新受体。这项研究的巧妙之处在于植物不跟害虫比武器，而是盯着它的「作案后果」——核酸降解产物——做检测，一劳永逸。这也解释了它为何是广谱机制。NIB1 凝聚体招募 EDS1 的细节还暗示了 TIR–EDS1 这条植物免疫主干通路的新入口，基础与应用双重价值兼备。",
+      "relatedMilestones": [
+        {
+          "year": 2016,
+          "description": "2′,3′-环核苷酸被确认为真核细胞免疫应激响应的第二信使"
+        },
+        {
+          "year": 2023,
+          "description": "TIR 蛋白核苷酸酶活性与植物 EDS1 免疫信号关联被建立"
+        },
+        {
+          "year": 2026,
+          "description": "🔥 NIB1 感知害虫核酸酶产物启动广谱抗虫防御（Nature）"
+        }
+      ],
+      "tags": [
+        "植物免疫",
+        "抗虫",
+        "核酸酶",
+        "环核苷酸",
+        "凝聚体"
+      ],
+      "dateAdded": "2026-12-04",
+      "readTime": 10,
+      "status": "unread",
+      "starred": false,
+      "citations": {
+        "bibtex": "@article{guo2026nib1, title={A plant RNA-binding protein senses 2',3'-cNMP produced by insect effectors}, journal={Nature}, year={2026}, doi={10.1038/s41586-026-11259-z}}",
+        "formatted": "Guo X.-X., Huang J.-F., Zhao J.-T., et al. A plant RNA-binding protein senses 2',3'-cNMP produced by insect effectors. Nature (2026). DOI: 10.1038/s41586-026-11259-z."
+      },
+      "preprint": false,
+      "venue": "Nature",
+      "arxivId": null,
+      "codeUrl": null
+    },
+    {
+      "id": "r-fast-cancer-gene-circuit-20261104",
+      "title": "让癌细胞「忙中出错」自毁：移码激活基因回路 FAST 实现癌症选择性焦亡治疗",
+      "field": "医学",
+      "subfield": "合成生物学 / 肿瘤治疗",
+      "researchers": [
+        "王秋懿",
+        "陈奥",
+        "刘垚棋",
+        "高向东",
+        "毛圆辉"
+      ],
+      "institution": "浙江大学医学院 / 浙江大学医学院附属第二医院 / 良渚实验室",
+      "source": {
+        "journal": "Nature",
+        "doi": "10.1038/s41586-026-11200-4",
+        "url": "https://www.nature.com/articles/s41586-026-11200-4",
+        "publicationDate": "2026-11-04"
+      },
+      "summary": "浙江大学毛圆辉团队发现癌细胞普遍存在「密码子对依赖性核糖体移码」这一翻译失调特征（正常细胞约 3%，部分癌细胞接近 40%），并据此设计移码激活的合成治疗回路 FAST：正常细胞读不懂「杀伤编码」，癌细胞高频移码后表达焦亡效应蛋白 gasdermin D 自毁——结直肠癌与胰腺癌小鼠模型中显著肿瘤消退且与免疫治疗协同。",
+      "abstract": "Ribosomal frameshifting, an uncommon translational recoding event, is best known for its regulatory roles in viral gene expression, whereas its physiological relevance in mammals remains poorly understood. Here we show that specific codon pairs trigger efficient -1 frameshifting preferentially in cancer cells. Mechanistically, this recoding arises from ribosomal pausing associated with tRNA and amino acid availability, and is amplified by impaired ribosome quality control and sustained phosphorylation of ribosomal protein S6. We found that this codon-pair-specific frameshifting represents an intrinsic state of translational dysregulation, which is prevalent across cancer cells and reshapes protein synthesis. Taking advantage of this frameshifting-permissive state in cancer cells, we engineered a frameshifting-activated synthetic therapeutic circuit (FAST) that conditionally expresses the pyroptotic effector gasdermin D. FAST is activated across diverse cancer cell types, inducing potent and selective pyroptosis, while sparing normal tissues from detectable toxicity. As a proof of concept, systemic AAV9-mediated delivery of FAST in mouse models of colorectal and pancreatic cancer elicited pronounced tumour regression, robust immune activation and synergistic effects with immune checkpoint blockade. Collectively, these findings reveal codon-pair-dependent ribosomal frameshifting as a feature of translational dysregulation in cancer cells and establish translation-coupled gene circuits as a strategy for cancer-selective therapy.",
+      "breakthrough": "2026 年 11 月 4 日，《自然》发表浙江大学医学院/良渚实验室毛圆辉研究员团队的成果。核糖体「移码」是读取基因时偶尔「读错行」的翻译重编码事件，此前主要见于病毒；团队却发现，癌细胞因 tRNA/氨基酸可用性失衡引发核糖体停顿、叠加核糖体质量控制受损与 S6 蛋白持续磷酸化，普遍处于「允许移码」的失调状态——普通细胞中特定序列诱导的移码频率平均约 3%，部分癌细胞竟接近 40%。\n\n这不是一个观察就完事的发现。团队据此设计了移码激活合成治疗回路 FAST：把焦亡效应蛋白 gasdermin D 的编码信息放进另一套阅读框，并在前方安插易诱发移码的密码子对序列——相当于给「自爆配方」加了一段只有癌细胞才解得开的「密钥」。正常细胞核糖体大多沿原框架读取，读不出杀伤蛋白；癌细胞高频移码，读出 gasdermin D 后发生强效焦亡。FAST 在多种癌细胞中被激活并保持选择性，正常组织无可检测毒性。\n\n概念验证层面，全身性 AAV9 递送 FAST 在结直肠癌和胰腺癌小鼠模型中引发显著肿瘤消退、强烈免疫激活，并与免疫检查点阻断产生协同效应——胰腺癌这种「免疫冷肿瘤」也出现了免疫激活，尤为难得。",
+      "significance": "癌症治疗的核心矛盾是「无法有效区分正常细胞和癌细胞」，现有方案大多在杀伤力与毒性之间艰难权衡。FAST 换了一条思路：不区分癌细胞的「身份」，而利用它的「行为」——翻译失调这一癌症的内在状态本身就是治疗靶点，选择性不依赖任何特定突变，因此可能广泛适用。\n\n这是「翻译偶联基因回路」作为癌症选择性治疗策略的首次系统确立：基因回路的治疗逻辑由靶细胞的翻译程序本身执行，比传统「启动子驱动」方案多了一层翻译水平的保险。移码现象从「病毒的专利」变成「哺乳动物生理与疾病的新维度」，也为其他疾病（如翻译失调相关的神经退行性疾病）提供了「借错误之身行治疗之实」的设计模板。",
+      "innovationRating": 5,
+      "divergentExtensions": [
+        {
+          "direction": "跨领域联系",
+          "content": "FAST 的「密码子对密钥」本质上是一种基于翻译动力学的条件表达门控，与合成生物学中的 logic gate、网络安全里的零知识验证有神似之处——只有掌握特定「内部状态」的细胞才能读出载荷。",
+          "relatedFields": [
+            "医学",
+            "计算机"
+          ]
+        },
+        {
+          "direction": "应用推演",
+          "content": "短期：优化 AAV 递送组织嗜性与剂量窗口，推进大动物模型；中期：扩展至转移瘤与免疫治疗联合方案的临床转化；长期：开发基于翻译状态诊断的「移码指数」作为癌症分型新指标。",
+          "relatedFields": [
+            "医学",
+            "生物"
+          ]
+        }
+      ],
+      "expertCommentary": "肿瘤合成生物学近年的瓶颈在「开关」：启动子特异性不够、微环境响应不可靠。毛圆辉团队把开关下沉到核糖体层面，利用的不是某个突变，而是癌细胞普遍的翻译失调——这是一个「平台级」的洞察。从发现现象（3%→40%）到交付疗法（AAV9 全身给药 + 免疫协同），一年内走完概念闭环，速度和完整度都罕见。焦亡引发的免疫激活叠加检查点抑制，是最有临床想象力的组合。",
+      "relatedMilestones": [
+        {
+          "year": 2000,
+          "description": "病毒 -1 程序化移码机制被系统阐明，成为翻译重编码的经典范式"
+        },
+        {
+          "year": 2020,
+          "description": "gasdermin 家族介导的细胞焦亡通路被完整确立"
+        },
+        {
+          "year": 2026,
+          "description": "🔥 癌细胞普遍移码失调被发现，FAST 回路实现翻译偶联的癌症选择性治疗（Nature）"
+        }
+      ],
+      "tags": [
+        "核糖体移码",
+        "合成生物学",
+        "焦亡",
+        "基因治疗",
+        "肿瘤免疫"
+      ],
+      "dateAdded": "2026-12-04",
+      "readTime": 11,
+      "status": "unread",
+      "starred": false,
+      "citations": {
+        "bibtex": "@article{wang2026fast, title={Cancer-selective gene circuits via intrinsic ribosomal frameshifting}, journal={Nature}, year={2026}, doi={10.1038/s41586-026-11200-4}}",
+        "formatted": "Wang Q., Chen A., Liu Y., et al. Cancer-selective gene circuits via intrinsic ribosomal frameshifting. Nature 659, 806-815 (2026). DOI: 10.1038/s41586-026-11200-4."
+      },
+      "preprint": false,
+      "venue": "Nature",
+      "arxivId": null,
+      "codeUrl": "https://github.com/YHMao-Ribo/FS_from_Ribo"
+    },
+    {
+      "id": "r-mlct-carbon-radical-20261104",
+      "title": "打破可逆宿命：不可逆金属—配体电荷转移驱动碳自由基生成，自由基化学不再受还原电位束缚",
+      "field": "化学",
+      "subfield": "光化学 / 有机合成",
+      "researchers": [
+        "韦智强",
+        "李翔",
+        "肖琳",
+        "何宇",
+        "倪传法",
+        "薛小松",
+        "胡金波"
+      ],
+      "institution": "中国科学院上海有机化学研究所（氟氮化学与先进材料全国重点实验室）/ 上海科技大学",
+      "source": {
+        "journal": "Nature",
+        "doi": "10.1038/s41586-026-11368-9",
+        "url": "https://www.nature.com/articles/s41586-026-11368-9",
+        "publicationDate": "2026-11-04"
+      },
+      "summary": "中科院上海有机所胡金波课题组和薛小松课题组设计并分离得到一类可分离表征的铜—杂芳基砜配合物，可见光照射下通过 MLCT 激发态驱动配体 C–S 键不可逆断裂生成碳自由基——突破了传统 MLCT「高度可逆」的宿命，且自由基生成能力基本不受底物还原电位限制，氟烷基与非氟伯、仲、叔（乃至甲基）烷基自由基均可高效生成。",
+      "abstract": "Metal-to-ligand charge transfer (MLCT) is a fundamental photo-induced process that underpins a broad range of energy- or electron-transfer events. In the absence of productive substrate engagement, the MLCT excited state typically relaxes to the ground state through photophysical deactivation, reflecting its largely reversible character. Here we describe a class of isolable copper-heteroaryl sulfone complexes that, after visible-light irradiation, undergo an irreversible MLCT-driven fragmentation through C-S bond cleavage in the coordinated sulfone ligand, generating carbon-centred radicals. Spectroscopic and computational studies support the formation of MLCT-derived excited states and a low-barrier pathway for C-S bond cleavage. This reactivity is largely independent of the reduction potentials of the corresponding free sulfones, enabling the generation of fluoroalkyl and non-fluorinated tertiary, secondary and primary (even methyl) alkyl radicals. We demonstrate the utility of this platform in the copper-catalysed C-H fluoroalkylation of arenes and terminal alkynes. Leveraging these MLCT-generated trifluoromethyl radicals to initiate halogen-atom transfer from perfluorocyclobutyl iodide, we also achieve radical perfluorocyclobutylation-iodination of alkenes, addressing a long-standing challenge in the incorporation of perfluorocyclobutyl motifs.",
+      "breakthrough": "2026 年 11 月 4 日，《自然》发表中国科学院上海有机化学研究所胡金波课题组与薛小松课题组的合作成果。金属到配体电荷转移（MLCT）是配位化学中最基本的光物理过程之一，但传统 MLCT 激发态通常经由辐射或非辐射弛豫回到基态，表现为高度可逆——如何打破这种可逆性、让 MLCT 激发态直接进入不可逆化学转化，是该领域长期悬而未决的关键难题。\n\n团队利用杂芳基砜「先与金属配位、接受电子后发生碳—硫键断裂」的特性，设计并成功分离得到一类铜—砜配合物，获得多个配合物的 X-射线单晶结构。可见光照射下，这类配合物经 MLCT 过程诱导配体发生不可逆碎裂，直接生成烷基自由基。紫外—可见吸收光谱与飞秒瞬态吸收光谱揭示了光激发特征，电子顺磁共振与自由基捕获实验证实 Cu(II) 物种和碳自由基的生成；薛小松团队的密度泛函计算阐明激发态中电子由铜中心向配位砜转移的 MLCT 特征，以及 C–S 键断裂的低能垒反应路径。\n\n最突破认知的一点是：这种反应性基本不依赖于自由砜底物本身的还原电位——这意味着氟烷基与非氟化的叔、仲、伯（甚至甲基）烷基自由基都能生成，彻底绕开了传统单电子转移光催化「氧化还原电位匹配」的枷锁。应用上，平台已实现芳烃与端炔的铜催化 C–H 氟烷基化，并通过三氟甲基自由基引发全氟环丁基碘的卤原子转移，完成了烯烃的全氟环丁基化—碘化，攻克了全氟环丁基结构引入的长期难题。",
+      "significance": "这是「不可逆 MLCT」概念的首次系统性实验确立：把配位化学中最常见的可逆光物理过程，改造成驱动惰性化学键定向断裂的反应引擎，为 MLCT 激发态的光化学反应模式打开了全新的设计空间。\n\n其「去电位依赖」的自由基生成方式，让过去因还原电位不匹配而无法生成的自由基（如甲基、伯烷基）变得触手可及，对复杂有机分子与药物中间体构建具有直接价值——药物分子中常见的环丁基、全氟环丁基片段的引入难题被正面解决。分离表征的铜—砜配合物单晶也为光催化机理研究提供了难得的「结构标本」。",
+      "innovationRating": 4,
+      "divergentExtensions": [
+        {
+          "direction": "跨领域联系",
+          "content": "「配位预活化→激发态不可逆碎裂」策略与光释能材料、分子开关中的激发态化学相通：把能量存储在配体键里、用光定向释放，可能启发新型光响应材料与光控释放体系。",
+          "relatedFields": [
+            "化学",
+            "材料"
+          ]
+        },
+        {
+          "direction": "应用推演",
+          "content": "短期：扩展砜配体库，覆盖更多官能化烷基与芳基自由基；中期：用于药物分子后期氟烷基化修饰；长期：发展手性铜—砜体系实现不对称自由基转化。",
+          "relatedFields": [
+            "化学",
+            "医学"
+          ]
+        }
+      ],
+      "expertCommentary": "光氧化还原催化二十年，主流逻辑始终是「激发态催化剂与底物之间的电位匹配」，大量自由基因此生成不了。胡金波团队跳出「催化剂—底物」二元框架，把还原当量的供给与自由基的释放合并进同一个配合物，电位依赖性被釜底抽薪。可分离的单晶配合物 + 飞秒光谱 + DFT 三重机理证据链，让「不可逆 MLCT」从概念变成可复用的方法学平台。",
+      "relatedMilestones": [
+        {
+          "year": 1984,
+          "description": "Cu(I) MLCT 发光配合物确立，MLCT 成为配位化学核心光物理概念"
+        },
+        {
+          "year": 2008,
+          "description": "可见光光氧化还原催化兴起，单电子转移电位匹配成为设计主轴"
+        },
+        {
+          "year": 2026,
+          "description": "🔥 首例可分离铜—砜配合物实现不可逆 MLCT 驱动碳自由基生成（Nature）"
+        }
+      ],
+      "tags": [
+        "MLCT",
+        "光催化",
+        "碳自由基",
+        "氟化学",
+        "铜催化"
+      ],
+      "dateAdded": "2026-12-04",
+      "readTime": 10,
+      "status": "unread",
+      "starred": false,
+      "citations": {
+        "bibtex": "@article{wei2026mlct, title={Carbon radical generation by irreversible metal-to-ligand charge transfer}, journal={Nature}, year={2026}, doi={10.1038/s41586-026-11368-9}}",
+        "formatted": "Wei Z., Li X., Xiao L., et al. Carbon radical generation by irreversible metal-to-ligand charge transfer. Nature (2026). DOI: 10.1038/s41586-026-11368-9."
+      },
+      "preprint": false,
+      "venue": "Nature",
+      "arxivId": null,
+      "codeUrl": null
+    },
+    {
       "id": "r-surface-code-teleport-20261022",
       "title": "125 比特芯片上「传送」拓扑量子物态：浙大团队首次观测到传态相变",
       "field": "物理",

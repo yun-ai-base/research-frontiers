@@ -1,0 +1,82 @@
+{
+  "id": "r-quantum-confocal-500photon-20261125",
+  "title": "给量子世界「对焦」：500 光子福克空间聚焦态把测量精度推高约 9 倍",
+  "field": "物理",
+  "subfield": "量子精密测量 / 量子计量",
+  "researchers": [
+    "华子越",
+    "马传龙",
+    "周亦龙",
+    "徐逸方",
+    "陈子杰",
+    "蔡伟舟",
+    "李明",
+    "邹长铃",
+    "王浩华",
+    "孙麓岩"
+  ],
+  "institution": "清华大学交叉信息研究院 / 中国科学技术大学 / 浙江大学 / 合肥国家实验室",
+  "source": {
+    "journal": "Nature",
+    "doi": "10.1038/s41586-026-11353-2",
+    "url": "https://www.nature.com/articles/s41586-026-11353-2",
+    "publicationDate": "2026-11-25"
+  },
+  "summary": "清华孙麓岩团队联合中科大、浙江大学团队，在超导电路量子电动力学平台上提出「福克空间量子共焦显微」方案，确定性制备出平均光子数高达 500 的非高斯聚焦态，并在位移测量中获得超越标准量子极限 19.20±0.20 dB 的计量增益（约 9 倍），同时刷新非高斯态光子数与量子计量增益两项纪录。",
+  "abstract": "Quantum metrology promises measurement precision beyond classical limits by exploiting large-scale quantum states, yet realizing this advantage faces two fundamental challenges: the deterministic preparation of non-trivial quantum probes and the efficient extraction of metrological information in high-dimensional Hilbert spaces. Here, we introduce quantum confocal microscopy in Fock space that addresses these challenges for a Fock-like probe state with a tightly concentrated photon-number distribution. Drawing a direct analogy between classical wave optics and quantum state evolution in a bosonic mode, we construct a confocal lens system with a quantum circuit of O(1) operational depth, realizing a bidirectional transformation between a readily obtainable coherent state and this Fock-like probe state. Using a superconducting circuit quantum electrodynamics platform, we deterministically prepare focused probe states with mean photon numbers up to N = 500, achieving a 21.5 ± 1.1 dB reduction of the photon-number variance relative to a coherent state. Using the focused states for displacement sensing, we achieve a record metrological gain of 19.20 ± 0.20 dB beyond the standard quantum limit. This work establishes quantum confocal microscopy as a compact protocol that makes high-photon-number non-Gaussian Fock-like probes experimentally accessible and measurable, providing a viable route towards quantum-enhanced precision measurement, and is readily extendable to other bosonic platforms and high-dimensional quantum many-body systems.",
+  "breakthrough": "2026 年 11 月 25 日，《自然》发表清华大学交叉信息研究院孙麓岩团队联合中国科学技术大学邹长铃、李明团队与浙江大学王浩华团队的合作成果：把经典光学里「共焦显微镜」的聚焦—成像思想整体搬进抽象的福克空间，用一套操作深度只有 O(1) 的量子线路，实现了相干态与高光子数福克型探针态之间的双向变换。\n\n量子精密测量要真正拿到超越经典极限的优势，必须同时闯过两关：一是大规模非经典量子探针的确定性制备——传统方案只在少光子区间验证原理，光子数一抬升，操控难度陡增、成功率骤降；二是高维量子态中微弱信号的高效提取——直接读取高维态容易丢失关键信息。这两关正是玻色模式量子计量长期卡住的堵点。\n\n团队设计了两片「福克空间透镜」：第一片把容易制备、分布宽泛的相干光收拢成光子高度集中的非经典聚焦态；第二片再把聚焦态重新映射回近似相干态，无需复杂的反向调控就实现了近似时间反演。在超导量子电动力学装置上，团队确定性制备出平均光子数最高达 500 的聚焦态，光子数方差只有同等平均光子数相干态的 0.71%（降低 21.5±1.1 dB），光子数恰好落在目标值的比例超过 20%；配套的量子扫描读取方案信息提取成功率超过九成。将完整流程用于微小位移探测，在使用 400 光子探针时测得超越标准量子极限 19.20±0.20 dB 的计量增益，即测量不确定度最低只有标准量子极限的约九分之一。",
+  "significance": "这项工作的关键突破是「操作复杂度不随光子数增长」：过去制备非高斯态的步骤随光子数膨胀，如今被压缩为常数深度，等于为大规模量子态提供了可扩展的制备与读出框架。《自然》审稿人评价其主要贡献在于同时给出大规模量子态的确定性制备途径与高效读出途径。\n\n它把量子精密测量从「原理演示」推进到「规模化可用」的门槛附近：高光子数非高斯探针首次变得既造得出、又读得出。方案不依赖特定硬件平台，可移植到其他玻色系统与高维多体系统；在暗物质轴子搜索、弱力探测等微弱信号场景以及灾害预警、计量标准研究中都有直接的应用前景。",
+  "innovationRating": 5,
+  "divergentExtensions": [
+    {
+      "direction": "跨领域联系",
+      "content": "把经典光学的「共焦聚焦」移植到福克空间，本质是在经典波动光学与量子态演化之间建立同构映射。这种「借类比做量子设计」的思路可能推广到其他量子光学原语（如量子成像、量子厄米—高斯模式），成为玻色系统态工程的通用设计语言。",
+      "relatedFields": [
+        "物理",
+        "计算机"
+      ]
+    },
+    {
+      "direction": "应用推演",
+      "content": "短期：把聚焦态用于超导量子比特的读取与校准，提升读出保真度；中期：接入轴子暗物质搜寻实验，用高增益探针放大极弱信号；长期：与量子纠错结合，用确定性制备的高维非高斯态作为玻色编码的逻辑资源。",
+      "relatedFields": [
+        "物理",
+        "天文"
+      ]
+    }
+  ],
+  "expertCommentary": "量子计量的「光子数—可控性」矛盾困扰了领域十余年：光子数越多增益越大，但操控难度指数上升。福克空间共焦方案用 O(1) 深度的透镜对同时解决制备与读出，且增益 19.2 dB 是超出标准量子极限的最大实验值之一。它把「量子优势」从少光子玩具系统推到数百光子的实用区间，是该方向真正的里程碑。",
+  "relatedMilestones": [
+    {
+      "year": 1980,
+      "description": "Caves 提出用压缩光突破标准量子极限，开创量子精密测量方向"
+    },
+    {
+      "year": 2021,
+      "description": " trapped-ion 二维晶体实现位移与电场的量子增强传感（Science）"
+    },
+    {
+      "year": 2026,
+      "description": "🔥 福克空间量子共焦：500 光子聚焦态 + 19.2 dB 计量增益（Nature）"
+    }
+  ],
+  "tags": [
+    "量子精密测量",
+    "超导量子电路",
+    "福克态",
+    "量子计量",
+    "非高斯态"
+  ],
+  "dateAdded": "2026-12-04",
+  "readTime": 11,
+  "status": "unread",
+  "starred": false,
+  "citations": {
+    "bibtex": "@article{hua2026confocal, title={Quantum-enhanced sensing with 500 photons via Fock-space confocal focusing}, journal={Nature}, year={2026}, doi={10.1038/s41586-026-11353-2}}",
+    "formatted": "Hua Z., Ma C., Zhou Y., et al. Quantum-enhanced sensing with 500 photons via Fock-space confocal focusing. Nature (2026). DOI: 10.1038/s41586-026-11353-2."
+  },
+  "preprint": false,
+  "venue": "Nature",
+  "arxivId": null,
+  "codeUrl": null
+}

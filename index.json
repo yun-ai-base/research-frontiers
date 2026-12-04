@@ -1,7 +1,276 @@
 {
-  "generated": "2026-10-28",
-  "count": 44,
+  "generated": "2026-12-04",
+  "count": 52,
   "research": [
+    {
+      "id": "r-dark-matter-mass-galaxies-20261126",
+      "title": "给 136 个星系「集体称重」：大质量星系中心暗物质密度低于主流模拟预期",
+      "field": "天文",
+      "subfield": "星系动力学 / 暗物质",
+      "researchers": [
+        "雷雨",
+        "朱玲",
+        "Shude Mao",
+        "Kaisa Xian",
+        "刘超",
+        "李然"
+      ],
+      "institution": "中国科学院上海天文台 / 中国科学院国家天文台 / 北京师范大学 / 清华大学 / 北京大学",
+      "source": {
+        "journal": "Nature Astronomy",
+        "publicationDate": "2026-11-26"
+      },
+      "summary": "上海天文台朱玲研究员团队联合多家单位，综合利用国际 IFS 巡天恒星运动数据与中国天眼 FAST 的星系外围气体数据，对 136 个近邻星系完成迄今规模最大的统一「集体称重」：大质量星系中心暗物质密度明显低于主流宇宙学模拟预期，且「暗物质偏少区」随星系质量增加而扩大，最重星系中延伸超过 50 千秒差距。",
+      "innovationRating": 4,
+      "dateAdded": "2026-12-04",
+      "readTime": 10,
+      "status": "unread",
+      "starred": false,
+      "tags": [
+        "暗物质",
+        "星系动力学",
+        "中国天眼",
+        "宇宙学",
+        "数值模拟"
+      ],
+      "preprint": false
+    },
+    {
+      "id": "r-quantum-confocal-500photon-20261125",
+      "title": "给量子世界「对焦」：500 光子福克空间聚焦态把测量精度推高约 9 倍",
+      "field": "物理",
+      "subfield": "量子精密测量 / 量子计量",
+      "researchers": [
+        "华子越",
+        "马传龙",
+        "周亦龙",
+        "徐逸方",
+        "陈子杰",
+        "蔡伟舟",
+        "李明",
+        "邹长铃",
+        "王浩华",
+        "孙麓岩"
+      ],
+      "institution": "清华大学交叉信息研究院 / 中国科学技术大学 / 浙江大学 / 合肥国家实验室",
+      "source": {
+        "journal": "Nature",
+        "publicationDate": "2026-11-25"
+      },
+      "summary": "清华孙麓岩团队联合中科大、浙江大学团队，在超导电路量子电动力学平台上提出「福克空间量子共焦显微」方案，确定性制备出平均光子数高达 500 的非高斯聚焦态，并在位移测量中获得超越标准量子极限 19.20±0.20 dB 的计量增益（约 9 倍），同时刷新非高斯态光子数与量子计量增益两项纪录。",
+      "innovationRating": 5,
+      "dateAdded": "2026-12-04",
+      "readTime": 11,
+      "status": "unread",
+      "starred": false,
+      "tags": [
+        "量子精密测量",
+        "超导量子电路",
+        "福克态",
+        "量子计量",
+        "非高斯态"
+      ],
+      "preprint": false
+    },
+    {
+      "id": "r-perovskite-tandem-308-20261125",
+      "title": "一个分子推过 30% 这道坎：全钙钛矿叠层电池认证效率 30.8% 刷新世界纪录",
+      "field": "化学",
+      "subfield": "光伏材料 / 钙钛矿太阳能电池",
+      "researchers": [
+        "杨少敏",
+        "兰春祥",
+        "曾苗苗",
+        "郭瑞",
+        "陈俊",
+        "荣耀光",
+        "李雄"
+      ],
+      "institution": "海南大学空天智能学院 / 华中科技大学武汉光电国家研究中心 / 武汉理工大学",
+      "source": {
+        "journal": "Nature",
+        "publicationDate": "2026-11-25"
+      },
+      "summary": "海南大学李雄团队提出「原位氧化还原转化」新策略：让对氨基苯甲酰肼（ABH）分子在电池制备与运行全生命周期内自我转化，同步解决全钙钛矿叠层电池的效率与稳定性瓶颈，窄带隙子电池认证稳态效率 25.2%、叠层电池认证稳态效率 30.8%（实验室瞬时最高 31.1%），双双刷新全球公开纪录。",
+      "innovationRating": 5,
+      "dateAdded": "2026-12-04",
+      "readTime": 10,
+      "status": "unread",
+      "starred": false,
+      "tags": [
+        "钙钛矿",
+        "叠层太阳能电池",
+        "光伏",
+        "界面钝化",
+        "世界纪录"
+      ],
+      "preprint": false
+    },
+    {
+      "id": "r-lichen-drought-gene-20261125",
+      "title": "从荒漠地衣里挖出「抗旱密码」：真菌基因 EpTFIIAγ 让小麦旱地产量提升近三成",
+      "field": "生物",
+      "subfield": "植物科学 / 作物遗传改良",
+      "researchers": [
+        "杜琳颖",
+        "李芳芳",
+        "钱旭",
+        "毛虎德",
+        "康振生",
+        "魏江春"
+      ],
+      "institution": "西北农林科技大学 / 中国科学院微生物研究所",
+      "source": {
+        "journal": "Nature",
+        "publicationDate": "2026-11-25"
+      },
+      "summary": "西北农林科技大学康振生院士、毛虎德研究员团队联合中科院微生物所魏江春院士团队，从荒漠地衣石果衣真菌基因组中挖掘出抗逆基因 EpTFIIAγ，跨物种导入小麦、水稻、玉米后打破「抗旱与高产难以兼顾」的育种死结：干旱条件下单株产量提升 19.7%–42.4%，正常供水下部分作物仍可增产。",
+      "innovationRating": 5,
+      "dateAdded": "2026-12-04",
+      "readTime": 11,
+      "status": "unread",
+      "starred": false,
+      "tags": [
+        "抗旱",
+        "作物育种",
+        "地衣",
+        "转录因子",
+        "粮食安全"
+      ],
+      "preprint": false
+    },
+    {
+      "id": "r-mosquito-clock-heat-20261120",
+      "title": "生物钟基因「掉了一段」反而耐热：疟蚊高温适应与传疟效能的遗传机制被揭示",
+      "field": "医学",
+      "subfield": "媒介生物学 / 疟疾防控",
+      "researchers": [
+        "王官栋",
+        "孙佩璐",
+        "杨丙辰",
+        "王义冠",
+        "刘竞男",
+        "詹帅",
+        "王四宝"
+      ],
+      "institution": "中国科学院分子植物科学卓越创新中心 / 上海师范大学",
+      "source": {
+        "journal": "Cell",
+        "publicationDate": "2026-11-20"
+      },
+      "summary": "中科院分子植物科学卓越创新中心王四宝团队联合詹帅团队与上海师范大学刘竞男团队，在城市疟疾主要传播媒介斯氏按蚊中发现核心生物钟基因 timeless 的天然 5kb 缺失突变：它让雄蚊在高温下获得交配竞争优势、让雌蚊对疟原虫易感性显著升高，首次揭示生物钟自然变异同时驱动蚊虫高温适应与疟疾传播效能。",
+      "innovationRating": 4,
+      "dateAdded": "2026-12-04",
+      "readTime": 10,
+      "status": "unread",
+      "starred": false,
+      "tags": [
+        "疟疾",
+        "生物钟",
+        "高温适应",
+        "媒介昆虫",
+        "气候变化"
+      ],
+      "preprint": false
+    },
+    {
+      "id": "r-plant-insect-sensing-20261111",
+      "title": "植物也能「感觉」虫咬：水稻用核酸结合蛋白 NIB1 侦破害虫留下的分子指纹",
+      "field": "生物",
+      "subfield": "植物免疫 / 植物抗虫",
+      "researchers": [
+        "郭晓祥",
+        "黄佳发",
+        "赵静彤",
+        "万里",
+        "陈晓亚"
+      ],
+      "institution": "中国科学院分子植物科学卓越创新中心 / 中国科学院大学",
+      "source": {
+        "journal": "Nature",
+        "publicationDate": "2026-11-11"
+      },
+      "summary": "中科院分子植物科学卓越创新中心陈晓亚院士、万里团队揭示植物「感知」昆虫取食的新机制：害虫口器分泌的 T2 核酸酶降解植物 RNA 时产生 2′,3′-环核苷酸「预警信号」，被水稻核酸结合蛋白 NIB1 捕获后形成核内凝聚体、招募免疫枢纽 EDS1 启动防御——这是一条广谱的抗虫免疫通路。",
+      "innovationRating": 5,
+      "dateAdded": "2026-12-04",
+      "readTime": 10,
+      "status": "unread",
+      "starred": false,
+      "tags": [
+        "植物免疫",
+        "抗虫",
+        "核酸酶",
+        "环核苷酸",
+        "凝聚体"
+      ],
+      "preprint": false
+    },
+    {
+      "id": "r-fast-cancer-gene-circuit-20261104",
+      "title": "让癌细胞「忙中出错」自毁：移码激活基因回路 FAST 实现癌症选择性焦亡治疗",
+      "field": "医学",
+      "subfield": "合成生物学 / 肿瘤治疗",
+      "researchers": [
+        "王秋懿",
+        "陈奥",
+        "刘垚棋",
+        "高向东",
+        "毛圆辉"
+      ],
+      "institution": "浙江大学医学院 / 浙江大学医学院附属第二医院 / 良渚实验室",
+      "source": {
+        "journal": "Nature",
+        "publicationDate": "2026-11-04"
+      },
+      "summary": "浙江大学毛圆辉团队发现癌细胞普遍存在「密码子对依赖性核糖体移码」这一翻译失调特征（正常细胞约 3%，部分癌细胞接近 40%），并据此设计移码激活的合成治疗回路 FAST：正常细胞读不懂「杀伤编码」，癌细胞高频移码后表达焦亡效应蛋白 gasdermin D 自毁——结直肠癌与胰腺癌小鼠模型中显著肿瘤消退且与免疫治疗协同。",
+      "innovationRating": 5,
+      "dateAdded": "2026-12-04",
+      "readTime": 11,
+      "status": "unread",
+      "starred": false,
+      "tags": [
+        "核糖体移码",
+        "合成生物学",
+        "焦亡",
+        "基因治疗",
+        "肿瘤免疫"
+      ],
+      "preprint": false
+    },
+    {
+      "id": "r-mlct-carbon-radical-20261104",
+      "title": "打破可逆宿命：不可逆金属—配体电荷转移驱动碳自由基生成，自由基化学不再受还原电位束缚",
+      "field": "化学",
+      "subfield": "光化学 / 有机合成",
+      "researchers": [
+        "韦智强",
+        "李翔",
+        "肖琳",
+        "何宇",
+        "倪传法",
+        "薛小松",
+        "胡金波"
+      ],
+      "institution": "中国科学院上海有机化学研究所（氟氮化学与先进材料全国重点实验室）/ 上海科技大学",
+      "source": {
+        "journal": "Nature",
+        "publicationDate": "2026-11-04"
+      },
+      "summary": "中科院上海有机所胡金波课题组和薛小松课题组设计并分离得到一类可分离表征的铜—杂芳基砜配合物，可见光照射下通过 MLCT 激发态驱动配体 C–S 键不可逆断裂生成碳自由基——突破了传统 MLCT「高度可逆」的宿命，且自由基生成能力基本不受底物还原电位限制，氟烷基与非氟伯、仲、叔（乃至甲基）烷基自由基均可高效生成。",
+      "innovationRating": 4,
+      "dateAdded": "2026-12-04",
+      "readTime": 10,
+      "status": "unread",
+      "starred": false,
+      "tags": [
+        "MLCT",
+        "光催化",
+        "碳自由基",
+        "氟化学",
+        "铜催化"
+      ],
+      "preprint": false
+    },
     {
       "id": "r-surface-code-teleport-20261022",
       "title": "125 比特芯片上「传送」拓扑量子物态：浙大团队首次观测到传态相变",

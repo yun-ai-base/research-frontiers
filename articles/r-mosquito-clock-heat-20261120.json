@@ -1,0 +1,79 @@
+{
+  "id": "r-mosquito-clock-heat-20261120",
+  "title": "生物钟基因「掉了一段」反而耐热：疟蚊高温适应与传疟效能的遗传机制被揭示",
+  "field": "医学",
+  "subfield": "媒介生物学 / 疟疾防控",
+  "researchers": [
+    "王官栋",
+    "孙佩璐",
+    "杨丙辰",
+    "王义冠",
+    "刘竞男",
+    "詹帅",
+    "王四宝"
+  ],
+  "institution": "中国科学院分子植物科学卓越创新中心 / 上海师范大学",
+  "source": {
+    "journal": "Cell",
+    "doi": "10.1016/j.cell.2026.10.049",
+    "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01342-5",
+    "publicationDate": "2026-11-20"
+  },
+  "summary": "中科院分子植物科学卓越创新中心王四宝团队联合詹帅团队与上海师范大学刘竞男团队，在城市疟疾主要传播媒介斯氏按蚊中发现核心生物钟基因 timeless 的天然 5kb 缺失突变：它让雄蚊在高温下获得交配竞争优势、让雌蚊对疟原虫易感性显著升高，首次揭示生物钟自然变异同时驱动蚊虫高温适应与疟疾传播效能。",
+  "abstract": "Anopheles stephensi, a malaria-transmitting mosquito, has invaded Africa and rapidly adapts to the high temperatures in urban settings. However, the molecular basis of its thermal adaptation remains unclear. Here, we identified a variant of a 5-kb deletion in the circadian clock gene timeless (tim-5kb) that rose to high frequency after 3 years of rearing at high laboratory temperatures. The tim+/-5kb heterozygous males maintain stable expression of the period gene at high temperatures, conferring a competitive mating advantage through the increased expression of the adipokinetic hormone gene AKH1 to promote energy mobilization and flight activity, together with the upregulation of fatty acyl-CoA reductase genes FAR3 and FAR5 to enhance the production of heptacosane pheromone. Moreover, heterozygous females exhibit increased susceptibility to Plasmodium infection, increasing malaria transmission potential. These findings reveal a circadian-based genetic mechanism that may underlie thermal adaptation in An. stephensi and hold important implications for malaria control in Africa.",
+  "breakthrough": "2026 年 11 月 20 日，《细胞》发表中国科学院分子植物科学卓越创新中心王四宝团队、詹帅团队联合上海师范大学刘竞男团队的研究。斯氏按蚊是城市疟疾的主要传播媒介，近年从亚洲入侵非洲多国，被认为与非洲城市疟疾复燃直接相关，其「为什么这么耐热」一直是防控关键之谜。\n\n团队历时 3 年，把斯氏按蚊置于白天 32°C、夜晚 30°C 的高温环境连续培养约 80 代，与 27°C 常温组做群体基因组比较，发现核心生物钟基因 timeless（tim）序列中存在约 5kb 的大片段缺失突变（tim-5kb）：常温种群中频率仅 2.08%，高温饲养三年后飙升至 28.65%。野外基因组数据中也发现了功能等价的提前终止突变，且具相似表型，证明该变异在自然种群中真实存在并受高温选择。\n\n机制层面呈现罕见的「一因两效、性别分治」：杂合雄蚊在高温下维持 period 基因稳定表达，通过上调激脂激素基因 AKH1 促进能量动员与飞行活性，同时上调脂肪酸酰基-CoA 还原酶基因 FAR3/FAR5 增强庚二十烷信息素合成，获得高温交配竞争优势；而杂合雌蚊抗疟免疫防御被削弱，感染恶性疟原虫的比例从 74% 升至 97.5%，卵囊与子孢子数量大幅提升。半野外交配竞争实验进一步证明，该等位基因频率连续三代升高且超出中性漂变预期。",
+  "significance": "这是首次把「生物钟基因自然变异」与「媒介昆虫高温适应 + 病原传播效能」完整串联的分子遗传机制研究：同一个突变在雄蚊中是高温「福利」，在雌蚊中却是传播疟疾的「帮凶」，将生物钟调控、能量代谢、求偶化学通讯与抗疟免疫四条通路连成一张网。\n\n对全球疟疾防控而言， tim-5kb 可作为斯氏按蚊种群遗传监测与疟疾传播风险评估的天然分子标记——随着气候变暖，这一突变可能随高温选择在入侵种群中持续富集，提前监测其频率变化有助于锁定高风险地区、制定针对性防控策略。2024 年全球疟疾病例约 2.82 亿、死亡约 61 万，这项工作为「气候变化×传染病」这一时代命题提供了机制层面的答案。",
+  "innovationRating": 4,
+  "divergentExtensions": [
+    {
+      "direction": "跨领域联系",
+      "content": "「同一突变、性别特异表型」的机制与果蝇、线虫中的性别二态性调控网络遥相呼应；生物钟基因作为环境适应「枢纽」的角色，为研究气候变化下其他媒介昆虫（如白纹伊蚊）的适应性演化提供了可复制框架。",
+      "relatedFields": [
+        "医学",
+        "生物"
+      ]
+    },
+    {
+      "direction": "应用推演",
+      "content": "短期：将 tim-5kb 纳入非洲城市疟疾监测体系的分子标记组合；中期：评估基于 tim 基因座的种群压制或基因驱动策略；长期：构建「气温—突变频率—传播风险」的预测模型。",
+      "relatedFields": [
+        "医学",
+        "环境"
+      ]
+    }
+  ],
+  "expertCommentary": "耐热基因通常被想象成「热休克蛋白」类成员，这篇研究出人意料地指向生物钟核心基因——而且是一个天然缺失突变，不是实验室造出来的。80 代高温进化实验 + 半野外竞争实验 + 野外等位验证的三重证据链非常扎实。「一因两效」的性别分治设计既是演化生物学的漂亮案例，也是公共卫生领域的预警信号：蚊子越耐热，城市疟疾风险越高。",
+  "relatedMilestones": [
+    {
+      "year": 2012,
+      "description": "斯氏按蚊入侵非洲之角，成为城市疟疾复燃的主要媒介"
+    },
+    {
+      "year": 2020,
+      "description": "生物钟基因变异影响昆虫季节性适应的研究开始积累"
+    },
+    {
+      "year": 2026,
+      "description": "🔥 timeless 天然缺失突变同时驱动高温适应与疟疾传播效能（Cell）"
+    }
+  ],
+  "tags": [
+    "疟疾",
+    "生物钟",
+    "高温适应",
+    "媒介昆虫",
+    "气候变化"
+  ],
+  "dateAdded": "2026-12-04",
+  "readTime": 10,
+  "status": "unread",
+  "starred": false,
+  "citations": {
+    "bibtex": "@article{wang2026timeless, title={A natural mutation of timeless enhances mosquito thermal adaptation and malaria parasite transmission}, journal={Cell}, year={2026}, doi={10.1016/j.cell.2026.10.049}}",
+    "formatted": "Wang G., Sun P., Yang B., et al. A natural mutation of timeless enhances mosquito thermal adaptation and malaria parasite transmission. Cell (2026). DOI: 10.1016/j.cell.2026.10.049."
+  },
+  "preprint": false,
+  "venue": "Cell",
+  "arxivId": null,
+  "codeUrl": null
+}

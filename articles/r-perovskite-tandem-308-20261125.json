@@ -1,0 +1,79 @@
+{
+  "id": "r-perovskite-tandem-308-20261125",
+  "title": "一个分子推过 30% 这道坎：全钙钛矿叠层电池认证效率 30.8% 刷新世界纪录",
+  "field": "化学",
+  "subfield": "光伏材料 / 钙钛矿太阳能电池",
+  "researchers": [
+    "杨少敏",
+    "兰春祥",
+    "曾苗苗",
+    "郭瑞",
+    "陈俊",
+    "荣耀光",
+    "李雄"
+  ],
+  "institution": "海南大学空天智能学院 / 华中科技大学武汉光电国家研究中心 / 武汉理工大学",
+  "source": {
+    "journal": "Nature",
+    "doi": "10.1038/s41586-026-11465-9",
+    "url": "https://www.nature.com/articles/s41586-026-11465-9",
+    "publicationDate": "2026-11-25"
+  },
+  "summary": "海南大学李雄团队提出「原位氧化还原转化」新策略：让对氨基苯甲酰肼（ABH）分子在电池制备与运行全生命周期内自我转化，同步解决全钙钛矿叠层电池的效率与稳定性瓶颈，窄带隙子电池认证稳态效率 25.2%、叠层电池认证稳态效率 30.8%（实验室瞬时最高 31.1%），双双刷新全球公开纪录。",
+  "abstract": "All-perovskite tandem solar cells (TSCs) are gaining prominence due to their ability to surpass the efficiency limit of single-junction perovskite solar cells (PSCs). However, the efficiency and stability of all-perovskite TSCs are limited by chemical instability at the hole transport layer/perovskite interface in the tin-lead (Sn-Pb) narrow-bandgap subcell, which introduces deep trap states from tin cations and promotes non-radiative recombination. Here we incorporate a redox-converted molecule of p-aminobenzohydrazide (ABH) into poly(3,4-ethylenedioxythiophene):polystyrene sulfonate (PEDOT:PSS) that neutralizes PSS acidity, heals Sn4+ defects, and generates a dipole passivation effect upon oxidation. During the preparation of Sn-Pb perovskites, ABH suppresses interfacial oxidation by reducing Sn4+ defects and converts to p-aminobenzaldehyde (ABD), which suppresses photogenerated hole-induced Sn2+ oxidation, aligning energy levels for efficient hole extraction. The in situ redox-converted molecule stabilizes the buried interface during both device fabrication and operation, reduces non-radiative recombination and enhances stability. The resulting narrow-bandgap Sn-Pb PSC achieves a power conversion efficiency (PCE) of 25.4% (certified 25.2%) with an open-circuit voltage of 0.92 V and a fill factor of 83.4%. Integrated into monolithic all-perovskite TSCs, the device delivers a PCE of 31.1% (certified 30.8%) together with enhanced thermal (ISOS-D-2I, 85 °C) and operational stability (ISOS-L-1I) under inert conditions.",
+  "breakthrough": "2026 年 11 月 25 日，《自然》发表海南大学李雄教授团队联合华中科技大学、武汉理工大学团队的成果：用一个会「自我转化」的小分子，同时治好了全钙钛矿叠层电池「提效必降稳」的老毛病。\n\n全钙钛矿叠层电池用上下两层子电池分别吸收不同波段阳光，是突破单结效率天花板的关键路线，但窄带隙锡铅子电池的底部空穴传输层 PEDOT:PSS 酸性强、易吸湿，在制备退火与光照运行中会让二价锡氧化成四价锡，产生深能级缺陷，导致性能快速衰减。\n\n团队把对氨基苯甲酰肼（ABH）掺入 PEDOT:PSS：制备阶段，它中和 PSS 的酸性环境、把失效的四价锡还原回二价锡，修复氧化损伤；工作阶段，ABH 原位转化为对氨基苯甲醛（ABD），抑制光生空穴引发的锡氧化，并形成稳定防护偶极场，同步优化能级排列、加速空穴提取。一个分子覆盖了从制造到运行的全生命周期防护。\n\n权威认证数据显示：窄带隙锡铅子电池认证稳态效率 25.2%（同类单结世界纪录），叠层电池认证稳态效率 30.8%、瞬时最高 31.1%，刷新全球公开纪录；器件连续光照 1000 小时后仍保留 85% 以上初始性能，并在 85°C 高温（ISOS-D-2I）测试中表现出显著的热稳定性。",
+  "significance": "30% 是全钙钛矿叠层路线对比晶硅确立「代际优势」的心理关口，此前的公开纪录长期徘徊在 29% 附近。这项工作把界面稳定性问题从定性描述推进到有明确化学机制可循的工程化阶段——失效分子被还原、防护分子原位生成，每一步都有化学方程式可依。\n\n全钙钛矿叠层具备轻质超薄、高功率密度、可柔性制备的特性，是光伏建筑一体化、便携电源、可穿戴能源乃至空天能源应用的关键底层技术。1 平方厘米、1000 小时、30.8% 三组数字标记的不是终点，而是从分子设计通往产业化的新起点——下一步是与产业端联合开展大面积制备与户外工况的工程化验证。",
+  "innovationRating": 5,
+  "divergentExtensions": [
+    {
+      "direction": "跨领域联系",
+      "content": "「氧化还原自我转化」分子让界面钝化从静态涂层变成动态自修复系统，这一思路与生物体的氧化还原平衡机制异曲同工，可推广到 LED、探测器等所有含锡铅钙钛矿的器件。",
+      "relatedFields": [
+        "化学",
+        "材料"
+      ]
+    },
+    {
+      "direction": "应用推演",
+      "content": "短期：与产业联合推进大面积组件与封装协同验证；中期：适配空天高功率重量比电源需求；长期：以「分子全生命周期防护」范式重塑叠层光伏的界面工程学。",
+      "relatedFields": [
+        "化学",
+        "工程"
+      ]
+    }
+  ],
+  "expertCommentary": "钙钛矿叠层电池的「效率—稳定性跷跷板」是产业化的核心死结，以往策略往往顾此失彼。ABH 的妙处在于它不是一个钝化剂，而是一套会随工况自动切换角色的「分子防护系统」：制备期当还原剂、运行期当防护偶极场。认证 30.8% + 千小时 85% 保持率，第一次让这条路线同时拿到效率和耐久两张牌。",
+  "relatedMilestones": [
+    {
+      "year": 2018,
+      "description": "全钙钛矿叠层电池效率突破 20%，窄带隙锡铅子电池成为效率瓶颈"
+    },
+    {
+      "year": 2023,
+      "description": "全钙钛矿叠层认证效率逼近 28%，界面稳定性被确认为核心短板"
+    },
+    {
+      "year": 2026,
+      "description": "🔥 原位氧化还原转化策略：认证 30.8% + 千小时稳定，双纪录刷新（Nature）"
+    }
+  ],
+  "tags": [
+    "钙钛矿",
+    "叠层太阳能电池",
+    "光伏",
+    "界面钝化",
+    "世界纪录"
+  ],
+  "dateAdded": "2026-12-04",
+  "readTime": 10,
+  "status": "unread",
+  "starred": false,
+  "citations": {
+    "bibtex": "@article{yang2026abh, title={An in situ redox-converted molecule for all-perovskite tandem solar cells}, journal={Nature}, year={2026}, doi={10.1038/s41586-026-11465-9}}",
+    "formatted": "Yang S., Lan C., Zeng M., et al. An in situ redox-converted molecule for all-perovskite tandem solar cells. Nature (2026). DOI: 10.1038/s41586-026-11465-9."
+  },
+  "preprint": false,
+  "venue": "Nature",
+  "arxivId": null,
+  "codeUrl": null
+}

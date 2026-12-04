@@ -1,0 +1,79 @@
+{
+  "id": "r-mlct-carbon-radical-20261104",
+  "title": "打破可逆宿命：不可逆金属—配体电荷转移驱动碳自由基生成，自由基化学不再受还原电位束缚",
+  "field": "化学",
+  "subfield": "光化学 / 有机合成",
+  "researchers": [
+    "韦智强",
+    "李翔",
+    "肖琳",
+    "何宇",
+    "倪传法",
+    "薛小松",
+    "胡金波"
+  ],
+  "institution": "中国科学院上海有机化学研究所（氟氮化学与先进材料全国重点实验室）/ 上海科技大学",
+  "source": {
+    "journal": "Nature",
+    "doi": "10.1038/s41586-026-11368-9",
+    "url": "https://www.nature.com/articles/s41586-026-11368-9",
+    "publicationDate": "2026-11-04"
+  },
+  "summary": "中科院上海有机所胡金波课题组和薛小松课题组设计并分离得到一类可分离表征的铜—杂芳基砜配合物，可见光照射下通过 MLCT 激发态驱动配体 C–S 键不可逆断裂生成碳自由基——突破了传统 MLCT「高度可逆」的宿命，且自由基生成能力基本不受底物还原电位限制，氟烷基与非氟伯、仲、叔（乃至甲基）烷基自由基均可高效生成。",
+  "abstract": "Metal-to-ligand charge transfer (MLCT) is a fundamental photo-induced process that underpins a broad range of energy- or electron-transfer events. In the absence of productive substrate engagement, the MLCT excited state typically relaxes to the ground state through photophysical deactivation, reflecting its largely reversible character. Here we describe a class of isolable copper-heteroaryl sulfone complexes that, after visible-light irradiation, undergo an irreversible MLCT-driven fragmentation through C-S bond cleavage in the coordinated sulfone ligand, generating carbon-centred radicals. Spectroscopic and computational studies support the formation of MLCT-derived excited states and a low-barrier pathway for C-S bond cleavage. This reactivity is largely independent of the reduction potentials of the corresponding free sulfones, enabling the generation of fluoroalkyl and non-fluorinated tertiary, secondary and primary (even methyl) alkyl radicals. We demonstrate the utility of this platform in the copper-catalysed C-H fluoroalkylation of arenes and terminal alkynes. Leveraging these MLCT-generated trifluoromethyl radicals to initiate halogen-atom transfer from perfluorocyclobutyl iodide, we also achieve radical perfluorocyclobutylation-iodination of alkenes, addressing a long-standing challenge in the incorporation of perfluorocyclobutyl motifs.",
+  "breakthrough": "2026 年 11 月 4 日，《自然》发表中国科学院上海有机化学研究所胡金波课题组与薛小松课题组的合作成果。金属到配体电荷转移（MLCT）是配位化学中最基本的光物理过程之一，但传统 MLCT 激发态通常经由辐射或非辐射弛豫回到基态，表现为高度可逆——如何打破这种可逆性、让 MLCT 激发态直接进入不可逆化学转化，是该领域长期悬而未决的关键难题。\n\n团队利用杂芳基砜「先与金属配位、接受电子后发生碳—硫键断裂」的特性，设计并成功分离得到一类铜—砜配合物，获得多个配合物的 X-射线单晶结构。可见光照射下，这类配合物经 MLCT 过程诱导配体发生不可逆碎裂，直接生成烷基自由基。紫外—可见吸收光谱与飞秒瞬态吸收光谱揭示了光激发特征，电子顺磁共振与自由基捕获实验证实 Cu(II) 物种和碳自由基的生成；薛小松团队的密度泛函计算阐明激发态中电子由铜中心向配位砜转移的 MLCT 特征，以及 C–S 键断裂的低能垒反应路径。\n\n最突破认知的一点是：这种反应性基本不依赖于自由砜底物本身的还原电位——这意味着氟烷基与非氟化的叔、仲、伯（甚至甲基）烷基自由基都能生成，彻底绕开了传统单电子转移光催化「氧化还原电位匹配」的枷锁。应用上，平台已实现芳烃与端炔的铜催化 C–H 氟烷基化，并通过三氟甲基自由基引发全氟环丁基碘的卤原子转移，完成了烯烃的全氟环丁基化—碘化，攻克了全氟环丁基结构引入的长期难题。",
+  "significance": "这是「不可逆 MLCT」概念的首次系统性实验确立：把配位化学中最常见的可逆光物理过程，改造成驱动惰性化学键定向断裂的反应引擎，为 MLCT 激发态的光化学反应模式打开了全新的设计空间。\n\n其「去电位依赖」的自由基生成方式，让过去因还原电位不匹配而无法生成的自由基（如甲基、伯烷基）变得触手可及，对复杂有机分子与药物中间体构建具有直接价值——药物分子中常见的环丁基、全氟环丁基片段的引入难题被正面解决。分离表征的铜—砜配合物单晶也为光催化机理研究提供了难得的「结构标本」。",
+  "innovationRating": 4,
+  "divergentExtensions": [
+    {
+      "direction": "跨领域联系",
+      "content": "「配位预活化→激发态不可逆碎裂」策略与光释能材料、分子开关中的激发态化学相通：把能量存储在配体键里、用光定向释放，可能启发新型光响应材料与光控释放体系。",
+      "relatedFields": [
+        "化学",
+        "材料"
+      ]
+    },
+    {
+      "direction": "应用推演",
+      "content": "短期：扩展砜配体库，覆盖更多官能化烷基与芳基自由基；中期：用于药物分子后期氟烷基化修饰；长期：发展手性铜—砜体系实现不对称自由基转化。",
+      "relatedFields": [
+        "化学",
+        "医学"
+      ]
+    }
+  ],
+  "expertCommentary": "光氧化还原催化二十年，主流逻辑始终是「激发态催化剂与底物之间的电位匹配」，大量自由基因此生成不了。胡金波团队跳出「催化剂—底物」二元框架，把还原当量的供给与自由基的释放合并进同一个配合物，电位依赖性被釜底抽薪。可分离的单晶配合物 + 飞秒光谱 + DFT 三重机理证据链，让「不可逆 MLCT」从概念变成可复用的方法学平台。",
+  "relatedMilestones": [
+    {
+      "year": 1984,
+      "description": "Cu(I) MLCT 发光配合物确立，MLCT 成为配位化学核心光物理概念"
+    },
+    {
+      "year": 2008,
+      "description": "可见光光氧化还原催化兴起，单电子转移电位匹配成为设计主轴"
+    },
+    {
+      "year": 2026,
+      "description": "🔥 首例可分离铜—砜配合物实现不可逆 MLCT 驱动碳自由基生成（Nature）"
+    }
+  ],
+  "tags": [
+    "MLCT",
+    "光催化",
+    "碳自由基",
+    "氟化学",
+    "铜催化"
+  ],
+  "dateAdded": "2026-12-04",
+  "readTime": 10,
+  "status": "unread",
+  "starred": false,
+  "citations": {
+    "bibtex": "@article{wei2026mlct, title={Carbon radical generation by irreversible metal-to-ligand charge transfer}, journal={Nature}, year={2026}, doi={10.1038/s41586-026-11368-9}}",
+    "formatted": "Wei Z., Li X., Xiao L., et al. Carbon radical generation by irreversible metal-to-ligand charge transfer. Nature (2026). DOI: 10.1038/s41586-026-11368-9."
+  },
+  "preprint": false,
+  "venue": "Nature",
+  "arxivId": null,
+  "codeUrl": null
+}

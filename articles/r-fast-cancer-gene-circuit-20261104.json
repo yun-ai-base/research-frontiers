@@ -1,0 +1,77 @@
+{
+  "id": "r-fast-cancer-gene-circuit-20261104",
+  "title": "让癌细胞「忙中出错」自毁：移码激活基因回路 FAST 实现癌症选择性焦亡治疗",
+  "field": "医学",
+  "subfield": "合成生物学 / 肿瘤治疗",
+  "researchers": [
+    "王秋懿",
+    "陈奥",
+    "刘垚棋",
+    "高向东",
+    "毛圆辉"
+  ],
+  "institution": "浙江大学医学院 / 浙江大学医学院附属第二医院 / 良渚实验室",
+  "source": {
+    "journal": "Nature",
+    "doi": "10.1038/s41586-026-11200-4",
+    "url": "https://www.nature.com/articles/s41586-026-11200-4",
+    "publicationDate": "2026-11-04"
+  },
+  "summary": "浙江大学毛圆辉团队发现癌细胞普遍存在「密码子对依赖性核糖体移码」这一翻译失调特征（正常细胞约 3%，部分癌细胞接近 40%），并据此设计移码激活的合成治疗回路 FAST：正常细胞读不懂「杀伤编码」，癌细胞高频移码后表达焦亡效应蛋白 gasdermin D 自毁——结直肠癌与胰腺癌小鼠模型中显著肿瘤消退且与免疫治疗协同。",
+  "abstract": "Ribosomal frameshifting, an uncommon translational recoding event, is best known for its regulatory roles in viral gene expression, whereas its physiological relevance in mammals remains poorly understood. Here we show that specific codon pairs trigger efficient -1 frameshifting preferentially in cancer cells. Mechanistically, this recoding arises from ribosomal pausing associated with tRNA and amino acid availability, and is amplified by impaired ribosome quality control and sustained phosphorylation of ribosomal protein S6. We found that this codon-pair-specific frameshifting represents an intrinsic state of translational dysregulation, which is prevalent across cancer cells and reshapes protein synthesis. Taking advantage of this frameshifting-permissive state in cancer cells, we engineered a frameshifting-activated synthetic therapeutic circuit (FAST) that conditionally expresses the pyroptotic effector gasdermin D. FAST is activated across diverse cancer cell types, inducing potent and selective pyroptosis, while sparing normal tissues from detectable toxicity. As a proof of concept, systemic AAV9-mediated delivery of FAST in mouse models of colorectal and pancreatic cancer elicited pronounced tumour regression, robust immune activation and synergistic effects with immune checkpoint blockade. Collectively, these findings reveal codon-pair-dependent ribosomal frameshifting as a feature of translational dysregulation in cancer cells and establish translation-coupled gene circuits as a strategy for cancer-selective therapy.",
+  "breakthrough": "2026 年 11 月 4 日，《自然》发表浙江大学医学院/良渚实验室毛圆辉研究员团队的成果。核糖体「移码」是读取基因时偶尔「读错行」的翻译重编码事件，此前主要见于病毒；团队却发现，癌细胞因 tRNA/氨基酸可用性失衡引发核糖体停顿、叠加核糖体质量控制受损与 S6 蛋白持续磷酸化，普遍处于「允许移码」的失调状态——普通细胞中特定序列诱导的移码频率平均约 3%，部分癌细胞竟接近 40%。\n\n这不是一个观察就完事的发现。团队据此设计了移码激活合成治疗回路 FAST：把焦亡效应蛋白 gasdermin D 的编码信息放进另一套阅读框，并在前方安插易诱发移码的密码子对序列——相当于给「自爆配方」加了一段只有癌细胞才解得开的「密钥」。正常细胞核糖体大多沿原框架读取，读不出杀伤蛋白；癌细胞高频移码，读出 gasdermin D 后发生强效焦亡。FAST 在多种癌细胞中被激活并保持选择性，正常组织无可检测毒性。\n\n概念验证层面，全身性 AAV9 递送 FAST 在结直肠癌和胰腺癌小鼠模型中引发显著肿瘤消退、强烈免疫激活，并与免疫检查点阻断产生协同效应——胰腺癌这种「免疫冷肿瘤」也出现了免疫激活，尤为难得。",
+  "significance": "癌症治疗的核心矛盾是「无法有效区分正常细胞和癌细胞」，现有方案大多在杀伤力与毒性之间艰难权衡。FAST 换了一条思路：不区分癌细胞的「身份」，而利用它的「行为」——翻译失调这一癌症的内在状态本身就是治疗靶点，选择性不依赖任何特定突变，因此可能广泛适用。\n\n这是「翻译偶联基因回路」作为癌症选择性治疗策略的首次系统确立：基因回路的治疗逻辑由靶细胞的翻译程序本身执行，比传统「启动子驱动」方案多了一层翻译水平的保险。移码现象从「病毒的专利」变成「哺乳动物生理与疾病的新维度」，也为其他疾病（如翻译失调相关的神经退行性疾病）提供了「借错误之身行治疗之实」的设计模板。",
+  "innovationRating": 5,
+  "divergentExtensions": [
+    {
+      "direction": "跨领域联系",
+      "content": "FAST 的「密码子对密钥」本质上是一种基于翻译动力学的条件表达门控，与合成生物学中的 logic gate、网络安全里的零知识验证有神似之处——只有掌握特定「内部状态」的细胞才能读出载荷。",
+      "relatedFields": [
+        "医学",
+        "计算机"
+      ]
+    },
+    {
+      "direction": "应用推演",
+      "content": "短期：优化 AAV 递送组织嗜性与剂量窗口，推进大动物模型；中期：扩展至转移瘤与免疫治疗联合方案的临床转化；长期：开发基于翻译状态诊断的「移码指数」作为癌症分型新指标。",
+      "relatedFields": [
+        "医学",
+        "生物"
+      ]
+    }
+  ],
+  "expertCommentary": "肿瘤合成生物学近年的瓶颈在「开关」：启动子特异性不够、微环境响应不可靠。毛圆辉团队把开关下沉到核糖体层面，利用的不是某个突变，而是癌细胞普遍的翻译失调——这是一个「平台级」的洞察。从发现现象（3%→40%）到交付疗法（AAV9 全身给药 + 免疫协同），一年内走完概念闭环，速度和完整度都罕见。焦亡引发的免疫激活叠加检查点抑制，是最有临床想象力的组合。",
+  "relatedMilestones": [
+    {
+      "year": 2000,
+      "description": "病毒 -1 程序化移码机制被系统阐明，成为翻译重编码的经典范式"
+    },
+    {
+      "year": 2020,
+      "description": "gasdermin 家族介导的细胞焦亡通路被完整确立"
+    },
+    {
+      "year": 2026,
+      "description": "🔥 癌细胞普遍移码失调被发现，FAST 回路实现翻译偶联的癌症选择性治疗（Nature）"
+    }
+  ],
+  "tags": [
+    "核糖体移码",
+    "合成生物学",
+    "焦亡",
+    "基因治疗",
+    "肿瘤免疫"
+  ],
+  "dateAdded": "2026-12-04",
+  "readTime": 11,
+  "status": "unread",
+  "starred": false,
+  "citations": {
+    "bibtex": "@article{wang2026fast, title={Cancer-selective gene circuits via intrinsic ribosomal frameshifting}, journal={Nature}, year={2026}, doi={10.1038/s41586-026-11200-4}}",
+    "formatted": "Wang Q., Chen A., Liu Y., et al. Cancer-selective gene circuits via intrinsic ribosomal frameshifting. Nature 659, 806-815 (2026). DOI: 10.1038/s41586-026-11200-4."
+  },
+  "preprint": false,
+  "venue": "Nature",
+  "arxivId": null,
+  "codeUrl": "https://github.com/YHMao-Ribo/FS_from_Ribo"
+}

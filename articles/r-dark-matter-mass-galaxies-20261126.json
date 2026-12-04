@@ -1,0 +1,78 @@
+{
+  "id": "r-dark-matter-mass-galaxies-20261126",
+  "title": "给 136 个星系「集体称重」：大质量星系中心暗物质密度低于主流模拟预期",
+  "field": "天文",
+  "subfield": "星系动力学 / 暗物质",
+  "researchers": [
+    "雷雨",
+    "朱玲",
+    "Shude Mao",
+    "Kaisa Xian",
+    "刘超",
+    "李然"
+  ],
+  "institution": "中国科学院上海天文台 / 中国科学院国家天文台 / 北京师范大学 / 清华大学 / 北京大学",
+  "source": {
+    "journal": "Nature Astronomy",
+    "doi": "10.1038/s41550-026-03017-y",
+    "url": "https://www.nature.com/articles/s41550-026-03017-y",
+    "publicationDate": "2026-11-26"
+  },
+  "summary": "上海天文台朱玲研究员团队联合多家单位，综合利用国际 IFS 巡天恒星运动数据与中国天眼 FAST 的星系外围气体数据，对 136 个近邻星系完成迄今规模最大的统一「集体称重」：大质量星系中心暗物质密度明显低于主流宇宙学模拟预期，且「暗物质偏少区」随星系质量增加而扩大，最重星系中延伸超过 50 千秒差距。",
+  "abstract": "Baryonic feedback in hydrodynamical simulations is typically invoked to alleviate the core-cusp problem in dwarf galaxies. Yet baryonic processes also induce adiabatic contraction of dark matter (DM), producing overly steep density profiles and excessively high DM fractions in the inner regions of massive galaxies. The DM distribution of galaxies across a wide stellar mass range is therefore a critical test for such simulations, but a comprehensive benchmark has remained absent. Here we consistently measure the DM distribution from galaxy centres out to radii of 20-50 kpc for 136 nearby galaxies that together span the local mass-size relation over the stellar mass interval 10^9-10^11.5 solar masses. We identify central regions with lower DM densities relative to LCDM simulation expectations, whose extent grows from about 10 to >50 kpc as stellar mass increases from 10^10 to 10^11 solar masses. Although their physical origin remains unclear, these low-dark-matter regions are clearly indicated by the data. Our results provide an important observational benchmark for future hydrodynamical simulations that explore alternative DM models and feedback processes.",
+  "breakthrough": "2026 年 11 月 26 日，《自然·天文学》上线发表中国科学院上海天文台领衔、联合国家天文台、北京师范大学、清华大学、北京大学等中外机构的成果，并被期刊编辑部重点推荐。\n\n矮星系中「核心—尖峰问题」长期被视为对冷暗物质模型的挑战；但对大质量星系，主流流体动力学模拟反而预言重子过程会引发暗物质绝热收缩，使中心暗物质过于陡峭、过于密集。此前因缺乏「既看清星系内部、又覆盖遥远外围」的统一观测样本，这一预言始终无法系统检验。\n\n团队综合利用斯隆数字巡天 MaNGA、卡拉阿托天文台 CALIFA 提供的恒星运动数据，以及「中国天眼」FAST 等射电观测获得的星系外围气体信号，用同一套星系动力学分析模型同时处理两类数据，在星系中心和外围之间一致地「称出」恒星与暗物质各自的质量，把暗物质分布测量从中心延伸至 20–50 千秒差距。\n\n样本覆盖恒星质量 10^9–10^11.5 倍太阳质量的 136 个近邻星系。结果清晰：小质量星系的暗物质分布与模拟基本一致；大质量星系中心暗物质密度明显低于主流宇宙学模拟（含最主流的 ΛCDM 与自相互作用暗物质模型）预期，且「暗物质偏少区」随质量增加从约 10 千秒差距扩大到最重星系中的 50 千秒差距以上。",
+  "significance": "这一结果并不意味着暗物质不存在，也没有推翻冷暗物质理论框架，而是给下一代星系形成模拟定下了明确检验标准：现有模型在描述普通物质与暗物质相互作用时遗漏了关键物理——超大质量黑洞反馈、暗物质自相互作用等猜想都有可能，但数据尚未裁决。\n\n从方法论看，这是首个横跨三个数量级星系质量、从中心到外围统一处理的暗物质分布观测基准；中国天眼 FAST 的外围气体数据与国际光学巡天的结合，正是「国家级设备 + 国际巡天」协作范式的示范。它把「核心—尖峰问题」从矮星系拓展到了整个星系质量序列。",
+  "innovationRating": 4,
+  "divergentExtensions": [
+    {
+      "direction": "跨领域联系",
+      "content": "「暗物质偏少区」的物理起源悬而未决，与「幽灵星系」（缺失暗物质的星系）争议相互呼应——大样本一致测量的价值在于把个案争论升级为可统计检验的系统性问题。",
+      "relatedFields": [
+        "天文",
+        "物理"
+      ]
+    },
+    {
+      "direction": "应用推演",
+      "content": "短期：作为下一代流体动力学模拟（如 IllustrisTNG 后继者）的强制校准基准；中期：结合 Euclid 与 CSST 弱引力透镜数据做独立交叉验证；长期：约束暗物质粒子模型的参数空间。",
+      "relatedFields": [
+        "天文",
+        "物理"
+      ]
+    }
+  ],
+  "expertCommentary": "模拟给出大质量星系中心暗物质「应多」，观测说「偏少」，这正是理论物理学家最兴奋的不一致。此前同类证据多来自单个星系或矮星系，样本小、模型不统一；136 个星系、同一套动力学模型、跨越三个数量级质量，把这个领域从「轶事」推进到「基准」。无论最终解释是黑洞反馈还是别的机制，这篇论文都已经是下一代模拟绕不开的坐标原点。",
+  "relatedMilestones": [
+    {
+      "year": 1997,
+      "description": "Mo、Mao & White 建立星系暗物质晕绝热收缩的标准理论框架"
+    },
+    {
+      "year": 2010,
+      "description": "流体动力学模拟引入重子反馈，缓解矮星系「核心—尖峰问题」"
+    },
+    {
+      "year": 2026,
+      "description": "🔥 136 个近邻星系统一「集体称重」：大质量星系中心暗物质系统性偏低（Nature Astronomy）"
+    }
+  ],
+  "tags": [
+    "暗物质",
+    "星系动力学",
+    "中国天眼",
+    "宇宙学",
+    "数值模拟"
+  ],
+  "dateAdded": "2026-12-04",
+  "readTime": 10,
+  "status": "unread",
+  "starred": false,
+  "citations": {
+    "bibtex": "@article{lei2026darkmatter, title={Lower central dark matter densities in nearby galaxies than predicted by simulations}, journal={Nature Astronomy}, year={2026}, doi={10.1038/s41550-026-03017-y}}",
+    "formatted": "Lei Y., Zhu L., Mao S., et al. Lower central dark matter densities in nearby galaxies than predicted by simulations. Nature Astronomy (2026). DOI: 10.1038/s41550-026-03017-y."
+  },
+  "preprint": false,
+  "venue": "Nature Astronomy",
+  "arxivId": null,
+  "codeUrl": null
+}

@@ -1,0 +1,77 @@
+{
+  "id": "r-plant-insect-sensing-20261111",
+  "title": "植物也能「感觉」虫咬：水稻用核酸结合蛋白 NIB1 侦破害虫留下的分子指纹",
+  "field": "生物",
+  "subfield": "植物免疫 / 植物抗虫",
+  "researchers": [
+    "郭晓祥",
+    "黄佳发",
+    "赵静彤",
+    "万里",
+    "陈晓亚"
+  ],
+  "institution": "中国科学院分子植物科学卓越创新中心 / 中国科学院大学",
+  "source": {
+    "journal": "Nature",
+    "doi": "10.1038/s41586-026-11259-z",
+    "url": "https://www.nature.com/articles/s41586-026-11259-z",
+    "publicationDate": "2026-11-11"
+  },
+  "summary": "中科院分子植物科学卓越创新中心陈晓亚院士、万里团队揭示植物「感知」昆虫取食的新机制：害虫口器分泌的 T2 核酸酶降解植物 RNA 时产生 2′,3′-环核苷酸「预警信号」，被水稻核酸结合蛋白 NIB1 捕获后形成核内凝聚体、招募免疫枢纽 EDS1 启动防御——这是一条广谱的抗虫免疫通路。",
+  "abstract": "RNA-derived 2',3'-cyclophosphate-terminated nucleotides act as immune signalling molecules in prokaryotes and eukaryotes, but how plants perceive them remains unknown. Sucking insects inject digestive enzymes including RNases into the host plant to acquire nutrients. Here we demonstrate that NIB1, a glycine-rich RNA-binding protein in rice, senses 2',3'-cyclic nucleotide monophosphates (2',3'-cNMPs; 2',3'-cAMP and 2',3'-cGMP) and adenylyl-(3'>5')-guanosine 2',3'-cyclic phosphate (ApG>p) produced by a salivary T2 ribonuclease of green stink bug during feeding. Binding of the RNase products promotes formation of nuclear condensates containing NIB1, which recruit the core immune regulator Enhanced Disease Susceptibility 1 (EDS1) and activate defence, potentially contributing to the immune signalling of Toll/interleukin-1 receptor (TIR) proteins that also produce the nuclease products. Exogenous application of 2',3'-cAMP, 2',3'-cGMP or ApG>p elicits NIB1 and EDS1-mediated immune responses. Our findings unveil a conserved pathway in plants, in which glycine-rich RNA-binding proteins perceive the nuclease-generated second messengers to launch defence and point to a potential link between plant TIR nuclease activity and EDS1 signalling.",
+  "breakthrough": "2026 年 11 月 11 日，《自然》发表中国科学院分子植物科学卓越创新中心陈晓亚院士与万里研究员团队的研究，回答了一个植物保护领域的基本问题：没有神经系统的植物，能否「感觉」到昆虫正在取食？\n\n稻绿蝽取食时会向植物组织分泌 T2 核酸酶 NVR1，降解植物 RNA 以获取营养。团队发现，这个「破坏行为」的副产品恰好成了破案线索：RNA 降解产生的一类小分子——2′,3′-环核苷酸（2′,3′-cAMP、2′,3′-cGMP 及 ApG>p）——就像昆虫留下的「分子指纹」。水稻中富含甘氨酸的核酸结合蛋白 NIB1 捕获这些信号后，在细胞核内集结形成凝聚体，招募免疫中心枢纽蛋白 EDS1，拉响下游抗虫防御警报，构成「感知信号—拉响警报—启动防御」的完整链条。\n\n更关键的是「广谱」二字：与 NVR1 同源的分泌型 T2 核酸酶广泛存在于稻纵卷叶螟、绿盲蝽、棉铃虫等害虫中，而 NIB1 类核酸结合蛋白在陆生植物中普遍存在——类似的「分子预警」过程可能发生在众多植物与害虫之间。外源施加 2′,3′-环核苷酸即可直接激发 NIB1–EDS1 介导的免疫响应，显示出作为「植物疫苗」的应用潜力。研究还提示植物 TIR 蛋白（自身也能产生此类核酸酶产物）的免疫信号可能与 EDS1 通路存在深层关联。",
+  "significance": "这项工作把植物抗虫免疫从「被动识别」推进到「主动侦测」：植物监测的不是昆虫本身，而是昆虫消化行为的化学后果——一种相当聪明的间接感知策略，因为无论害虫如何演化出口器成分，只要靠核酸酶取食，就会留下同样的「指纹」。\n\n从应用角度，2′,3′-环核苷酸作为植物免疫诱导剂可直接喷施使用，为抗虫基因挖掘、抗虫新品种培育和新型「植物疫苗」开发提供了全新切入点；从基础角度，它把原核与真核共用的 2′,3′-环核苷酸免疫信号通路延伸到植物，并暗示 TIR 核酸酶活性与 EDS1 信号之间的潜在桥梁，可能改写植物先天免疫教科书的章节。",
+  "innovationRating": 5,
+  "divergentExtensions": [
+    {
+      "direction": "跨领域联系",
+      "content": "NIB1 结合信号分子后在核内形成凝聚体招募 EDS1，是植物免疫中「相分离凝聚体」介导信号转导的新案例，与动物免疫中 SEPHIN/Sarm1 的 2′,3′-cAMP 感知机制遥相呼应——环核苷酸第二信使可能是跨界的古老免疫语言。",
+      "relatedFields": [
+        "生物",
+        "医学"
+      ]
+    },
+    {
+      "direction": "应用推演",
+      "content": "短期：开发基于 2′,3′-cAMP/cGMP 的广谱植物免疫诱导剂；中期：编辑 NIB1/EDS1 通路培育抗虫品种；长期：构建「昆虫取食指纹」监测网络用于田间虫情预警。",
+      "relatedFields": [
+        "生物",
+        "农业"
+      ]
+    }
+  ],
+  "expertCommentary": "植物免疫研究的传统范式是「受体—效应蛋白」军备竞赛：害虫变一个招，植物就得进化一个新受体。这项研究的巧妙之处在于植物不跟害虫比武器，而是盯着它的「作案后果」——核酸降解产物——做检测，一劳永逸。这也解释了它为何是广谱机制。NIB1 凝聚体招募 EDS1 的细节还暗示了 TIR–EDS1 这条植物免疫主干通路的新入口，基础与应用双重价值兼备。",
+  "relatedMilestones": [
+    {
+      "year": 2016,
+      "description": "2′,3′-环核苷酸被确认为真核细胞免疫应激响应的第二信使"
+    },
+    {
+      "year": 2023,
+      "description": "TIR 蛋白核苷酸酶活性与植物 EDS1 免疫信号关联被建立"
+    },
+    {
+      "year": 2026,
+      "description": "🔥 NIB1 感知害虫核酸酶产物启动广谱抗虫防御（Nature）"
+    }
+  ],
+  "tags": [
+    "植物免疫",
+    "抗虫",
+    "核酸酶",
+    "环核苷酸",
+    "凝聚体"
+  ],
+  "dateAdded": "2026-12-04",
+  "readTime": 10,
+  "status": "unread",
+  "starred": false,
+  "citations": {
+    "bibtex": "@article{guo2026nib1, title={A plant RNA-binding protein senses 2',3'-cNMP produced by insect effectors}, journal={Nature}, year={2026}, doi={10.1038/s41586-026-11259-z}}",
+    "formatted": "Guo X.-X., Huang J.-F., Zhao J.-T., et al. A plant RNA-binding protein senses 2',3'-cNMP produced by insect effectors. Nature (2026). DOI: 10.1038/s41586-026-11259-z."
+  },
+  "preprint": false,
+  "venue": "Nature",
+  "arxivId": null,
+  "codeUrl": null
+}
