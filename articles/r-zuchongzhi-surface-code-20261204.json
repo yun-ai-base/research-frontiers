@@ -1,0 +1,80 @@
+{
+  "id": "r-zuchongzhi-surface-code-20261204",
+  "title": "从「存得住」到「算得动」：祖冲之 3.2 号首次成套演示表面码逻辑运算",
+  "field": "物理",
+  "subfield": "量子计算 / 量子纠错",
+  "researchers": [
+    "Weiping Lin",
+    "Shaojun Guo",
+    "Yuwei Ma",
+    "潘建伟",
+    "朱晓波",
+    "彭承志",
+    "陈福升",
+    "陈建鑫"
+  ],
+  "institution": "中国科学技术大学 / 合肥国家实验室 / 清华大学",
+  "source": {
+    "journal": "Science",
+    "doi": "10.1126/science.aek2102",
+    "url": "https://www.science.org/doi/10.1126/science.aek2102",
+    "publicationDate": "2026-12-04"
+  },
+  "summary": "中国科学技术大学潘建伟、朱晓波、彭承志、陈福升等联合清华大学陈建鑫团队，基于 107 比特超导量子处理器「祖冲之 3.2 号」，在码距 3 的表面码上构建可复用的容错逻辑操作原语，首次成套演示逻辑 CNOT、Hadamard 和相位门，构成完整逻辑克利福德门集，成果以新闻专栏形式发表于《Science》。",
+  "abstract": "团队在祖冲之 3.2 号的二维比特阵列上实现并标定一套共用操作原语：逻辑泡利态制备与测量、码块合并与拆分、扩张与收缩，以及由畴壁和扭结缺陷介导的码形变。把这些原语编译成模块化逻辑指令后，在同一块固定芯片版图上依次完成逻辑态路由、逻辑 CNOT、逻辑 Hadamard 门和逻辑相位门。",
+  "breakthrough": "2026 年 12 月 4 日，《Science》发表中国科学技术大学/合肥国家实验室与清华大学的成果，标志超导量子纠错从「受保护的逻辑存储」迈向「主动的容错逻辑运算」。\n\n量子计算要先靠纠错「存得住」信息，还要在不破坏保护的前提下「算得动」。表面码最成熟，但其二维近邻连接限制了可直接横向实现的逻辑门；码形变与晶格手术提供另一条路，此前只在单个平台上分别演示过。\n\n团队在 107 比特「祖冲之 3.2 号」上标定通用操作原语，再编译成逻辑指令，在码距 3 的旋转表面码上完成全套操作，采用多轮 syndrome 测量与神经网络解码，未使用任何后选择。\n\n逻辑态路由保真度 0.84—0.91；逻辑 CNOT 的六种输入贝尔态保真度 0.550—0.624，全部越过 0.5 可分离界限，直接见证逻辑纠缠，平均逻辑门保真度 0.643；Hadamard 门平均保真度 0.854，S 门 0.846。审稿人评价为「实验与架构层面的突破」。",
+  "significance": "这是超导体系上首次成套演示表面码逻辑运算，把量子纠错从「越纠越对」的存储里程碑推进到可执行逻辑门的关键一步。\n\n架构层面，同一套原语既能做逻辑比特路由，又能支撑完整克利福德生成门集，使表面码逻辑门可像指令一样被编译、标定、解码和基准测试，为构建基于表面码的通用容错量子计算机提供了可操作的蓝图。",
+  "innovationRating": 5,
+  "divergentExtensions": [
+    {
+      "direction": "跨领域联系",
+      "content": "「把逻辑门编译成可复用原语」的思想与经典计算机指令集架构相通，为容错量子计算机的 architecture 层设计提供了范式参照。",
+      "relatedFields": [
+        "物理",
+        "计算机"
+      ]
+    },
+    {
+      "direction": "应用推演",
+      "content": "短期：提升物理比特保真度并向更大码距扩展；中长期：结合魔术态制备与蒸馏实现非克利福德门，走向通用容错量子计算。",
+      "relatedFields": [
+        "物理",
+        "工程"
+      ]
+    }
+  ],
+  "expertCommentary": "过去的里程碑解决「存」，这次解决「算」——而且是用同一套原语把路由和整套克利福德门都跑通，这才是「可操作蓝图」的含义。目前仍限于码距 3，离实用容错还有距离，但方向已经清晰。",
+  "relatedMilestones": [
+    {
+      "year": 2022,
+      "description": "合肥国家实验室基于祖冲之 2 号实现码距 3 表面码逻辑量子比特"
+    },
+    {
+      "year": 2023,
+      "description": "谷歌实现码距 5 表面码纠错"
+    },
+    {
+      "year": 2026,
+      "description": "🔥 祖冲之 3.2 号首次成套演示表面码逻辑运算（Science）"
+    }
+  ],
+  "tags": [
+    "量子计算",
+    "量子纠错",
+    "表面码",
+    "祖冲之",
+    "容错逻辑门"
+  ],
+  "dateAdded": "2026-12-14",
+  "readTime": 10,
+  "status": "unread",
+  "starred": false,
+  "citations": {
+    "bibtex": "@article{lin2026surface, title={Surface code logical operations on a superconducting quantum processor}, journal={Science}, year={2026}, volume={394}, pages={1115-1120}, doi={10.1126/science.aek2102}}",
+    "formatted": "Lin W., Guo S., Ma Y., et al. Surface code logical operations on a superconducting quantum processor. Science 394, 1115-1120 (2026). DOI: 10.1126/science.aek2102."
+  },
+  "preprint": false,
+  "venue": "Science",
+  "arxivId": null,
+  "codeUrl": null
+}

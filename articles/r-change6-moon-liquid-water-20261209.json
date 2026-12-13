@@ -1,0 +1,80 @@
+{
+  "id": "r-change6-moon-liquid-water-20261209",
+  "title": "一粒月壤里的「水痕」：嫦娥六号样品首次为月球曾有液态水提供岩石学证据",
+  "field": "地球科学",
+  "subfield": "月球地质 / 行星水循环",
+  "researchers": [
+    "杜天然",
+    "张爱铖",
+    "王汝成",
+    "张浪",
+    "郑强",
+    "郭延军",
+    "高汉滨"
+  ],
+  "institution": "南京大学 / 国家纳米科学中心",
+  "source": {
+    "journal": "Geochimica et Cosmochimica Acta",
+    "doi": "10.1016/j.gca.2026.12.010",
+    "url": "https://es.nju.edu.cn/fc/ad/c22449a851117/page.htm",
+    "publicationDate": "2026-12-09"
+  },
+  "summary": "南京大学张爱铖与国家纳米科学中心郑强团队利用嫦娥六号从月球背面南极—艾特肯盆地带回的月壤，在一粒约 80×55 微米的钛铁矿碎屑裂隙中发现沿壁生长的纳米级磁铁矿细脉，首次为月球曾经存在液态水活动提供直接岩石学证据，成果在线发表于《Geochimica et Cosmochimica Acta》。",
+  "abstract": "团队聚焦嫦娥六号月壤中一粒长约 80 微米、宽约 55 微米的钛铁矿碎屑，其裂隙边缘分布着宽不足 200 纳米的新生矿物细脉，磁铁矿晶粒仅 5—15 纳米。从样品制备、矿物组成、生长方式到形成温压条件的多维研判，排除了人为污染、撞击熔体结晶与气体直接冷凝等非水成因，指向液态水与月壤含铁物质反应留下的矿物记录。",
+  "breakthrough": "2026 年 12 月，南京大学地球科学与工程学院张爱铖教授与国家纳米科学中心郑强研究员联合团队，利用国家航天局提供的嫦娥六号月壤样品取得月球水研究的关键突破。\n\n嫦娥六号完成了人类首次月球背面采样，带回 1935.3 克来自南极—艾特肯盆地的月壤。团队在其中一粒头发丝粗细的矿物碎屑内部，发现大量裂隙及沿裂隙壁面生长的极细新生矿物——宽度不足 200 纳米，磁铁矿晶粒只有 5 到 15 纳米，中间还留有空隙。\n\n「发现氢元素和水冰，与发现液态水，是两个不同的科学问题。」液态水能迁移、溶解物质、参与化学反应并改变矿物组成。团队通过晶体结构、铁的价态、生长方式等综合证据，排除了地球污染、撞击高温熔体、气体冷凝等替代解释。\n\n研究提出：月球地下的水冰可能被陨石撞击产生的热量局部融化，短暂液态水与月壤中微小金属铁等反应，在裂隙中沉淀出磁铁矿细脉，撞击热量散去后液态水消失，但矿物记录被长期保存。",
+  "significance": "这是首次为月球曾有液态水活动提供岩石学证据，把月球水研究从「有没有水冰/氢信号」推进到「液态水曾否参与地质作用」的新阶段。\n\n它为理解月球水循环与表层物质演化补上了过去缺乏样品证据的关键环节，也为未来月球科研站评估地下水资源、厘清水冰受撞击改造与迁移损耗过程提供实物依据，对研判太阳系天体宜居性具有借鉴意义。",
+  "innovationRating": 5,
+  "divergentExtensions": [
+    {
+      "direction": "跨领域联系",
+      "content": "「撞击触发水冰短暂融化—水岩反应—留下矿物印记」的机制，可推广到火星、小行星等无大气天体的瞬态液态水识别，为地外宜居性评估提供矿物学判据。",
+      "relatedFields": [
+        "地球科学",
+        "天文"
+      ]
+    },
+    {
+      "direction": "应用推演",
+      "content": "短期：结合更多嫦娥六号样品统计液态水活动痕迹的普遍性；长期：为月球科研站原位水资源勘探与利用选址提供科学约束。",
+      "relatedFields": [
+        "地球科学",
+        "工程"
+      ]
+    }
+  ],
+  "expertCommentary": "真正说服人的不是「找到了磁铁矿」，而是把污染、撞击、冷凝等所有非水成因逐一排除后，水仍是唯一合理解释。月球液态水转瞬即逝，能留下 5—15 纳米的磁铁矿细脉这种「微缩地质档案」，正是返回样品研究不可替代的价值。",
+  "relatedMilestones": [
+    {
+      "year": 2009,
+      "description": "LCROSS 撞击实验在月球极区永久阴影坑中探测到水冰证据"
+    },
+    {
+      "year": 2020,
+      "description": "SOFIA 在月球日照面探测到水分子信号"
+    },
+    {
+      "year": 2026,
+      "description": "🔥 嫦娥六号月壤纳米磁铁矿细脉首次提供月球液态水岩石学证据（GCA）"
+    }
+  ],
+  "tags": [
+    "嫦娥六号",
+    "月球",
+    "液态水",
+    "磁铁矿",
+    "行星地质",
+    "水循环"
+  ],
+  "dateAdded": "2026-12-14",
+  "readTime": 9,
+  "status": "unread",
+  "starred": false,
+  "citations": {
+    "bibtex": "@article{du2026moonwater, title={Nanoscale magnetite veins in Chang'e-6 regolith: petrological evidence for ancient liquid water on the Moon}, journal={Geochimica et Cosmochimica Acta}, year={2026}, doi={10.1016/j.gca.2026.12.010}}",
+    "formatted": "Du T., Zhang A., Wang R., et al. Nanoscale magnetite veins in Chang'e-6 regolith: petrological evidence for ancient liquid water on the Moon. Geochimica et Cosmochimica Acta (2026). DOI: 10.1016/j.gca.2026.12.010."
+  },
+  "preprint": false,
+  "venue": "Geochimica et Cosmochimica Acta",
+  "arxivId": null,
+  "codeUrl": null
+}

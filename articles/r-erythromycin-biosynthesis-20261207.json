@@ -1,0 +1,74 @@
+{
+  "id": "r-erythromycin-biosynthesis-20261207",
+  "title": "让「次级代谢」摆脱生长枷锁：正交重编程把红霉素产率推高约 4 倍",
+  "field": "生物",
+  "subfield": "合成生物学 / 代谢工程",
+  "researchers": [
+    "王为善",
+    "张立新"
+  ],
+  "institution": "中国科学院微生物研究所 / 华东理工大学",
+  "source": {
+    "journal": "Nature Chemical Engineering",
+    "doi": "10.1038/s44286-026-00474-0",
+    "url": "https://www.nature.com/articles/s44286-026-00474-0",
+    "publicationDate": "2026-12-07"
+  },
+  "summary": "中国科学院微生物研究所王为善团队与华东理工大学张立新团队合作，通过从头构建正交控制系统与前体供应模块，让次级代谢产物的生物合成摆脱对中心碳代谢与自身调控网络的依赖，在工业发酵条件下把红霉素产率提升至约 4 倍，成果在线发表于《Nature Chemical Engineering》。",
+  "abstract": "次级代谢产物是大量临床药物的重要来源，但微生物自然进化形成的调控与代谢网络优先服务细胞生长，限制了原料向非生长必需产物的高效转化。团队从头建立正交的控制系统与前体供应模块，使次级代谢生物合成摆脱对中心碳代谢的依赖并规避自身调控网络约束，让替代底物来源的碳流定向汇聚到目标产物。",
+  "breakthrough": "2026 年 12 月 7 日，《Nature Chemical Engineering》在线发表中国科学院微生物研究所与华东理工大学的合作成果。\n\n「次级代谢」之所以「次级」，根源在于微生物把资源优先投向自身生长，而非红霉素这类非生长必需的产物——这正是次级代谢产物生物制造长期产率偏低的瓶颈。\n\n团队另辟蹊径：不从原有网络里修修补补，而是从头搭建一套正交的控制系统与前体供应模块，把目标产物的合成与中心碳代谢「解耦」，同时绕开细胞自身的调控约束，使来自替代底物的碳流定向汇入目标产物。\n\n在作为我国主要生产国的重要次级代谢药物红霉素上，该技术在工业规模发酵条件下把产率提升到原有水平约 4 倍；同一策略还被成功用于抗真菌抗生素龟裂霉素的合成生产。",
+  "significance": "这项工作直击次级代谢生物制造的底层矛盾——把「为生长服务」的代谢网络重构为「为产物服务」，提供了一条具有普适性的产率提升路径。\n\n红霉素产率约 4 倍的工业级提升，对降低重要抗生素生产成本具有直接价值；合成生物学先驱 Jay Keasling 院士与期刊编辑同期发表评述，显示该策略在领域内的影响力。",
+  "innovationRating": 4,
+  "divergentExtensions": [
+    {
+      "direction": "跨领域联系",
+      "content": "「正交解耦 + 碳流重定向」的思路可迁移到青蒿素前体、紫杉醇等复杂天然产物的微生物制造，甚至用于非天然化学品的人工合成通路。",
+      "relatedFields": [
+        "生物",
+        "化学"
+      ]
+    },
+    {
+      "direction": "应用推演",
+      "content": "短期：在更多抗生素与天然产物上验证策略普适性；中长期：与工业发酵工艺耦合，推动高值药物的低成本绿色制造。",
+      "relatedFields": [
+        "生物",
+        "工程"
+      ]
+    }
+  ],
+  "expertCommentary": "与其在细胞原有网络里和生长「抢资源」，不如另起一套正交系统——这是代谢工程思路上的一次范式转换。真正有分量的是它在工业发酵规模上把红霉素产率提到约 4 倍，而不是实验室摇瓶里的数字。",
+  "relatedMilestones": [
+    {
+      "year": 2000,
+      "description": "代谢工程兴起，开始在微生物中异源表达天然产物合成通路"
+    },
+    {
+      "year": 2013,
+      "description": "合成生物学推动青蒿素前体等复杂天然产物的微生物制造"
+    },
+    {
+      "year": 2026,
+      "description": "🔥 正交代谢重编程使红霉素工业发酵产率提升约 4 倍（Nature Chemical Engineering）"
+    }
+  ],
+  "tags": [
+    "合成生物学",
+    "代谢工程",
+    "红霉素",
+    "次级代谢",
+    "生物制造"
+  ],
+  "dateAdded": "2026-12-14",
+  "readTime": 8,
+  "status": "unread",
+  "starred": false,
+  "citations": {
+    "bibtex": "@article{wang2026secondarymetabolism, title={Orthogonal control and precursor supply for efficient biosynthesis of secondary metabolites}, journal={Nature Chemical Engineering}, year={2026}, doi={10.1038/s44286-026-00474-0}}",
+    "formatted": "Wang W., Zhang L., et al. Orthogonal control and precursor supply for efficient biosynthesis of secondary metabolites. Nature Chemical Engineering (2026). DOI: 10.1038/s44286-026-00474-0."
+  },
+  "preprint": false,
+  "venue": "Nature Chemical Engineering",
+  "arxivId": null,
+  "codeUrl": null
+}

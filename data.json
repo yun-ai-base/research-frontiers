@@ -1,6 +1,628 @@
 {
   "research": [
     {
+      "id": "r-galaxy-superbubble-radcliffe-20261210",
+      "title": "给银河系做「三维 CT」：30 个超泡击穿银盘，解开「拉德克利夫波」近百年之谜",
+      "field": "天文",
+      "subfield": "银河系结构 / 恒星反馈",
+      "researchers": [
+        "王涛",
+        "苑海波",
+        "刘继峰",
+        "陈丙秋",
+        "黄博闻",
+        "蔡肇伟",
+        "王帅聪",
+        "顾弘睿",
+        "张若羿",
+        "肖凯"
+      ],
+      "institution": "北京师范大学 / 中国科学院国家天文台 / 云南大学 / 清华大学 / 中国科学院大学",
+      "source": {
+        "journal": "Nature",
+        "doi": "10.1038/s41586-026-11364-z",
+        "url": "https://www.nature.com/articles/s41586-026-11364-z",
+        "publicationDate": "2026-12-10"
+      },
+      "summary": "北京师范大学苑海波与中国科学院国家天文台刘继峰团队联合国内外机构，用郭守敬望远镜（LAMOST）与盖亚（Gaia）上亿颗恒星数据重构太阳周边高精度三维尘埃消光图，识别出 30 个击穿银盘的开放超泡；证实绵延近万光年的「拉德克利夫波」并非星系级整体振荡，而是多个超泡交错叠加的视觉假象，成果以《自然》封面论文发表。",
+      "abstract": "利用基于 Gaia 与 LAMOST 的高精度三维尘埃消光图，团队普查了 30 个突破银盘的超泡，表明恒星反馈已把银盘碎裂成由空腔与壳层交织的网络。这一全新图景为解释千秒差距尺度上看似振荡的气体结构提供了统一框架：神秘的「拉德克利夫波」并非相干的星系级振荡，而是若干开放超泡交替开口方向所叠加出的波动形态与运动学特征。",
+      "breakthrough": "2026 年 12 月 10 日，《自然》以封面论文形式发表北京师范大学、中国科学院国家天文台等单位的成果，终结了天文学界对「拉德克利夫波」长达多年的起源争议。\n\n尘埃不发光，看清星际尘埃只能借助星光穿过尘埃层时的消光与红化。团队将 LAMOST 的高精度恒星光谱与 Gaia 的上亿颗恒星精确距离深度融合，相当于对太阳周边星际空间做了一次高精度三维「CT 扫描」。\n\n结果颠覆教科书图像：平滑旋臂不见了，取而代之的是由空腔与致密壳层交错拼接的复杂网状结构。在距太阳 4 千秒差距范围内，团队识别出 30 个突破银盘的开放超泡——它们是大质量恒星星风与超新星爆发长期「吹」出的空腔。\n\n结合年轻星团轨道回溯，星团运动规律与超泡的空间结构、开口方向高度吻合，证实拉德克利夫波只是多个朝向各异的超泡叠加出的连续波纹，并非独立存在的星系级结构。",
+      "significance": "该发现把恒星反馈确立为塑造太阳附近银盘气体与尘埃结构的主导机制，重塑了人类对银河系星际介质三维结构的认识。\n\n它为理解星系形成演化、盘—晕之间的物质与能量循环提供了新线索，也终结了关于拉德克利夫波「是否整体振荡」的长期争论——这是近年中国天文学家在银河系结构研究领域最具标志性的成果之一。",
+      "innovationRating": 5,
+      "divergentExtensions": [
+        {
+          "direction": "跨领域联系",
+          "content": "三维尘埃消光图不仅服务银河系考古，也可用于校正系外行星测光、引力透镜与宇宙学距离阶梯中的尘埃前景，是基础数据设施的副产品。",
+          "relatedFields": [
+            "天文",
+            "物理"
+          ]
+        },
+        {
+          "direction": "应用推演",
+          "content": "短时间：作为下一代银河系形成模拟的观测基准；中长期：结合 CSST 巡天把尘埃三维测绘扩展到更远银盘与银晕。",
+          "relatedFields": [
+            "天文"
+          ]
+        }
+      ],
+      "expertCommentary": "把「一根波」拆成「一串泡」，关键在于数据而非想象——没有上亿颗恒星的三维消光精度，这类结构辨识无从谈起。这是 LAMOST + Gaia 协同范式的典型胜利，也说明银河系本地结构远比教科书插图上画的旋臂复杂和「多孔」。",
+      "relatedMilestones": [
+        {
+          "year": 2020,
+          "description": "Alves 等在《自然》报道太阳附近的「银河系尺度气体波」（拉德克利夫波）"
+        },
+        {
+          "year": 2024,
+          "description": "Konietzka 等在《自然》提出拉德克利夫波正在振荡的观点"
+        },
+        {
+          "year": 2026,
+          "description": "🔥 30 个开放超泡的三维普查证实拉德克利夫波是超泡叠加的视觉假象（Nature 封面）"
+        }
+      ],
+      "tags": [
+        "银河系",
+        "拉德克利夫波",
+        "超泡",
+        "LAMOST",
+        "Gaia",
+        "恒星反馈"
+      ],
+      "dateAdded": "2026-12-14",
+      "readTime": 10,
+      "status": "unread",
+      "starred": false,
+      "citations": {
+        "bibtex": "@article{wang2026superbubble, title={Superbubble breakout shapes the Milky Way and the Radcliffe Wave}, journal={Nature}, year={2026}, volume={660}, pages={362-367}, doi={10.1038/s41586-026-11364-z}}",
+        "formatted": "Wang T., Yuan H., Liu J., et al. Superbubble breakout shapes the Milky Way and the Radcliffe Wave. Nature 660, 362-367 (2026). DOI: 10.1038/s41586-026-11364-z."
+      },
+      "preprint": false,
+      "venue": "Nature",
+      "arxivId": null,
+      "codeUrl": "https://nadc.china-vo.org/data/dustmaps"
+    },
+    {
+      "id": "r-change6-moon-liquid-water-20261209",
+      "title": "一粒月壤里的「水痕」：嫦娥六号样品首次为月球曾有液态水提供岩石学证据",
+      "field": "地球科学",
+      "subfield": "月球地质 / 行星水循环",
+      "researchers": [
+        "杜天然",
+        "张爱铖",
+        "王汝成",
+        "张浪",
+        "郑强",
+        "郭延军",
+        "高汉滨"
+      ],
+      "institution": "南京大学 / 国家纳米科学中心",
+      "source": {
+        "journal": "Geochimica et Cosmochimica Acta",
+        "doi": "10.1016/j.gca.2026.12.010",
+        "url": "https://es.nju.edu.cn/fc/ad/c22449a851117/page.htm",
+        "publicationDate": "2026-12-09"
+      },
+      "summary": "南京大学张爱铖与国家纳米科学中心郑强团队利用嫦娥六号从月球背面南极—艾特肯盆地带回的月壤，在一粒约 80×55 微米的钛铁矿碎屑裂隙中发现沿壁生长的纳米级磁铁矿细脉，首次为月球曾经存在液态水活动提供直接岩石学证据，成果在线发表于《Geochimica et Cosmochimica Acta》。",
+      "abstract": "团队聚焦嫦娥六号月壤中一粒长约 80 微米、宽约 55 微米的钛铁矿碎屑，其裂隙边缘分布着宽不足 200 纳米的新生矿物细脉，磁铁矿晶粒仅 5—15 纳米。从样品制备、矿物组成、生长方式到形成温压条件的多维研判，排除了人为污染、撞击熔体结晶与气体直接冷凝等非水成因，指向液态水与月壤含铁物质反应留下的矿物记录。",
+      "breakthrough": "2026 年 12 月，南京大学地球科学与工程学院张爱铖教授与国家纳米科学中心郑强研究员联合团队，利用国家航天局提供的嫦娥六号月壤样品取得月球水研究的关键突破。\n\n嫦娥六号完成了人类首次月球背面采样，带回 1935.3 克来自南极—艾特肯盆地的月壤。团队在其中一粒头发丝粗细的矿物碎屑内部，发现大量裂隙及沿裂隙壁面生长的极细新生矿物——宽度不足 200 纳米，磁铁矿晶粒只有 5 到 15 纳米，中间还留有空隙。\n\n「发现氢元素和水冰，与发现液态水，是两个不同的科学问题。」液态水能迁移、溶解物质、参与化学反应并改变矿物组成。团队通过晶体结构、铁的价态、生长方式等综合证据，排除了地球污染、撞击高温熔体、气体冷凝等替代解释。\n\n研究提出：月球地下的水冰可能被陨石撞击产生的热量局部融化，短暂液态水与月壤中微小金属铁等反应，在裂隙中沉淀出磁铁矿细脉，撞击热量散去后液态水消失，但矿物记录被长期保存。",
+      "significance": "这是首次为月球曾有液态水活动提供岩石学证据，把月球水研究从「有没有水冰/氢信号」推进到「液态水曾否参与地质作用」的新阶段。\n\n它为理解月球水循环与表层物质演化补上了过去缺乏样品证据的关键环节，也为未来月球科研站评估地下水资源、厘清水冰受撞击改造与迁移损耗过程提供实物依据，对研判太阳系天体宜居性具有借鉴意义。",
+      "innovationRating": 5,
+      "divergentExtensions": [
+        {
+          "direction": "跨领域联系",
+          "content": "「撞击触发水冰短暂融化—水岩反应—留下矿物印记」的机制，可推广到火星、小行星等无大气天体的瞬态液态水识别，为地外宜居性评估提供矿物学判据。",
+          "relatedFields": [
+            "地球科学",
+            "天文"
+          ]
+        },
+        {
+          "direction": "应用推演",
+          "content": "短期：结合更多嫦娥六号样品统计液态水活动痕迹的普遍性；长期：为月球科研站原位水资源勘探与利用选址提供科学约束。",
+          "relatedFields": [
+            "地球科学",
+            "工程"
+          ]
+        }
+      ],
+      "expertCommentary": "真正说服人的不是「找到了磁铁矿」，而是把污染、撞击、冷凝等所有非水成因逐一排除后，水仍是唯一合理解释。月球液态水转瞬即逝，能留下 5—15 纳米的磁铁矿细脉这种「微缩地质档案」，正是返回样品研究不可替代的价值。",
+      "relatedMilestones": [
+        {
+          "year": 2009,
+          "description": "LCROSS 撞击实验在月球极区永久阴影坑中探测到水冰证据"
+        },
+        {
+          "year": 2020,
+          "description": "SOFIA 在月球日照面探测到水分子信号"
+        },
+        {
+          "year": 2026,
+          "description": "🔥 嫦娥六号月壤纳米磁铁矿细脉首次提供月球液态水岩石学证据（GCA）"
+        }
+      ],
+      "tags": [
+        "嫦娥六号",
+        "月球",
+        "液态水",
+        "磁铁矿",
+        "行星地质",
+        "水循环"
+      ],
+      "dateAdded": "2026-12-14",
+      "readTime": 9,
+      "status": "unread",
+      "starred": false,
+      "citations": {
+        "bibtex": "@article{du2026moonwater, title={Nanoscale magnetite veins in Chang'e-6 regolith: petrological evidence for ancient liquid water on the Moon}, journal={Geochimica et Cosmochimica Acta}, year={2026}, doi={10.1016/j.gca.2026.12.010}}",
+        "formatted": "Du T., Zhang A., Wang R., et al. Nanoscale magnetite veins in Chang'e-6 regolith: petrological evidence for ancient liquid water on the Moon. Geochimica et Cosmochimica Acta (2026). DOI: 10.1016/j.gca.2026.12.010."
+      },
+      "preprint": false,
+      "venue": "Geochimica et Cosmochimica Acta",
+      "arxivId": null,
+      "codeUrl": null
+    },
+    {
+      "id": "r-erythromycin-biosynthesis-20261207",
+      "title": "让「次级代谢」摆脱生长枷锁：正交重编程把红霉素产率推高约 4 倍",
+      "field": "生物",
+      "subfield": "合成生物学 / 代谢工程",
+      "researchers": [
+        "王为善",
+        "张立新"
+      ],
+      "institution": "中国科学院微生物研究所 / 华东理工大学",
+      "source": {
+        "journal": "Nature Chemical Engineering",
+        "doi": "10.1038/s44286-026-00474-0",
+        "url": "https://www.nature.com/articles/s44286-026-00474-0",
+        "publicationDate": "2026-12-07"
+      },
+      "summary": "中国科学院微生物研究所王为善团队与华东理工大学张立新团队合作，通过从头构建正交控制系统与前体供应模块，让次级代谢产物的生物合成摆脱对中心碳代谢与自身调控网络的依赖，在工业发酵条件下把红霉素产率提升至约 4 倍，成果在线发表于《Nature Chemical Engineering》。",
+      "abstract": "次级代谢产物是大量临床药物的重要来源，但微生物自然进化形成的调控与代谢网络优先服务细胞生长，限制了原料向非生长必需产物的高效转化。团队从头建立正交的控制系统与前体供应模块，使次级代谢生物合成摆脱对中心碳代谢的依赖并规避自身调控网络约束，让替代底物来源的碳流定向汇聚到目标产物。",
+      "breakthrough": "2026 年 12 月 7 日，《Nature Chemical Engineering》在线发表中国科学院微生物研究所与华东理工大学的合作成果。\n\n「次级代谢」之所以「次级」，根源在于微生物把资源优先投向自身生长，而非红霉素这类非生长必需的产物——这正是次级代谢产物生物制造长期产率偏低的瓶颈。\n\n团队另辟蹊径：不从原有网络里修修补补，而是从头搭建一套正交的控制系统与前体供应模块，把目标产物的合成与中心碳代谢「解耦」，同时绕开细胞自身的调控约束，使来自替代底物的碳流定向汇入目标产物。\n\n在作为我国主要生产国的重要次级代谢药物红霉素上，该技术在工业规模发酵条件下把产率提升到原有水平约 4 倍；同一策略还被成功用于抗真菌抗生素龟裂霉素的合成生产。",
+      "significance": "这项工作直击次级代谢生物制造的底层矛盾——把「为生长服务」的代谢网络重构为「为产物服务」，提供了一条具有普适性的产率提升路径。\n\n红霉素产率约 4 倍的工业级提升，对降低重要抗生素生产成本具有直接价值；合成生物学先驱 Jay Keasling 院士与期刊编辑同期发表评述，显示该策略在领域内的影响力。",
+      "innovationRating": 4,
+      "divergentExtensions": [
+        {
+          "direction": "跨领域联系",
+          "content": "「正交解耦 + 碳流重定向」的思路可迁移到青蒿素前体、紫杉醇等复杂天然产物的微生物制造，甚至用于非天然化学品的人工合成通路。",
+          "relatedFields": [
+            "生物",
+            "化学"
+          ]
+        },
+        {
+          "direction": "应用推演",
+          "content": "短期：在更多抗生素与天然产物上验证策略普适性；中长期：与工业发酵工艺耦合，推动高值药物的低成本绿色制造。",
+          "relatedFields": [
+            "生物",
+            "工程"
+          ]
+        }
+      ],
+      "expertCommentary": "与其在细胞原有网络里和生长「抢资源」，不如另起一套正交系统——这是代谢工程思路上的一次范式转换。真正有分量的是它在工业发酵规模上把红霉素产率提到约 4 倍，而不是实验室摇瓶里的数字。",
+      "relatedMilestones": [
+        {
+          "year": 2000,
+          "description": "代谢工程兴起，开始在微生物中异源表达天然产物合成通路"
+        },
+        {
+          "year": 2013,
+          "description": "合成生物学推动青蒿素前体等复杂天然产物的微生物制造"
+        },
+        {
+          "year": 2026,
+          "description": "🔥 正交代谢重编程使红霉素工业发酵产率提升约 4 倍（Nature Chemical Engineering）"
+        }
+      ],
+      "tags": [
+        "合成生物学",
+        "代谢工程",
+        "红霉素",
+        "次级代谢",
+        "生物制造"
+      ],
+      "dateAdded": "2026-12-14",
+      "readTime": 8,
+      "status": "unread",
+      "starred": false,
+      "citations": {
+        "bibtex": "@article{wang2026secondarymetabolism, title={Orthogonal control and precursor supply for efficient biosynthesis of secondary metabolites}, journal={Nature Chemical Engineering}, year={2026}, doi={10.1038/s44286-026-00474-0}}",
+        "formatted": "Wang W., Zhang L., et al. Orthogonal control and precursor supply for efficient biosynthesis of secondary metabolites. Nature Chemical Engineering (2026). DOI: 10.1038/s44286-026-00474-0."
+      },
+      "preprint": false,
+      "venue": "Nature Chemical Engineering",
+      "arxivId": null,
+      "codeUrl": null
+    },
+    {
+      "id": "r-llm-emotion-map-20261204",
+      "title": "硅基也有「情绪地图」：大模型无监督形成与人类相似的情感表征",
+      "field": "计算机",
+      "subfield": "人工智能 / 情感认知",
+      "researchers": [
+        "杜长德",
+        "何晖光"
+      ],
+      "institution": "中国科学院自动化研究所 / 北京师范大学",
+      "source": {
+        "journal": "Nature Machine Intelligence",
+        "doi": "10.1038/s42256-026-01338-1",
+        "url": "https://www.nature.com/articles/s42256-026-01338-1",
+        "publicationDate": "2026-12-04"
+      },
+      "summary": "中国科学院自动化研究所何晖光课题组与北京师范大学合作，用「机器行为学」方法让多模态大模型对 2180 段视频做了超 1200 万次相似性判断，发现大模型无需任何情绪标签就能自发形成既保留情绪类别、又呈现强度连续渐变的「情绪地图」，且与人脑观看同类视频的激活模式相似，成果发表于《Nature Machine Intelligence》。",
+      "abstract": "以往研究多让大模型直接标注情绪标签或打分，得到的结果可能只是复述训练学到的标签。团队采用机器行为学思路，让模型在大量三选一相似性判断中自发组织情绪表征，并与人类志愿者的行为数据及功能磁共振成像结果横向比较，检验其是否反映真实的情绪结构。",
+      "breakthrough": "2026 年 12 月 4 日，《Nature Machine Intelligence》发表中国科学院自动化研究所何晖光课题组与北京师范大学等机构的成果。\n\n研究选取 2180 段可唤起不同情绪的短视频，让视觉语言多模态大模型观看视频、纯语言大模型阅读对应文字描述；每轮呈现 3 段素材，要求模型选出情绪感受与另外两段差异最大的一段。通过超过 1200 万次相似性判断，团队分别提取出两类大模型的 30 维情绪表征。\n\n团队还招募 100 名人类志愿者完成同类任务（约 3 万次有效判断），与 17 个大模型横向比较，并分析多位受试者观看同一批视频时的功能磁共振成像（fMRI）数据。\n\n结果揭示三大特征：一是类别与维度兼得，从「发笑」到「恐惧」呈现愉悦度上的平滑过渡；二是强度连续渐变；三是与人脑活动对齐，多模态大模型的表征具有生物学合理性。",
+      "significance": "这项研究提示：多模态大模型能够形成一种与人类相似、具生物学合理性的抽象情绪表征，为发展具备社会认知能力的新型 AI 提供关键证据。\n\n方法上，「机器行为学」绕过模型自我报告的局限，用行为选择反推内在表征，为理解情绪的计算机制、乃至人机情感对齐提供了可复用的实验框架。",
+      "innovationRating": 4,
+      "divergentExtensions": [
+        {
+          "direction": "跨领域联系",
+          "content": "「无标签自发形成情绪表征」与认知科学的情绪维度理论相互印证，为计算神经科学提供可操控的模型系统，反过来也启发更贴近人脑的 AI 情感架构。",
+          "relatedFields": [
+            "计算机",
+            "心理"
+          ]
+        },
+        {
+          "direction": "应用推演",
+          "content": "短期：用于更自然的人机情感交互与心理健康辅助筛查；需警惕把模型表征直接等同于人类主观体验的过度解读。",
+          "relatedFields": [
+            "计算机",
+            "医学"
+          ]
+        }
+      ],
+      "expertCommentary": "关键在「无监督」与「1200 万次行为判断」——不是问模型「你快乐吗」，而是看它如何区分，再把它与人脑 fMRI 对照。这比让模型复述标签扎实得多。不过「与人类相似的抽象表征」不等于「有情绪体验」，这个边界仍需谨慎。",
+      "relatedMilestones": [
+        {
+          "year": 2017,
+          "description": "情感计算研究开始大规模使用深度学习做情绪识别"
+        },
+        {
+          "year": 2022,
+          "description": "多模态大模型兴起，具备跨模态语义对齐能力"
+        },
+        {
+          "year": 2026,
+          "description": "🔥 大模型无监督形成与人类相似的情绪地图（Nature Machine Intelligence）"
+        }
+      ],
+      "tags": [
+        "大语言模型",
+        "情感认知",
+        "机器行为学",
+        "类脑智能",
+        "人机对齐"
+      ],
+      "dateAdded": "2026-12-14",
+      "readTime": 9,
+      "status": "unread",
+      "starred": false,
+      "citations": {
+        "bibtex": "@article{du2026emotionmap, title={Emergent emotion maps in large language models}, journal={Nature Machine Intelligence}, year={2026}, doi={10.1038/s42256-026-01338-1}}",
+        "formatted": "Du C., He H., et al. Emergent emotion maps in large language models. Nature Machine Intelligence (2026). DOI: 10.1038/s42256-026-01338-1."
+      },
+      "preprint": false,
+      "venue": "Nature Machine Intelligence",
+      "arxivId": null,
+      "codeUrl": null
+    },
+    {
+      "id": "r-zuchongzhi-surface-code-20261204",
+      "title": "从「存得住」到「算得动」：祖冲之 3.2 号首次成套演示表面码逻辑运算",
+      "field": "物理",
+      "subfield": "量子计算 / 量子纠错",
+      "researchers": [
+        "Weiping Lin",
+        "Shaojun Guo",
+        "Yuwei Ma",
+        "潘建伟",
+        "朱晓波",
+        "彭承志",
+        "陈福升",
+        "陈建鑫"
+      ],
+      "institution": "中国科学技术大学 / 合肥国家实验室 / 清华大学",
+      "source": {
+        "journal": "Science",
+        "doi": "10.1126/science.aek2102",
+        "url": "https://www.science.org/doi/10.1126/science.aek2102",
+        "publicationDate": "2026-12-04"
+      },
+      "summary": "中国科学技术大学潘建伟、朱晓波、彭承志、陈福升等联合清华大学陈建鑫团队，基于 107 比特超导量子处理器「祖冲之 3.2 号」，在码距 3 的表面码上构建可复用的容错逻辑操作原语，首次成套演示逻辑 CNOT、Hadamard 和相位门，构成完整逻辑克利福德门集，成果以新闻专栏形式发表于《Science》。",
+      "abstract": "团队在祖冲之 3.2 号的二维比特阵列上实现并标定一套共用操作原语：逻辑泡利态制备与测量、码块合并与拆分、扩张与收缩，以及由畴壁和扭结缺陷介导的码形变。把这些原语编译成模块化逻辑指令后，在同一块固定芯片版图上依次完成逻辑态路由、逻辑 CNOT、逻辑 Hadamard 门和逻辑相位门。",
+      "breakthrough": "2026 年 12 月 4 日，《Science》发表中国科学技术大学/合肥国家实验室与清华大学的成果，标志超导量子纠错从「受保护的逻辑存储」迈向「主动的容错逻辑运算」。\n\n量子计算要先靠纠错「存得住」信息，还要在不破坏保护的前提下「算得动」。表面码最成熟，但其二维近邻连接限制了可直接横向实现的逻辑门；码形变与晶格手术提供另一条路，此前只在单个平台上分别演示过。\n\n团队在 107 比特「祖冲之 3.2 号」上标定通用操作原语，再编译成逻辑指令，在码距 3 的旋转表面码上完成全套操作，采用多轮 syndrome 测量与神经网络解码，未使用任何后选择。\n\n逻辑态路由保真度 0.84—0.91；逻辑 CNOT 的六种输入贝尔态保真度 0.550—0.624，全部越过 0.5 可分离界限，直接见证逻辑纠缠，平均逻辑门保真度 0.643；Hadamard 门平均保真度 0.854，S 门 0.846。审稿人评价为「实验与架构层面的突破」。",
+      "significance": "这是超导体系上首次成套演示表面码逻辑运算，把量子纠错从「越纠越对」的存储里程碑推进到可执行逻辑门的关键一步。\n\n架构层面，同一套原语既能做逻辑比特路由，又能支撑完整克利福德生成门集，使表面码逻辑门可像指令一样被编译、标定、解码和基准测试，为构建基于表面码的通用容错量子计算机提供了可操作的蓝图。",
+      "innovationRating": 5,
+      "divergentExtensions": [
+        {
+          "direction": "跨领域联系",
+          "content": "「把逻辑门编译成可复用原语」的思想与经典计算机指令集架构相通，为容错量子计算机的 architecture 层设计提供了范式参照。",
+          "relatedFields": [
+            "物理",
+            "计算机"
+          ]
+        },
+        {
+          "direction": "应用推演",
+          "content": "短期：提升物理比特保真度并向更大码距扩展；中长期：结合魔术态制备与蒸馏实现非克利福德门，走向通用容错量子计算。",
+          "relatedFields": [
+            "物理",
+            "工程"
+          ]
+        }
+      ],
+      "expertCommentary": "过去的里程碑解决「存」，这次解决「算」——而且是用同一套原语把路由和整套克利福德门都跑通，这才是「可操作蓝图」的含义。目前仍限于码距 3，离实用容错还有距离，但方向已经清晰。",
+      "relatedMilestones": [
+        {
+          "year": 2022,
+          "description": "合肥国家实验室基于祖冲之 2 号实现码距 3 表面码逻辑量子比特"
+        },
+        {
+          "year": 2023,
+          "description": "谷歌实现码距 5 表面码纠错"
+        },
+        {
+          "year": 2026,
+          "description": "🔥 祖冲之 3.2 号首次成套演示表面码逻辑运算（Science）"
+        }
+      ],
+      "tags": [
+        "量子计算",
+        "量子纠错",
+        "表面码",
+        "祖冲之",
+        "容错逻辑门"
+      ],
+      "dateAdded": "2026-12-14",
+      "readTime": 10,
+      "status": "unread",
+      "starred": false,
+      "citations": {
+        "bibtex": "@article{lin2026surface, title={Surface code logical operations on a superconducting quantum processor}, journal={Science}, year={2026}, volume={394}, pages={1115-1120}, doi={10.1126/science.aek2102}}",
+        "formatted": "Lin W., Guo S., Ma Y., et al. Surface code logical operations on a superconducting quantum processor. Science 394, 1115-1120 (2026). DOI: 10.1126/science.aek2102."
+      },
+      "preprint": false,
+      "venue": "Science",
+      "arxivId": null,
+      "codeUrl": null
+    },
+    {
+      "id": "r-infinite-layer-cuprate-20261201",
+      "title": "等了三十多年，超导相图补上另一半：无限层铜氧化物实现电子与空穴双向掺杂",
+      "field": "物理",
+      "subfield": "高温超导 / 凝聚态物理",
+      "researchers": [
+        "Fengzhe Wang",
+        "Yueying Li",
+        "Peng Li",
+        "Haoliang Huang",
+        "薛其坤",
+        "陈卓昱"
+      ],
+      "institution": "南方科技大学 / 粤港澳大湾区（广东）量子科学中心 / 清华大学",
+      "source": {
+        "journal": "Nature",
+        "doi": "10.1038/s41586-026-11486-4",
+        "url": "https://www.nature.com/articles/s41586-026-11486-4",
+        "publicationDate": "2026-12-01"
+      },
+      "summary": "南方科技大学薛其坤院士、陈卓昱副教授团队联合粤港澳大湾区量子科学中心与清华大学，在结构最简洁的无限层铜基氧化物中同时实现电子掺杂与空穴掺杂超导，绘制出双向掺杂相图，并首次直接观测到铜氧面电子结构，成果于 12 月 1 日在《Nature》加速线上发表。",
+      "abstract": "铜基超导体中承载超导的是铜氧面，夹在中间的电荷库层像「面纱」遮住其本征物理；无限层结构无电荷库层，是观察铜氧面的理想平台，但空穴掺杂一侧相图长期空白。团队把自主研发的「强氧化原子逐层外延」技术推向新高度，在无限层铜氧化物中实现电子与空穴双向掺杂超导并直接观测铜氧面电子结构。",
+      "breakthrough": "2026 年 12 月 1 日，《Nature》加速线上发表薛其坤、陈卓昱团队的成果，让「直接操纵并探测纯净铜氧面」这一国际物理学界三十多年的梦想成为现实。\n\n团队用可在氧化能力比主流方法强万倍条件下逐层生长原子、精确控制化学配比的强氧化原子逐层外延技术，制备出高质量无限层铜基薄膜。\n\n电子掺杂一侧：在锶铜氧薄膜中掺入稀土元素铕，超导转变温度最高约 30 K，超导区域呈穹顶状。空穴掺杂一侧：在钙铜氧薄膜中掺入锂，用臭氧分压控制掺杂水平，超导起始转变温度最高超过 60 K，达到电子侧的两倍。\n\n团队用角分辨光电子能谱首次直接「看见」铜氧面电子结构——只有一个费米面；在每铜原子仅 0.07 个空穴的低掺杂下，费米弧与反铁磁能带折叠同时出现、转变温度仍高于 40 K。",
+      "significance": "这项成果补全了无限层铜氧化物相图长期缺失的另一半，把「直接操纵并探测纯净铜氧面」从设想变为现实，为破解高温超导机理提供了前所未有的理想平台。\n\n在排除电荷库层干扰的条件下对照电子与空穴两个掺杂方向的电子结构，为检验高温超导电子配对机理提供了关键试金石；团队此前已在镍基超导方向接连突破，铜基与镍基平台相互印证、彼此补充。",
+      "innovationRating": 5,
+      "divergentExtensions": [
+        {
+          "direction": "跨领域联系",
+          "content": "「纯净铜氧面」平台让实验能直接检验强关联电子体系的理论模型，为理解赝能隙、奇异金属等高温超导核心谜题提供干净样本。",
+          "relatedFields": [
+            "物理",
+            "材料"
+          ]
+        },
+        {
+          "direction": "应用推演",
+          "content": "短期：用该平台系统检验配对机理与低掺杂相；长期：为更高转变温度铜基/镍基超导材料的理性设计提供指引。",
+          "relatedFields": [
+            "物理",
+            "材料"
+          ]
+        }
+      ],
+      "expertCommentary": "「把电荷库层这层面纱揭开」说起来简单，做出来是三十年的工艺积累——强氧化逐层外延把化学配比控制到原子级，才换来这张双向相图和干净的 ARPES 数据。每铜 0.07 空穴处费米弧与反铁磁折叠「同框」，是对现有认识的一次实打实的挑战。",
+      "relatedMilestones": [
+        {
+          "year": 1989,
+          "description": "科学家合成不含电荷库层的无限层铜氧化物母体材料，随后实现电子掺杂超导"
+        },
+        {
+          "year": 2019,
+          "description": "薛其坤团队在镍基超导薄膜方向取得系列突破"
+        },
+        {
+          "year": 2026,
+          "description": "🔥 无限层铜氧化物实现电子与空穴双向掺杂超导并直接观测铜氧面（Nature）"
+        }
+      ],
+      "tags": [
+        "高温超导",
+        "铜氧化物",
+        "无限层",
+        "角分辨光电子能谱",
+        "薛其坤"
+      ],
+      "dateAdded": "2026-12-14",
+      "readTime": 10,
+      "status": "unread",
+      "starred": false,
+      "citations": {
+        "bibtex": "@article{wang2026cuprate, title={Hole- and electron-doped infinite-layer cuprate superconductors}, journal={Nature}, year={2026}, doi={10.1038/s41586-026-11486-4}}",
+        "formatted": "Wang F., Li Y., Wang H., et al. Hole- and electron-doped infinite-layer cuprate superconductors. Nature (2026). DOI: 10.1038/s41586-026-11486-4."
+      },
+      "preprint": false,
+      "venue": "Nature",
+      "arxivId": null,
+      "codeUrl": null
+    },
+    {
+      "id": "r-nuclear-clock-thorium-20261130",
+      "title": "固态核光钟首次闭环运行：钍-229 时钟实现连续 30 小时锁定",
+      "field": "物理",
+      "subfield": "精密测量 / 原子钟",
+      "researchers": [
+        "Pengfei Wang",
+        "Xu-Fei Yin",
+        "张志强",
+        "潘建伟",
+        "陈宇翱",
+        "Thorsten Schumm"
+      ],
+      "institution": "中国科学技术大学 / 中国科学院上海光学精密机械研究所 / 维也纳工业大学",
+      "source": {
+        "journal": "Physical Review Letters",
+        "doi": "10.1103/kpbs-7d6l",
+        "url": "https://journals.aps.org/prl/abstract/10.1103/kpbs-7d6l",
+        "publicationDate": "2026-11-30"
+      },
+      "summary": "中国科学技术大学陈宇翱、张志强、潘建伟等与维也纳工业大学合作，用 148.4 纳米连续激光探测掺钍氟化钙晶体中的钍-229 核跃迁，实现固态核光钟连续 30 小时闭环运行，并在两条不同核跃迁谱线上先后锁定，成果发表于《Physical Review Letters》。",
+      "abstract": "团队在掺钍氟化钙晶体中用连续波 148.4 nm 吸收演示固态钍-229 核光钟的持续运行，分辨出 D 中心的 4 条四极分裂分量与更宽的 O 中心共振。对最强窄分量的反馈约每 10 秒更新一次，在整个 30 小时记录中持续工作，并由氢脉泽参考的光频梳测量输出频率。",
+      "breakthrough": "2026 年 11 月 30 日，《Physical Review Letters》发表中国科学技术大学等单位的成果：固态钍-229 核光钟首次实现连续 30 小时闭环运行。\n\n团队把 1187 纳米红外激光锁定于超稳光学腔，经三级倍频产生 148.4 纳米真空紫外连续光，在掺钍氟化钙晶体中分辨出 D 中心的 4 条四极分裂谱线与 O 中心的一条较宽谱线，选取最强最窄的 b 线作为频率基准。\n\n通过闭环反馈锁定 b 线连续运行 30 小时，另以 6.6 小时 run 演示对第二条四极分量（c 线）的锁定；以氢脉泽为参考的光学频率梳在反馈环外独立测量输出，1 万秒平均时间下频率不稳定度达 1.2×10⁻¹³。\n\n关键进展在于先后实现 b、c 两条谱线的闭环锁定——两条谱线温度响应相反（c 线变化幅度约为 b 线的 10 倍），为核钟原位感知晶体温度、补偿热频移提供了新途径。",
+      "significance": "核光钟基于原子核跃迁，比原子钟更小、受外界电磁干扰更少，并可嵌入固体材料，有望实现更高精度计时，还可能帮助寻找标准模型之外的新物理。\n\n这项工作贯通了从钟激光研制、核跃迁激发到闭环运行的完整技术链条，双谱线锁定增加可选工作点，为核钟实用化与温度补偿提供了新途径，入选《物理世界》2026 年度十大物理突破。",
+      "innovationRating": 5,
+      "divergentExtensions": [
+        {
+          "direction": "跨领域联系",
+          "content": "超稳核钟可用于探测基本常数随时间的变化、引力红移与暗物质候选信号，把精密测量变成基础物理的「探针」。",
+          "relatedFields": [
+            "物理",
+            "天文"
+          ]
+        },
+        {
+          "direction": "应用推演",
+          "content": "短期：提升稳定度并小型化；中长期：作为可嵌入固体的超稳频率源，服务精密导航、时频网络与新物理搜寻。",
+          "relatedFields": [
+            "物理",
+            "工程"
+          ]
+        }
+      ],
+      "expertCommentary": "核钟的难点从「能不能看到核跃迁」推进到「能不能长期稳定锁定」——30 小时闭环、双谱线运行、独立光频梳验证，这套完整性才是它入选年度十大突破的理由。真正的价值还在后头：用这种超稳时钟去检验基本常数是否真的恒定。",
+      "relatedMilestones": [
+        {
+          "year": 2003,
+          "description": "Peik 等提出基于钍-229 核跃迁的核光钟构想"
+        },
+        {
+          "year": 2024,
+          "description": "多个团队实现对钍-229 核跃迁激光激发与光谱观测"
+        },
+        {
+          "year": 2026,
+          "description": "🔥 固态钍-229 核光钟首次连续 30 小时闭环运行（PRL）"
+        }
+      ],
+      "tags": [
+        "核光钟",
+        "钍-229",
+        "精密测量",
+        "原子钟",
+        "潘建伟"
+      ],
+      "dateAdded": "2026-12-14",
+      "readTime": 9,
+      "status": "unread",
+      "starred": false,
+      "citations": {
+        "bibtex": "@article{wang2026nuclearclock, title={Solid-State Nuclear Clock Based on VUV Absorption Spectroscopy of Th-229}, journal={Physical Review Letters}, year={2026}, volume={137}, pages={233401}, doi={10.1103/kpbs-7d6l}}",
+        "formatted": "Wang P., Yin X.-F., Wang H., et al. Solid-State Nuclear Clock Based on VUV Absorption Spectroscopy of Th-229. Phys. Rev. Lett. 137, 233401 (2026). DOI: 10.1103/kpbs-7d6l."
+      },
+      "preprint": false,
+      "venue": "Physical Review Letters",
+      "arxivId": null,
+      "codeUrl": null
+    },
+    {
+      "id": "r-counterion-confinement-20261127",
+      "title": "打破经典传质模型：反离子限域让荷正电通道「反常」传导阳离子",
+      "field": "化学",
+      "subfield": "膜分离 / 纳米限域传质",
+      "researchers": [
+        "徐铜文",
+        "李兴亚",
+        "伍斌"
+      ],
+      "institution": "中国科学技术大学 / 安徽大学",
+      "source": {
+        "journal": "Science",
+        "doi": "10.1126/science.aef1323",
+        "url": "https://www.science.org/doi/10.1126/science.aef1323",
+        "publicationDate": "2026-11-27"
+      },
+      "summary": "中国科学技术大学徐铜文、李兴亚与安徽大学伍斌团队发现反离子限域诱导的电荷反转效应：荷正电的亚纳米共价有机框架通道可选择性传导阳离子，打破经典 Donnan-Manning 模型认知，建立亚纳米通道离子传质新范式，成果于 11 月 27 日在线发表于《Science》。",
+      "abstract": "经典 Donnan-Manning 模型认为荷正电通道传导阴离子、荷负电通道传导阳离子。团队通过精准设计共价有机框架单元结构，构筑孔道化学环境相似但孔径不同的荷正电膜通道（亚 2 纳米与亚纳米），系统分析反离子的分布状态与动力学特性。",
+      "breakthrough": "2026 年 11 月 27 日，《Science》在线发表中国科学技术大学与安徽大学的成果。\n\n纳米限域通道中的离子传递是物质分离、能量转化和纳米流体学的基础。经典模型认为离子选择性由通道自身电荷决定，现有调控策略（空间位阻、静电作用、官能团亲和）往往忽视了「反离子」的影响。\n\n团队构筑了孔道化学环境相似、孔径不同的荷正电共价有机框架（COF）膜通道——亚 2 纳米通道与亚纳米通道，对比研究发现：在亚纳米通道中，受限反离子可重构壁面静电环境、逆转通道电荷极性，使荷正电通道表现出选择性传递阳离子的「反常」现象。\n\n据此提出的「反离子限域效应」，打破了延续多年的经典认知，建立了亚纳米通道离子传递的新理论范式。",
+      "significance": "这项研究把离子选择性调控的焦点从「通道电荷」扩展到「反离子」，为理解与工程化亚纳米空间中的离子传递建立了新范式。\n\n它为设计在真实高盐条件下可靠运行的膜材料开辟了实用路径，对高盐度水处理与复杂卤水提锂具有重要意义，是中国团队在膜分离基础理论上的一项原创突破。",
+      "innovationRating": 4,
+      "divergentExtensions": [
+        {
+          "direction": "跨领域联系",
+          "content": "「反离子主导选择性」的机理可推广到生物离子通道、固态纳米孔与电渗析过程，为跨尺度离子输运统一理论提供线索。",
+          "relatedFields": [
+            "化学",
+            "生物"
+          ]
+        },
+        {
+          "direction": "应用推演",
+          "content": "短期：开发高选择性 COF 膜用于盐湖提锂与废水处理；中长期：指导耐盐、抗污染的下一代分离膜设计。",
+          "relatedFields": [
+            "化学",
+            "材料",
+            "工程"
+          ]
+        }
+      ],
+      "expertCommentary": "在亚纳米尺度，「谁在孔道里」比「孔道壁带什么电」更说了算——这个反直觉结论正是基础研究最有价值的部分。它没有推翻经典模型，而是划出了模型的适用边界，并顺手给卤水提锂指了条新路。",
+      "relatedMilestones": [
+        {
+          "year": 1930,
+          "description": "Donnan 与 Manning 建立描述带电通道离子选择性的经典理论"
+        },
+        {
+          "year": 2010,
+          "description": "亚纳米/纳米限域通道中的反常离子输运现象陆续被发现"
+        },
+        {
+          "year": 2026,
+          "description": "🔥 反离子限域诱导电荷反转，荷正电通道选择性传导阳离子（Science）"
+        }
+      ],
+      "tags": [
+        "离子传质",
+        "共价有机框架",
+        "反离子限域",
+        "膜分离",
+        "卤水提锂"
+      ],
+      "dateAdded": "2026-12-14",
+      "readTime": 8,
+      "status": "unread",
+      "starred": false,
+      "citations": {
+        "bibtex": "@article{xu2026counterion, title={Counterion confinement induces charge inversion for selective cation transport in subnanoporous channels}, journal={Science}, year={2026}, doi={10.1126/science.aef1323}}",
+        "formatted": "Xu T., Li X., Wu B., et al. Counterion confinement induces charge inversion for selective cation transport in subnanoporous channels. Science (2026). DOI: 10.1126/science.aef1323."
+      },
+      "preprint": false,
+      "venue": "Science",
+      "arxivId": null,
+      "codeUrl": null
+    },
+    {
       "id": "r-dark-matter-mass-galaxies-20261126",
       "title": "给 136 个星系「集体称重」：大质量星系中心暗物质密度低于主流模拟预期",
       "field": "天文",

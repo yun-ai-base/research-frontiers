@@ -1,0 +1,76 @@
+{
+  "id": "r-counterion-confinement-20261127",
+  "title": "打破经典传质模型：反离子限域让荷正电通道「反常」传导阳离子",
+  "field": "化学",
+  "subfield": "膜分离 / 纳米限域传质",
+  "researchers": [
+    "徐铜文",
+    "李兴亚",
+    "伍斌"
+  ],
+  "institution": "中国科学技术大学 / 安徽大学",
+  "source": {
+    "journal": "Science",
+    "doi": "10.1126/science.aef1323",
+    "url": "https://www.science.org/doi/10.1126/science.aef1323",
+    "publicationDate": "2026-11-27"
+  },
+  "summary": "中国科学技术大学徐铜文、李兴亚与安徽大学伍斌团队发现反离子限域诱导的电荷反转效应：荷正电的亚纳米共价有机框架通道可选择性传导阳离子，打破经典 Donnan-Manning 模型认知，建立亚纳米通道离子传质新范式，成果于 11 月 27 日在线发表于《Science》。",
+  "abstract": "经典 Donnan-Manning 模型认为荷正电通道传导阴离子、荷负电通道传导阳离子。团队通过精准设计共价有机框架单元结构，构筑孔道化学环境相似但孔径不同的荷正电膜通道（亚 2 纳米与亚纳米），系统分析反离子的分布状态与动力学特性。",
+  "breakthrough": "2026 年 11 月 27 日，《Science》在线发表中国科学技术大学与安徽大学的成果。\n\n纳米限域通道中的离子传递是物质分离、能量转化和纳米流体学的基础。经典模型认为离子选择性由通道自身电荷决定，现有调控策略（空间位阻、静电作用、官能团亲和）往往忽视了「反离子」的影响。\n\n团队构筑了孔道化学环境相似、孔径不同的荷正电共价有机框架（COF）膜通道——亚 2 纳米通道与亚纳米通道，对比研究发现：在亚纳米通道中，受限反离子可重构壁面静电环境、逆转通道电荷极性，使荷正电通道表现出选择性传递阳离子的「反常」现象。\n\n据此提出的「反离子限域效应」，打破了延续多年的经典认知，建立了亚纳米通道离子传递的新理论范式。",
+  "significance": "这项研究把离子选择性调控的焦点从「通道电荷」扩展到「反离子」，为理解与工程化亚纳米空间中的离子传递建立了新范式。\n\n它为设计在真实高盐条件下可靠运行的膜材料开辟了实用路径，对高盐度水处理与复杂卤水提锂具有重要意义，是中国团队在膜分离基础理论上的一项原创突破。",
+  "innovationRating": 4,
+  "divergentExtensions": [
+    {
+      "direction": "跨领域联系",
+      "content": "「反离子主导选择性」的机理可推广到生物离子通道、固态纳米孔与电渗析过程，为跨尺度离子输运统一理论提供线索。",
+      "relatedFields": [
+        "化学",
+        "生物"
+      ]
+    },
+    {
+      "direction": "应用推演",
+      "content": "短期：开发高选择性 COF 膜用于盐湖提锂与废水处理；中长期：指导耐盐、抗污染的下一代分离膜设计。",
+      "relatedFields": [
+        "化学",
+        "材料",
+        "工程"
+      ]
+    }
+  ],
+  "expertCommentary": "在亚纳米尺度，「谁在孔道里」比「孔道壁带什么电」更说了算——这个反直觉结论正是基础研究最有价值的部分。它没有推翻经典模型，而是划出了模型的适用边界，并顺手给卤水提锂指了条新路。",
+  "relatedMilestones": [
+    {
+      "year": 1930,
+      "description": "Donnan 与 Manning 建立描述带电通道离子选择性的经典理论"
+    },
+    {
+      "year": 2010,
+      "description": "亚纳米/纳米限域通道中的反常离子输运现象陆续被发现"
+    },
+    {
+      "year": 2026,
+      "description": "🔥 反离子限域诱导电荷反转，荷正电通道选择性传导阳离子（Science）"
+    }
+  ],
+  "tags": [
+    "离子传质",
+    "共价有机框架",
+    "反离子限域",
+    "膜分离",
+    "卤水提锂"
+  ],
+  "dateAdded": "2026-12-14",
+  "readTime": 8,
+  "status": "unread",
+  "starred": false,
+  "citations": {
+    "bibtex": "@article{xu2026counterion, title={Counterion confinement induces charge inversion for selective cation transport in subnanoporous channels}, journal={Science}, year={2026}, doi={10.1126/science.aef1323}}",
+    "formatted": "Xu T., Li X., Wu B., et al. Counterion confinement induces charge inversion for selective cation transport in subnanoporous channels. Science (2026). DOI: 10.1126/science.aef1323."
+  },
+  "preprint": false,
+  "venue": "Science",
+  "arxivId": null,
+  "codeUrl": null
+}

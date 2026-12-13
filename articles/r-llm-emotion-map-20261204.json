@@ -1,0 +1,74 @@
+{
+  "id": "r-llm-emotion-map-20261204",
+  "title": "硅基也有「情绪地图」：大模型无监督形成与人类相似的情感表征",
+  "field": "计算机",
+  "subfield": "人工智能 / 情感认知",
+  "researchers": [
+    "杜长德",
+    "何晖光"
+  ],
+  "institution": "中国科学院自动化研究所 / 北京师范大学",
+  "source": {
+    "journal": "Nature Machine Intelligence",
+    "doi": "10.1038/s42256-026-01338-1",
+    "url": "https://www.nature.com/articles/s42256-026-01338-1",
+    "publicationDate": "2026-12-04"
+  },
+  "summary": "中国科学院自动化研究所何晖光课题组与北京师范大学合作，用「机器行为学」方法让多模态大模型对 2180 段视频做了超 1200 万次相似性判断，发现大模型无需任何情绪标签就能自发形成既保留情绪类别、又呈现强度连续渐变的「情绪地图」，且与人脑观看同类视频的激活模式相似，成果发表于《Nature Machine Intelligence》。",
+  "abstract": "以往研究多让大模型直接标注情绪标签或打分，得到的结果可能只是复述训练学到的标签。团队采用机器行为学思路，让模型在大量三选一相似性判断中自发组织情绪表征，并与人类志愿者的行为数据及功能磁共振成像结果横向比较，检验其是否反映真实的情绪结构。",
+  "breakthrough": "2026 年 12 月 4 日，《Nature Machine Intelligence》发表中国科学院自动化研究所何晖光课题组与北京师范大学等机构的成果。\n\n研究选取 2180 段可唤起不同情绪的短视频，让视觉语言多模态大模型观看视频、纯语言大模型阅读对应文字描述；每轮呈现 3 段素材，要求模型选出情绪感受与另外两段差异最大的一段。通过超过 1200 万次相似性判断，团队分别提取出两类大模型的 30 维情绪表征。\n\n团队还招募 100 名人类志愿者完成同类任务（约 3 万次有效判断），与 17 个大模型横向比较，并分析多位受试者观看同一批视频时的功能磁共振成像（fMRI）数据。\n\n结果揭示三大特征：一是类别与维度兼得，从「发笑」到「恐惧」呈现愉悦度上的平滑过渡；二是强度连续渐变；三是与人脑活动对齐，多模态大模型的表征具有生物学合理性。",
+  "significance": "这项研究提示：多模态大模型能够形成一种与人类相似、具生物学合理性的抽象情绪表征，为发展具备社会认知能力的新型 AI 提供关键证据。\n\n方法上，「机器行为学」绕过模型自我报告的局限，用行为选择反推内在表征，为理解情绪的计算机制、乃至人机情感对齐提供了可复用的实验框架。",
+  "innovationRating": 4,
+  "divergentExtensions": [
+    {
+      "direction": "跨领域联系",
+      "content": "「无标签自发形成情绪表征」与认知科学的情绪维度理论相互印证，为计算神经科学提供可操控的模型系统，反过来也启发更贴近人脑的 AI 情感架构。",
+      "relatedFields": [
+        "计算机",
+        "心理"
+      ]
+    },
+    {
+      "direction": "应用推演",
+      "content": "短期：用于更自然的人机情感交互与心理健康辅助筛查；需警惕把模型表征直接等同于人类主观体验的过度解读。",
+      "relatedFields": [
+        "计算机",
+        "医学"
+      ]
+    }
+  ],
+  "expertCommentary": "关键在「无监督」与「1200 万次行为判断」——不是问模型「你快乐吗」，而是看它如何区分，再把它与人脑 fMRI 对照。这比让模型复述标签扎实得多。不过「与人类相似的抽象表征」不等于「有情绪体验」，这个边界仍需谨慎。",
+  "relatedMilestones": [
+    {
+      "year": 2017,
+      "description": "情感计算研究开始大规模使用深度学习做情绪识别"
+    },
+    {
+      "year": 2022,
+      "description": "多模态大模型兴起，具备跨模态语义对齐能力"
+    },
+    {
+      "year": 2026,
+      "description": "🔥 大模型无监督形成与人类相似的情绪地图（Nature Machine Intelligence）"
+    }
+  ],
+  "tags": [
+    "大语言模型",
+    "情感认知",
+    "机器行为学",
+    "类脑智能",
+    "人机对齐"
+  ],
+  "dateAdded": "2026-12-14",
+  "readTime": 9,
+  "status": "unread",
+  "starred": false,
+  "citations": {
+    "bibtex": "@article{du2026emotionmap, title={Emergent emotion maps in large language models}, journal={Nature Machine Intelligence}, year={2026}, doi={10.1038/s42256-026-01338-1}}",
+    "formatted": "Du C., He H., et al. Emergent emotion maps in large language models. Nature Machine Intelligence (2026). DOI: 10.1038/s42256-026-01338-1."
+  },
+  "preprint": false,
+  "venue": "Nature Machine Intelligence",
+  "arxivId": null,
+  "codeUrl": null
+}

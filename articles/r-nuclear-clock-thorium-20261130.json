@@ -1,0 +1,78 @@
+{
+  "id": "r-nuclear-clock-thorium-20261130",
+  "title": "固态核光钟首次闭环运行：钍-229 时钟实现连续 30 小时锁定",
+  "field": "物理",
+  "subfield": "精密测量 / 原子钟",
+  "researchers": [
+    "Pengfei Wang",
+    "Xu-Fei Yin",
+    "张志强",
+    "潘建伟",
+    "陈宇翱",
+    "Thorsten Schumm"
+  ],
+  "institution": "中国科学技术大学 / 中国科学院上海光学精密机械研究所 / 维也纳工业大学",
+  "source": {
+    "journal": "Physical Review Letters",
+    "doi": "10.1103/kpbs-7d6l",
+    "url": "https://journals.aps.org/prl/abstract/10.1103/kpbs-7d6l",
+    "publicationDate": "2026-11-30"
+  },
+  "summary": "中国科学技术大学陈宇翱、张志强、潘建伟等与维也纳工业大学合作，用 148.4 纳米连续激光探测掺钍氟化钙晶体中的钍-229 核跃迁，实现固态核光钟连续 30 小时闭环运行，并在两条不同核跃迁谱线上先后锁定，成果发表于《Physical Review Letters》。",
+  "abstract": "团队在掺钍氟化钙晶体中用连续波 148.4 nm 吸收演示固态钍-229 核光钟的持续运行，分辨出 D 中心的 4 条四极分裂分量与更宽的 O 中心共振。对最强窄分量的反馈约每 10 秒更新一次，在整个 30 小时记录中持续工作，并由氢脉泽参考的光频梳测量输出频率。",
+  "breakthrough": "2026 年 11 月 30 日，《Physical Review Letters》发表中国科学技术大学等单位的成果：固态钍-229 核光钟首次实现连续 30 小时闭环运行。\n\n团队把 1187 纳米红外激光锁定于超稳光学腔，经三级倍频产生 148.4 纳米真空紫外连续光，在掺钍氟化钙晶体中分辨出 D 中心的 4 条四极分裂谱线与 O 中心的一条较宽谱线，选取最强最窄的 b 线作为频率基准。\n\n通过闭环反馈锁定 b 线连续运行 30 小时，另以 6.6 小时 run 演示对第二条四极分量（c 线）的锁定；以氢脉泽为参考的光学频率梳在反馈环外独立测量输出，1 万秒平均时间下频率不稳定度达 1.2×10⁻¹³。\n\n关键进展在于先后实现 b、c 两条谱线的闭环锁定——两条谱线温度响应相反（c 线变化幅度约为 b 线的 10 倍），为核钟原位感知晶体温度、补偿热频移提供了新途径。",
+  "significance": "核光钟基于原子核跃迁，比原子钟更小、受外界电磁干扰更少，并可嵌入固体材料，有望实现更高精度计时，还可能帮助寻找标准模型之外的新物理。\n\n这项工作贯通了从钟激光研制、核跃迁激发到闭环运行的完整技术链条，双谱线锁定增加可选工作点，为核钟实用化与温度补偿提供了新途径，入选《物理世界》2026 年度十大物理突破。",
+  "innovationRating": 5,
+  "divergentExtensions": [
+    {
+      "direction": "跨领域联系",
+      "content": "超稳核钟可用于探测基本常数随时间的变化、引力红移与暗物质候选信号，把精密测量变成基础物理的「探针」。",
+      "relatedFields": [
+        "物理",
+        "天文"
+      ]
+    },
+    {
+      "direction": "应用推演",
+      "content": "短期：提升稳定度并小型化；中长期：作为可嵌入固体的超稳频率源，服务精密导航、时频网络与新物理搜寻。",
+      "relatedFields": [
+        "物理",
+        "工程"
+      ]
+    }
+  ],
+  "expertCommentary": "核钟的难点从「能不能看到核跃迁」推进到「能不能长期稳定锁定」——30 小时闭环、双谱线运行、独立光频梳验证，这套完整性才是它入选年度十大突破的理由。真正的价值还在后头：用这种超稳时钟去检验基本常数是否真的恒定。",
+  "relatedMilestones": [
+    {
+      "year": 2003,
+      "description": "Peik 等提出基于钍-229 核跃迁的核光钟构想"
+    },
+    {
+      "year": 2024,
+      "description": "多个团队实现对钍-229 核跃迁激光激发与光谱观测"
+    },
+    {
+      "year": 2026,
+      "description": "🔥 固态钍-229 核光钟首次连续 30 小时闭环运行（PRL）"
+    }
+  ],
+  "tags": [
+    "核光钟",
+    "钍-229",
+    "精密测量",
+    "原子钟",
+    "潘建伟"
+  ],
+  "dateAdded": "2026-12-14",
+  "readTime": 9,
+  "status": "unread",
+  "starred": false,
+  "citations": {
+    "bibtex": "@article{wang2026nuclearclock, title={Solid-State Nuclear Clock Based on VUV Absorption Spectroscopy of Th-229}, journal={Physical Review Letters}, year={2026}, volume={137}, pages={233401}, doi={10.1103/kpbs-7d6l}}",
+    "formatted": "Wang P., Yin X.-F., Wang H., et al. Solid-State Nuclear Clock Based on VUV Absorption Spectroscopy of Th-229. Phys. Rev. Lett. 137, 233401 (2026). DOI: 10.1103/kpbs-7d6l."
+  },
+  "preprint": false,
+  "venue": "Physical Review Letters",
+  "arxivId": null,
+  "codeUrl": null
+}

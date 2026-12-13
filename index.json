@@ -1,7 +1,269 @@
 {
-  "generated": "2026-12-04",
-  "count": 52,
+  "generated": "2026-12-14",
+  "count": 60,
   "research": [
+    {
+      "id": "r-galaxy-superbubble-radcliffe-20261210",
+      "title": "给银河系做「三维 CT」：30 个超泡击穿银盘，解开「拉德克利夫波」近百年之谜",
+      "field": "天文",
+      "subfield": "银河系结构 / 恒星反馈",
+      "researchers": [
+        "王涛",
+        "苑海波",
+        "刘继峰",
+        "陈丙秋",
+        "黄博闻",
+        "蔡肇伟",
+        "王帅聪",
+        "顾弘睿",
+        "张若羿",
+        "肖凯"
+      ],
+      "institution": "北京师范大学 / 中国科学院国家天文台 / 云南大学 / 清华大学 / 中国科学院大学",
+      "source": {
+        "journal": "Nature",
+        "publicationDate": "2026-12-10"
+      },
+      "summary": "北京师范大学苑海波与中国科学院国家天文台刘继峰团队联合国内外机构，用郭守敬望远镜（LAMOST）与盖亚（Gaia）上亿颗恒星数据重构太阳周边高精度三维尘埃消光图，识别出 30 个击穿银盘的开放超泡；证实绵延近万光年的「拉德克利夫波」并非星系级整体振荡，而是多个超泡交错叠加的视觉假象，成果以《自然》封面论文发表。",
+      "innovationRating": 5,
+      "dateAdded": "2026-12-14",
+      "readTime": 10,
+      "status": "unread",
+      "starred": false,
+      "tags": [
+        "银河系",
+        "拉德克利夫波",
+        "超泡",
+        "LAMOST",
+        "Gaia",
+        "恒星反馈"
+      ],
+      "preprint": false
+    },
+    {
+      "id": "r-change6-moon-liquid-water-20261209",
+      "title": "一粒月壤里的「水痕」：嫦娥六号样品首次为月球曾有液态水提供岩石学证据",
+      "field": "地球科学",
+      "subfield": "月球地质 / 行星水循环",
+      "researchers": [
+        "杜天然",
+        "张爱铖",
+        "王汝成",
+        "张浪",
+        "郑强",
+        "郭延军",
+        "高汉滨"
+      ],
+      "institution": "南京大学 / 国家纳米科学中心",
+      "source": {
+        "journal": "Geochimica et Cosmochimica Acta",
+        "publicationDate": "2026-12-09"
+      },
+      "summary": "南京大学张爱铖与国家纳米科学中心郑强团队利用嫦娥六号从月球背面南极—艾特肯盆地带回的月壤，在一粒约 80×55 微米的钛铁矿碎屑裂隙中发现沿壁生长的纳米级磁铁矿细脉，首次为月球曾经存在液态水活动提供直接岩石学证据，成果在线发表于《Geochimica et Cosmochimica Acta》。",
+      "innovationRating": 5,
+      "dateAdded": "2026-12-14",
+      "readTime": 9,
+      "status": "unread",
+      "starred": false,
+      "tags": [
+        "嫦娥六号",
+        "月球",
+        "液态水",
+        "磁铁矿",
+        "行星地质",
+        "水循环"
+      ],
+      "preprint": false
+    },
+    {
+      "id": "r-erythromycin-biosynthesis-20261207",
+      "title": "让「次级代谢」摆脱生长枷锁：正交重编程把红霉素产率推高约 4 倍",
+      "field": "生物",
+      "subfield": "合成生物学 / 代谢工程",
+      "researchers": [
+        "王为善",
+        "张立新"
+      ],
+      "institution": "中国科学院微生物研究所 / 华东理工大学",
+      "source": {
+        "journal": "Nature Chemical Engineering",
+        "publicationDate": "2026-12-07"
+      },
+      "summary": "中国科学院微生物研究所王为善团队与华东理工大学张立新团队合作，通过从头构建正交控制系统与前体供应模块，让次级代谢产物的生物合成摆脱对中心碳代谢与自身调控网络的依赖，在工业发酵条件下把红霉素产率提升至约 4 倍，成果在线发表于《Nature Chemical Engineering》。",
+      "innovationRating": 4,
+      "dateAdded": "2026-12-14",
+      "readTime": 8,
+      "status": "unread",
+      "starred": false,
+      "tags": [
+        "合成生物学",
+        "代谢工程",
+        "红霉素",
+        "次级代谢",
+        "生物制造"
+      ],
+      "preprint": false
+    },
+    {
+      "id": "r-llm-emotion-map-20261204",
+      "title": "硅基也有「情绪地图」：大模型无监督形成与人类相似的情感表征",
+      "field": "计算机",
+      "subfield": "人工智能 / 情感认知",
+      "researchers": [
+        "杜长德",
+        "何晖光"
+      ],
+      "institution": "中国科学院自动化研究所 / 北京师范大学",
+      "source": {
+        "journal": "Nature Machine Intelligence",
+        "publicationDate": "2026-12-04"
+      },
+      "summary": "中国科学院自动化研究所何晖光课题组与北京师范大学合作，用「机器行为学」方法让多模态大模型对 2180 段视频做了超 1200 万次相似性判断，发现大模型无需任何情绪标签就能自发形成既保留情绪类别、又呈现强度连续渐变的「情绪地图」，且与人脑观看同类视频的激活模式相似，成果发表于《Nature Machine Intelligence》。",
+      "innovationRating": 4,
+      "dateAdded": "2026-12-14",
+      "readTime": 9,
+      "status": "unread",
+      "starred": false,
+      "tags": [
+        "大语言模型",
+        "情感认知",
+        "机器行为学",
+        "类脑智能",
+        "人机对齐"
+      ],
+      "preprint": false
+    },
+    {
+      "id": "r-zuchongzhi-surface-code-20261204",
+      "title": "从「存得住」到「算得动」：祖冲之 3.2 号首次成套演示表面码逻辑运算",
+      "field": "物理",
+      "subfield": "量子计算 / 量子纠错",
+      "researchers": [
+        "Weiping Lin",
+        "Shaojun Guo",
+        "Yuwei Ma",
+        "潘建伟",
+        "朱晓波",
+        "彭承志",
+        "陈福升",
+        "陈建鑫"
+      ],
+      "institution": "中国科学技术大学 / 合肥国家实验室 / 清华大学",
+      "source": {
+        "journal": "Science",
+        "publicationDate": "2026-12-04"
+      },
+      "summary": "中国科学技术大学潘建伟、朱晓波、彭承志、陈福升等联合清华大学陈建鑫团队，基于 107 比特超导量子处理器「祖冲之 3.2 号」，在码距 3 的表面码上构建可复用的容错逻辑操作原语，首次成套演示逻辑 CNOT、Hadamard 和相位门，构成完整逻辑克利福德门集，成果以新闻专栏形式发表于《Science》。",
+      "innovationRating": 5,
+      "dateAdded": "2026-12-14",
+      "readTime": 10,
+      "status": "unread",
+      "starred": false,
+      "tags": [
+        "量子计算",
+        "量子纠错",
+        "表面码",
+        "祖冲之",
+        "容错逻辑门"
+      ],
+      "preprint": false
+    },
+    {
+      "id": "r-infinite-layer-cuprate-20261201",
+      "title": "等了三十多年，超导相图补上另一半：无限层铜氧化物实现电子与空穴双向掺杂",
+      "field": "物理",
+      "subfield": "高温超导 / 凝聚态物理",
+      "researchers": [
+        "Fengzhe Wang",
+        "Yueying Li",
+        "Peng Li",
+        "Haoliang Huang",
+        "薛其坤",
+        "陈卓昱"
+      ],
+      "institution": "南方科技大学 / 粤港澳大湾区（广东）量子科学中心 / 清华大学",
+      "source": {
+        "journal": "Nature",
+        "publicationDate": "2026-12-01"
+      },
+      "summary": "南方科技大学薛其坤院士、陈卓昱副教授团队联合粤港澳大湾区量子科学中心与清华大学，在结构最简洁的无限层铜基氧化物中同时实现电子掺杂与空穴掺杂超导，绘制出双向掺杂相图，并首次直接观测到铜氧面电子结构，成果于 12 月 1 日在《Nature》加速线上发表。",
+      "innovationRating": 5,
+      "dateAdded": "2026-12-14",
+      "readTime": 10,
+      "status": "unread",
+      "starred": false,
+      "tags": [
+        "高温超导",
+        "铜氧化物",
+        "无限层",
+        "角分辨光电子能谱",
+        "薛其坤"
+      ],
+      "preprint": false
+    },
+    {
+      "id": "r-nuclear-clock-thorium-20261130",
+      "title": "固态核光钟首次闭环运行：钍-229 时钟实现连续 30 小时锁定",
+      "field": "物理",
+      "subfield": "精密测量 / 原子钟",
+      "researchers": [
+        "Pengfei Wang",
+        "Xu-Fei Yin",
+        "张志强",
+        "潘建伟",
+        "陈宇翱",
+        "Thorsten Schumm"
+      ],
+      "institution": "中国科学技术大学 / 中国科学院上海光学精密机械研究所 / 维也纳工业大学",
+      "source": {
+        "journal": "Physical Review Letters",
+        "publicationDate": "2026-11-30"
+      },
+      "summary": "中国科学技术大学陈宇翱、张志强、潘建伟等与维也纳工业大学合作，用 148.4 纳米连续激光探测掺钍氟化钙晶体中的钍-229 核跃迁，实现固态核光钟连续 30 小时闭环运行，并在两条不同核跃迁谱线上先后锁定，成果发表于《Physical Review Letters》。",
+      "innovationRating": 5,
+      "dateAdded": "2026-12-14",
+      "readTime": 9,
+      "status": "unread",
+      "starred": false,
+      "tags": [
+        "核光钟",
+        "钍-229",
+        "精密测量",
+        "原子钟",
+        "潘建伟"
+      ],
+      "preprint": false
+    },
+    {
+      "id": "r-counterion-confinement-20261127",
+      "title": "打破经典传质模型：反离子限域让荷正电通道「反常」传导阳离子",
+      "field": "化学",
+      "subfield": "膜分离 / 纳米限域传质",
+      "researchers": [
+        "徐铜文",
+        "李兴亚",
+        "伍斌"
+      ],
+      "institution": "中国科学技术大学 / 安徽大学",
+      "source": {
+        "journal": "Science",
+        "publicationDate": "2026-11-27"
+      },
+      "summary": "中国科学技术大学徐铜文、李兴亚与安徽大学伍斌团队发现反离子限域诱导的电荷反转效应：荷正电的亚纳米共价有机框架通道可选择性传导阳离子，打破经典 Donnan-Manning 模型认知，建立亚纳米通道离子传质新范式，成果于 11 月 27 日在线发表于《Science》。",
+      "innovationRating": 4,
+      "dateAdded": "2026-12-14",
+      "readTime": 8,
+      "status": "unread",
+      "starred": false,
+      "tags": [
+        "离子传质",
+        "共价有机框架",
+        "反离子限域",
+        "膜分离",
+        "卤水提锂"
+      ],
+      "preprint": false
+    },
     {
       "id": "r-dark-matter-mass-galaxies-20261126",
       "title": "给 136 个星系「集体称重」：大质量星系中心暗物质密度低于主流模拟预期",
